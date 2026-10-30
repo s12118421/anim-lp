@@ -4,7 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ANIM MOVEMENT CLUB｜池ノ上のHYROXスタジオ</title>
-<meta name="description" content="東京・世田谷 池ノ上の地下にあるHYROX専用スタジオ。走る・鍛える・つながる。運動初心者から本気のレース対策まで、少人数コーチングで。まずは体験会（2,500円）から。">
+<meta name="description" content="東京・世田谷 池ノ上の地下にあるHYROX専用スタジオ。走る・鍛える・つながる。運動初心者から本気のレース対策まで、少人数コーチングで。まずはビギナークラスから、毎週日曜はREBOOT LIVE DJ WORKOUT。">
+<link rel="canonical" href="https://s12118421.github.io/anim-lp/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ANIM MOVEMENT CLUB">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://s12118421.github.io/anim-lp/">
+<meta property="og:title" content="ANIM MOVEMENT CLUB｜池ノ上のHYROXスタジオ">
+<meta property="og:description" content="池ノ上駅から徒歩30秒、地下87㎡のHYROX専用スタジオ。1クラス8名まで。毎週日曜はREBOOT LIVE DJ WORKOUT。">
+<meta property="og:image" content="https://s12118421.github.io/anim-lp/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ANIM MOVEMENT CLUB — 池ノ上の地下HYROXスタジオ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ANIM MOVEMENT CLUB｜池ノ上のHYROXスタジオ">
+<meta name="twitter:description" content="池ノ上駅から徒歩30秒、地下87㎡のHYROX専用スタジオ。1クラス8名まで。毎週日曜はREBOOT LIVE DJ WORKOUT。">
+<meta name="twitter:image" content="https://s12118421.github.io/anim-lp/og.jpg">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Zen+Kaku+Gothic+Antique:wght@400;500;700&display=swap" rel="stylesheet">
@@ -277,9 +294,31 @@
     *{animation:none!important;scroll-behavior:auto}
     .reveal{opacity:1;transform:none;transition:none}
   }
+
+  /* キーボード操作時のフォーカス可視化。マウス操作では出ない */
+  :focus-visible{
+    outline:2px solid var(--amber);
+    outline-offset:3px;
+    border-radius:2px;
+  }
+  /* 暗い面の上でも輪郭が沈まないよう、ボタンだけ内側にも一本 */
+  .btn:focus-visible{
+    outline-offset:4px;
+    box-shadow:0 0 0 2px var(--bg);
+  }
+  /* キーボードでセクションへ飛べるスキップリンク */
+  .skip-link{
+    position:absolute;left:-9999px;top:0;z-index:200;
+    background:var(--amber);color:var(--bg);
+    font-family:"Saira Condensed",sans-serif;font-weight:700;
+    letter-spacing:.08em;padding:12px 20px;
+  }
+  .skip-link:focus-visible{left:0}
 </style>
 </head>
 <body>
+
+<a class="skip-link" href="#program">クラス内容へ移動</a>
 
 <header id="hdr">
   <div class="wrap nav">
@@ -293,7 +332,7 @@
       <a href="#rental">貸出</a>
       <a href="#price">料金</a>
       <a href="#access">アクセス</a>
-      <a href="#reserve" class="btn btn-amber nav-cta">体験会を予約</a>
+      <a href="#reserve" class="btn btn-amber nav-cta">クラスを予約</a>
     </nav>
     <button class="burger" id="burger" aria-label="メニューを開く">☰</button>
   </div>
@@ -310,7 +349,7 @@
   <a href="#price">料金</a>
   <a href="#access">アクセス</a>
   <a href="#faq">FAQ</a>
-  <a href="#reserve" class="cta">体験会を予約 ¥2,500 →</a>
+  <a href="#reserve" class="cta">クラスを予約 →</a>
 </nav>
 
 <!-- ===== HERO ===== -->
@@ -327,7 +366,7 @@
       <span>初心者〜レース対策</span>
     </div>
     <div class="hero-cta">
-      <a href="#reserve" class="btn btn-amber">体験会を予約する ¥2,500</a>
+      <a href="#reserve" class="btn btn-amber">クラスを予約する</a>
       <a href="#program" class="btn btn-ghost">プログラムを見る</a>
     </div>
   </div>
@@ -402,23 +441,23 @@
     <div class="prog">
       <div class="prog-card feat reveal">
         <div class="ph">
-          <div class="prog-tag">はじめての人へ</div>
-          <h3>HYROX体験会</h3>
-          <div class="dur">約60分 ／ ¥2,500（税込）</div>
+          <div class="prog-tag">毎週日曜・DJ WORKOUT</div>
+          <h3>REBOOT — LIVE DJ WORKOUT</h3>
+          <div class="dur">約60分 ／ ¥4,500（2名以上は¥4,000／人）</div>
         </div>
         <div class="body">
-          <p>HYROXって何？をまるごと体験する回。8種目を実際にやってみて、雰囲気・強度・楽しさを確かめてから決められます。持ち物は動ける服とシューズだけでOK。</p>
+          <p>DJの生音でつなぐワークアウトイベント。毎週日曜開催。走って・鍛えて、音で上がる、ANIMらしい1時間。初めてでも常連でも、その日いちばん動ける場所。</p>
           <ul>
-            <li>運動経験ゼロ・HYROX未経験で大歓迎</li>
-            <li>コーチが動作を最初から説明</li>
-            <li>強度はその場で調整</li>
-            <li>次回：7/18（土）・7/19（日）16:00</li>
+            <li>毎週日曜に開催</li>
+            <li>2名以上での参加は1人¥4,000</li>
+            <li>強度はその場で調整・初参加OK</li>
+            <li>開始時間・予約はInstagram DMで</li>
           </ul>
         </div>
       </div>
       <div class="prog-card reveal">
         <div class="ph">
-          <div class="prog-tag">基礎を固める</div>
+          <div class="prog-tag">はじめての人へ / ビギナー</div>
           <h3>HYROX Basic</h3>
           <div class="dur">約60分</div>
         </div>
@@ -479,7 +518,7 @@
     <div class="legend reveal">
       <span><i class="i-hy"></i>HYROX Class</span>
       <span><i class="i-ba"></i>HYROX Basic</span>
-      <span><i class="i-tr"></i>体験会（予約制）</span>
+      <span><i class="i-tr"></i>REBOOT（毎週日曜）</span>
     </div>
     <div class="tt-wrap reveal">
       <table class="tt">
@@ -510,7 +549,7 @@
           <tr>
             <td>16:00–17:00</td>
             <td>–</td><td>–</td><td>–</td><td>–</td><td>–</td>
-            <td><span class="cell c-tr">体験会</span></td><td><span class="cell c-tr">体験会</span></td>
+            <td>–</td><td><span class="cell c-tr">REBOOT</span></td>
           </tr>
           <tr>
             <td>19:15–20:15</td>
@@ -526,7 +565,7 @@
       </table>
     </div>
     <p class="tt-note reveal">※ 各クラス定員8名・予約制（定員に達し次第締め切り）。予約はInstagramのDM、または各回の予約リンクから。週末はレベル別・レースシミュレーション回も設定予定。</p>
-    <div style="margin-top:22px" class="reveal"><a id="btn-dropin" href="https://ig.me/m/anim_movement" class="btn btn-amber">クラスをドロップインで予約する ¥5,000</a></div>
+    <div style="margin-top:22px" class="reveal"><a id="btn-dropin" href="https://ig.me/m/anim_movement" class="btn btn-amber">クラスをドロップインで予約する ¥4,500</a></div>
     <script>
       // Stripeの単発決済リンクができたらここに貼る（空ならDMにフォールバック）
       (function(){ const DROPIN_STRIPE = ""; if(DROPIN_STRIPE){ const b=document.getElementById("btn-dropin"); b.href=DROPIN_STRIPE; b.target="_blank"; b.rel="noopener"; } })();
@@ -559,7 +598,7 @@
         <p>あとは自分のペースで。ラン・機能的トレーニング・レースシミュレーション、自由に。</p>
       </div>
     </div>
-    <p class="tt-note reveal" style="margin-top:26px">※ 1回 ¥3,300（税込・最大3時間）。週2コース会員は月額に含まれます。開放枠は平日午前を中心に、DMでご相談ください。</p>
+    <p class="tt-note reveal" style="margin-top:26px">※ 1回 ¥4,000（税込・最大3時間）。月額会員・Flex Pass でも利用できます。開放枠は平日午前を中心に、DMでご相談ください。</p>
     <div style="margin-top:22px" class="reveal"><a href="https://ig.me/m/anim_movement" class="btn btn-amber">DMでOpen Gymを予約</a></div>
   </div>
 </section>
@@ -604,7 +643,7 @@
         </div>
       </div>
     </div>
-    <p class="tt-note reveal" style="margin-top:26px">※ 時間貸し：平日 ¥6,000／週末 ¥7,500（1時間・器具利用込み）。コーチ付き（1.5時間・20時〜）は ¥15,000。定期利用・撮影・イベントは個別にご相談ください。</p>
+    <p class="tt-note reveal" style="margin-top:26px">※ スペースレンタル・グループセッション・少人数貸切は別途お見積り。料金・空き状況はDMでご相談ください。</p>
     <div style="margin-top:22px" class="reveal"><a href="https://ig.me/m/anim_movement" class="btn btn-ghost">DMで貸出について問い合わせる</a></div>
   </div>
 </section>
@@ -615,7 +654,7 @@
     <div class="sec-head reveal">
       <div class="eyebrow">PRICE</div>
       <h2 class="disp">料金</h2>
-      <p class="jp">通う頻度に合わせて選べる月額プラン。まずは体験会から、が一番おすすめです。</p>
+      <p class="jp">通う頻度に合わせて選べる月額プランと、使う分だけの回数券（Flex Pass）。CLASS・Open Gym どちらにも使えます。はじめての方は、まずビギナークラス（Class Drop-in ¥4,500）から。</p>
     </div>
     <div class="price-top reveal">
       <span>入会金・事務手数料 <b>¥0</b></span>
@@ -624,72 +663,74 @@
 
     <div class="plans">
       <div class="plan reveal">
-        <h3>週1コース</h3>
-        <div class="freq">クラス月4回</div>
-        <div class="amt">¥14,000 <small>／月</small></div>
+        <h3>Monthly 4</h3>
+        <div class="freq">月4回</div>
+        <div class="amt">¥14,500 <small>／月</small></div>
         <div class="yen">税込・いつでも解約OK</div>
-        <ul><li>HYROX Class</li><li>HYROX Basic</li><li>週1で運動習慣をつくる</li></ul>
+        <ul><li>CLASS / Open Gym に利用可</li><li>週1で運動習慣をつくる</li></ul>
       </div>
       <div class="plan feat reveal">
         <div class="badge">人気</div>
-        <h3>週2コース</h3>
-        <div class="freq">クラス月8回</div>
-        <div class="amt">¥24,000 <small>／月</small></div>
+        <h3>Monthly 8</h3>
+        <div class="freq">月8回</div>
+        <div class="amt">¥25,000 <small>／月</small></div>
         <div class="yen">税込・いつでも解約OK</div>
-        <ul><li>HYROX Class / Basic</li><li>Open Gym 使い放題込み</li><li>体が変わる頻度</li></ul>
+        <ul><li>CLASS / Open Gym に利用可</li><li>体が変わる頻度</li></ul>
       </div>
       <div class="plan reveal">
         <h3>Unlimited</h3>
-        <div class="freq">通い放題</div>
-        <div class="amt tbd">COMING SOON</div>
-        <div class="yen">準備中 — 先行案内はDMで</div>
-        <ul><li>全クラス参加OK</li><li>Open Gym込み</li><li>レース対策に</li></ul>
+        <div class="freq">回数無制限</div>
+        <div class="amt">¥33,000 <small>／月</small></div>
+        <div class="yen">税込・いつでも解約OK</div>
+        <ul><li>CLASS・Open Gym 通い放題</li><li>レース対策に</li></ul>
       </div>
     </div>
 
     <div class="drop">
       <div class="plan reveal">
-        <span class="badge" style="background:var(--ember);color:#fff">はじめての人</span>
-        <h3>体験会</h3>
-        <div class="amt">¥2,500 <small>／回</small></div>
-        <div class="yen">税込・持ち物は服とシューズだけ</div>
-        <ul><li>HYROX未経験でOK</li><li>まずはここから</li></ul>
+        <h3>10 Flex Pass</h3>
+        <div class="amt">¥39,800</div>
+        <div class="yen">税込・¥3,980／回・有効期限3ヶ月</div>
+        <ul><li>回数券・10回分</li><li>CLASS / Open Gym どちらでも</li></ul>
       </div>
       <div class="plan reveal">
-        <span class="badge">入会検討中の人</span>
-        <h3>トライアル 2週間</h3>
-        <div class="amt">¥7,500</div>
-        <div class="yen">税込・クラス通い放題・お一人1回まで</div>
-        <ul><li>2週間好きなだけ通って決める</li><li>期間中の入会で無駄なし</li></ul>
-      </div>
-      <div class="plan reveal">
-        <h3>ドロップイン</h3>
-        <div class="amt">¥5,000 <small>／回</small></div>
-        <div class="yen">税込・Visitors welcome</div>
-        <ul><li>単発で参加したい人に</li><li>旅行者・HYROX経験者向け</li></ul>
+        <h3>20 Flex Pass</h3>
+        <div class="amt">¥76,000</div>
+        <div class="yen">税込・¥3,800／回・有効期限2027年1月末まで</div>
+        <ul><li>回数券・20回分</li><li>CLASS / Open Gym どちらでも</li></ul>
       </div>
     </div>
 
     <div class="drop" style="margin-top:14px">
       <div class="plan reveal">
-        <h3>Open Gym</h3>
-        <div class="amt" style="font-size:1.9rem">¥3,300 <small>／回</small></div>
-        <div class="yen">税込・最大3時間・週2コース会員は月額に含む</div>
-        <ul><li>自主トレ枠・予約制（DM）</li></ul>
+        <span class="badge" style="background:var(--ember);color:#fff">毎週日曜</span>
+        <h3>REBOOT DJ Workout</h3>
+        <div class="amt" style="font-size:1.9rem">¥4,500 <small>／回</small></div>
+        <div class="yen">税込・2名以上は¥4,000／人・毎週日曜</div>
+        <ul><li>DJ付きワークアウト・初参加OK</li></ul>
       </div>
       <div class="plan reveal">
-        <h3>スタジオ貸出</h3>
-        <div class="amt" style="font-size:1.9rem">¥6,000〜 <small>／1h</small></div>
-        <div class="yen">平日¥6,000／週末¥7,500・コーチ付き1.5hは¥15,000</div>
-        <ul><li>トレーナー・コミュニティ</li><li>定期利用の相談可</li></ul>
+        <h3>Class Drop-in</h3>
+        <div class="amt" style="font-size:1.9rem">¥4,500 <small>／回</small></div>
+        <div class="yen">税込・単発でクラス参加</div>
+        <ul><li>旅行者・HYROX経験者向け</li></ul>
       </div>
-      <div class="plan reveal" style="justify-content:center;align-items:flex-start;background:transparent;border-style:dashed">
-        <h3 style="color:var(--mut)">法人・B2B</h3>
-        <div class="yen" style="margin-top:8px">定期レンタル・チーム契約は個別見積り。お問い合わせください。</div>
+      <div class="plan reveal">
+        <h3>Open Gym</h3>
+        <div class="amt" style="font-size:1.9rem">¥4,000 <small>／回</small></div>
+        <div class="yen">税込・最大3時間・自主トレ枠（DM予約）</div>
+        <ul><li>経験者向け・コーチなし</li></ul>
       </div>
     </div>
 
-    <p class="price-fine reveal">※ 表示はすべて税込。単発メニューの支払いは当日、現金またはPayPay。月額会員はカードの継続課金（いつでも解約可・解約手数料なし）。<br>※ 次回の体験会：7/18（土）・7/19（日）16:00–17:00（各回定員8名）。</p>
+    <div class="drop" style="margin-top:14px">
+      <div class="plan reveal" style="justify-content:center;align-items:flex-start;background:transparent;border-style:dashed">
+        <h3 style="color:var(--mut)">GROUP / 貸切・団体</h3>
+        <div class="yen" style="margin-top:8px">スペースレンタル（貸切）¥33,000／コーチ付き¥43,000／グループセッション¥45,000。法人・定期利用はDMでご相談ください。</div>
+      </div>
+    </div>
+
+    <p class="price-fine reveal">※ 表示はすべて税込。単発メニューの支払いは当日、現金またはPayPay。月額会員はカードの継続課金（いつでも解約可・解約手数料なし）。<br>※ はじめての方はビギナークラス（Class Drop-in ¥4,500）から。REBOOT LIVE DJ WORKOUT は毎週日曜開催（¥4,500／2名以上¥4,000）。開始時間・予約はInstagram（@anim_movement）で。</p>
 
     <!-- FOUNDING MEMBER -->
     <div class="founding reveal">
@@ -718,7 +759,7 @@
         <p class="lead" style="margin-bottom:26px">約87㎡の地下スタジオ。上の階はカフェ。派手さより、集中できて、帰りたくなる空間を。少人数制なので、混雑に流されず自分のトレーニングに向き合えます。</p>
         <dl>
           <dt>Address</dt><dd>東京都世田谷区代沢2-42-10 B1F<small>@arvo.corp の入る建物の地下です</small></dd>
-          <dt>Access</dt><dd>京王井の頭線「池ノ上駅」徒歩1分<small>小田急線・井の頭線「下北沢駅」徒歩8分</small></dd>
+          <dt>Access</dt><dd>京王井の頭線「池ノ上駅」徒歩30秒<small>小田急線・井の頭線「下北沢駅」徒歩8分</small></dd>
           <dt>Space</dt><dd>地下スタジオ 約87㎡<small>1F はカフェ（Run + Workout + Coffee）</small></dd>
           <dt>定員</dt><dd>1クラス8名まで<small>少人数制・コーチが全員の動作を見ます</small></dd>
         </dl>
@@ -739,14 +780,14 @@
       <h2 class="disp">よくある質問</h2>
     </div>
     <div class="reveal">
-      <div class="faq-item"><button class="faq-q">運動経験がなくても大丈夫ですか？</button><div class="faq-a"><p>はい。体験会とHYROX Basicは、まさに初心者の方のためのクラスです。動きはひとつずつ説明し、強度もその場で調整します。「ついていけないかも」という心配はいりません。</p></div></div>
-      <div class="faq-item"><button class="faq-q">HYROXをやったことがありません。どこから始めれば？</button><div class="faq-a"><p>まずは体験会（¥2,500）がおすすめです。8種目を一通り体験して、雰囲気と強度を確かめてから続けるか決められます。その後はBasic → 通常クラスへと自然にステップアップできます。</p></div></div>
+      <div class="faq-item"><button class="faq-q">運動経験がなくても大丈夫ですか？</button><div class="faq-a"><p>はい。HYROX Basic（ビギナークラス）は、まさに初心者の方のためのクラスです。動きはひとつずつ説明し、強度もその場で調整します。「ついていけないかも」という心配はいりません。</p></div></div>
+      <div class="faq-item"><button class="faq-q">HYROXをやったことがありません。どこから始めれば？</button><div class="faq-a"><p>まずはビギナークラス（HYROX Basic）がおすすめです。Class Drop-in ¥4,500 で1回から参加でき、雰囲気と強度を確かめてから続けるか決められます。その後は Basic → 通常クラスへと自然にステップアップできます。毎週日曜の REBOOT（DJワークアウト）から入るのも歓迎です。</p></div></div>
       <div class="faq-item"><button class="faq-q">持ち物は何が必要ですか？</button><div class="faq-a"><p>動きやすい服装、室内用シューズ、タオル、飲み物があればOKです。着替えスペースはあります（シャワーはありません。汗拭きシートの持参がおすすめです）。</p></div></div>
-      <div class="faq-item"><button class="faq-q">予約はどうすればいいですか？</button><div class="faq-a"><p>InstagramのDM（@anim_movement）から受け付けています。ページ下の「体験会を予約」からどうぞ。希望の日時を送っていただければ折り返しご案内します。</p></div></div>
-      <div class="faq-item"><button class="faq-q">どのくらいの頻度で通えばいいですか？</button><div class="faq-a"><p>週1回からでも変化は出ます。まずは週1コース（月4回）で習慣化し、慣れてきたら週2コースに上げるのが続けやすい流れです。入会を迷ったら2週間トライアル（¥7,500・通い放題）で自分のペースを確かめられます。</p></div></div>
+      <div class="faq-item"><button class="faq-q">予約はどうすればいいですか？</button><div class="faq-a"><p>InstagramのDM（@anim_movement）から受け付けています。ページ下の「クラスを予約」からどうぞ。希望の日時を送っていただければ折り返しご案内します。</p></div></div>
+      <div class="faq-item"><button class="faq-q">どのくらいの頻度で通えばいいですか？</button><div class="faq-a"><p>週1回からでも変化は出ます。まずは Monthly 4（月4回・¥14,500）で習慣化し、慣れてきたら Monthly 8（月8回・¥25,000）や Unlimited（¥33,000）に上げるのが続けやすい流れです。都度払いなら Class Drop-in ¥4,500、回数券の Flex Pass（10回¥39,800／20回¥76,000）もあります。</p></div></div>
       <div class="faq-item"><button class="faq-q">レースに出る予定はないのですが、参加できますか？</button><div class="faq-a"><p>もちろんです。ANIMに通う人の多くは「健康・体力づくり」「運動習慣」が目的。レースはあくまで選択肢のひとつです。走って鍛えて、気持ちよく続ける——それで十分です。</p></div></div>
-      <div class="faq-item"><button class="faq-q">Open Gym（自主トレ枠）はどう使えますか？</button><div class="faq-a"><p>InstagramのDMに希望日時を送ってください。クラスと重ならない枠（平日午前中心）でご案内します。1回¥3,300（最大3時間）、週2コース会員は月額に含まれます。自分のメニューで走る・鍛える・レースシミュレーションに使えます。</p></div></div>
-      <div class="faq-item"><button class="faq-q">スタジオを借りることはできますか？</button><div class="faq-a"><p>はい。約87㎡の地下スタジオを時間単位で貸し出します。時間貸しは平日¥6,000／週末¥7,500（1時間・器具利用込み）、コーチ付きは¥15,000（1.5時間・20時〜）。パーソナル指導、チーム練習、撮影・イベントなどに。定期利用・法人契約もDMでご相談ください。</p></div></div>
+      <div class="faq-item"><button class="faq-q">Open Gym（自主トレ枠）はどう使えますか？</button><div class="faq-a"><p>InstagramのDMに希望日時を送ってください。クラスと重ならない枠（平日午前中心）でご案内します。1回¥4,000（最大3時間）、月額会員・Flex Pass でも利用できます。自分のメニューで走る・鍛える・レースシミュレーションに使えます。</p></div></div>
+      <div class="faq-item"><button class="faq-q">スタジオを借りることはできますか？</button><div class="faq-a"><p>はい。約87㎡の地下スタジオを貸し出します（スペースレンタル／グループセッション／少人数貸切）。料金は内容・人数に応じて別途お見積り。パーソナル指導、チーム練習、撮影・イベント、定期利用・法人契約まで、DMでご相談ください。</p></div></div>
     </div>
   </div>
 </section>
@@ -754,12 +795,12 @@
 <!-- ===== FINAL CTA ===== -->
 <section class="cta-band" id="reserve">
   <h2 class="disp">まずは、動いてみる。</h2>
-  <p>迷っているなら体験会へ。1回¥2,500、持ち物は服とシューズだけ。座ったままでは何も変わりません。</p>
+  <p>迷っているなら、まずビギナークラスへ。Class Drop-in ¥4,500、持ち物は服とシューズだけ。座ったままでは何も変わりません。</p>
   <div class="hero-cta" style="justify-content:center">
-    <a href="https://ig.me/m/anim_movement" class="btn btn-dark">体験会を予約する</a>
+    <a href="https://ig.me/m/anim_movement" class="btn btn-dark">クラスを予約する</a>
     <a href="https://www.instagram.com/anim_movement" class="btn btn-ghost">Instagramを見る</a>
   </div>
-  <p style="font-size:.78rem;margin-top:18px;opacity:.7">次回の体験会：7/18（土）・7/19（日）16:00–17:00 ／ 各回定員8名・¥2,500</p>
+  <p style="font-size:.78rem;margin-top:18px;opacity:.7">ビギナークラスは随時／REBOOT LIVE DJ WORKOUT は毎週日曜（¥4,500・2名以上¥4,000）。各回定員8名。最新はInstagram（@anim_movement）で。</p>
 </section>
 
 <!-- ===== FOOTER ===== -->
@@ -804,6 +845,46 @@
   document.getElementById('burger').addEventListener('click',()=>mnav.classList.add('open'));
   document.getElementById('mclose').addEventListener('click',()=>mnav.classList.remove('open'));
   mnav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mnav.classList.remove('open')));
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ExerciseGym",
+  "@id": "https://s12118421.github.io/anim-lp/#studio",
+  "name": "ANIM MOVEMENT CLUB",
+  "url": "https://s12118421.github.io/anim-lp/",
+  "description": "東京・世田谷 池ノ上の地下にあるHYROX専用スタジオ。1クラス8名までの少人数コーチング。初めての方はビギナークラスから。毎週日曜はREBOOT LIVE DJ WORKOUT。",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "代沢2-42-10 B1F",
+    "addressLocality": "世田谷区",
+    "addressRegion": "東京都",
+    "postalCode": "155-0032",
+    "addressCountry": "JP"
+  },
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=東京都世田谷区代沢2-42-10",
+  "publicAccess": true,
+  "isAccessibleForFree": false,
+  "amenityFeature": [
+    {"@type": "LocationFeatureSpecification", "name": "最寄駅: 京王井の頭線 池ノ上駅 徒歩30秒", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "シャワー", "value": false},
+    {"@type": "LocationFeatureSpecification", "name": "駐車場", "value": false}
+  ],
+  "priceRange": "¥4,000〜¥33,000",
+  "makesOffer": [
+    {"@type": "Offer", "name": "Open Gym", "price": 4000, "priceCurrency": "JPY", "description": "器具自由・コーチなし・経験者向け・最大3時間"},
+    {"@type": "Offer", "name": "Class Drop-in（ビギナークラス含む）", "price": 4500, "priceCurrency": "JPY", "description": "コーチ付き60分クラスを1回"},
+    {"@type": "Offer", "name": "Monthly 4", "price": 14500, "priceCurrency": "JPY", "description": "月額・月4回"},
+    {"@type": "Offer", "name": "Monthly 8", "price": 25000, "priceCurrency": "JPY", "description": "月額・月8回"},
+    {"@type": "Offer", "name": "Unlimited", "price": 33000, "priceCurrency": "JPY", "description": "月額・回数無制限"},
+    {"@type": "Offer", "name": "10 Flex Pass", "price": 39800, "priceCurrency": "JPY", "description": "10回券・有効期限3ヶ月"},
+    {"@type": "Offer", "name": "20 Flex Pass", "price": 76000, "priceCurrency": "JPY", "description": "20回券"},
+    {"@type": "Offer", "name": "REBOOT LIVE DJ WORKOUT", "price": 4500, "priceCurrency": "JPY", "description": "毎週日曜・2名以上は¥4,000/人"},
+    {"@type": "Offer", "name": "Space Rental（貸切）", "price": 33000, "priceCurrency": "JPY", "description": "団体貸切・コーチなし"}
+  ],
+  "sameAs": ["https://www.instagram.com/anim_movement"]
+}
 </script>
 </body>
 </html>
