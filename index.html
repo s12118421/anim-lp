@@ -2,879 +2,848 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ANIM MOVEMENT CLUB｜池ノ上のHYROXスタジオ</title>
-<meta name="description" content="東京・世田谷 池ノ上の地下にあるHYROX専用スタジオ。走る・鍛える・つながる。運動初心者から本気のレース対策まで、少人数コーチングで。まずはビギナークラスから。">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ANIM MOVEMENT CLUB｜池ノ上駅徒歩30秒のHYROXトレーニングクラブ</title>
+<meta name="description" content="池ノ上駅から徒歩30秒。HYROXをベースに、走る動きとさまざまなトレーニングを組み合わせたコーチ付きクラス。はじめての方はBEGINNERクラスから。法人・団体利用のご相談も受け付けています。">
+<meta name="theme-color" content="#FFF4E6">
 <link rel="canonical" href="https://s12118421.github.io/anim-lp/">
-
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ANIM MOVEMENT CLUB">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:url" content="https://s12118421.github.io/anim-lp/">
-<meta property="og:title" content="ANIM MOVEMENT CLUB｜池ノ上のHYROXスタジオ">
-<meta property="og:description" content="池ノ上駅から徒歩30秒、地下87㎡のHYROX専用スタジオ。1クラス8名まで。">
-<meta property="og:image" content="https://s12118421.github.io/anim-lp/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="ANIM MOVEMENT CLUB — 池ノ上の地下HYROXスタジオ">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ANIM MOVEMENT CLUB｜池ノ上のHYROXスタジオ">
-<meta name="twitter:description" content="池ノ上駅から徒歩30秒、地下87㎡のHYROX専用スタジオ。1クラス8名まで。">
-<meta name="twitter:image" content="https://s12118421.github.io/anim-lp/og.jpg">
-
+<meta property="og:title" content="ANIM MOVEMENT CLUB｜池ノ上駅徒歩30秒のHYROXトレーニングクラブ">
+<meta property="og:description" content="Train together. コーチと仲間と、みんなで動く。もう一度、部活みたいに。はじめての方はBEGINNERクラスから。">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ExerciseGym","name":"ANIM MOVEMENT CLUB","url":"https://s12118421.github.io/anim-lp/",
+ "address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"東京都","addressLocality":"世田谷区","streetAddress":"代沢2-42-10 B1F"},
+ "sameAs":["https://www.instagram.com/anim_movement"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Zen+Kaku+Gothic+Antique:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#141210;          /* warm near-black — 地下・エスプレッソ */
-    --bg-2:#1c1915;         /* panel */
-    --bg-3:#242019;         /* raised panel */
-    --line:#332e26;         /* hairline */
-    --bone:#F3ECDF;         /* text */
-    --mut:#9d9284;          /* muted text */
-    --mut-2:#6f665a;        /* dim */
-    --amber:#E8A13C;        /* signature accent — coffee×energy */
-    --amber-dim:#b47c2c;
-    --ember:#d5763a;        /* secondary warm */
-    --ok:#8fb98a;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{
-    background:var(--bg);color:var(--bone);
-    font-family:"Zen Kaku Gothic New",system-ui,sans-serif;
-    line-height:1.75;-webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-  }
-  a{color:inherit;text-decoration:none}
-  img{max-width:100%;display:block}
-  .disp{font-family:"Saira Condensed",sans-serif;letter-spacing:.01em;line-height:.95}
-  .eyebrow{
-    font-family:"Saira Condensed",sans-serif;font-weight:600;
-    letter-spacing:.28em;text-transform:uppercase;font-size:.78rem;
-    color:var(--amber);
-  }
-  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
-  .section{padding:104px 0}
-  .section-sm{padding:72px 0}
-  .lead{color:var(--mut);font-size:1.02rem;max-width:60ch}
+/* =========================================================
+   元HTMLのトーン（クリーム背景・オレンジ・丸ゴシック・Inter）を土台に、
+   太枠・ずらし影・多色をやめて整理したもの。
+   Color roles（用途を固定）
+   --accent : 主ボタン・現在地・強調（主役）。上に載せる文字は --ink
+   --accent-text : クリーム背景上のオレンジ文字（4.5:1以上）
+   --ink    : 本文・副ボタン・法人セクションの地
+   --peach  : 淡い強調エリアの背景のみ
+   --off    : 準備中・予約先未設定など「使えない」状態のみ
+   ========================================================= */
+:root{
+  --bg:#FFF4E6; --paper:#FFFFFF; --ink:#111111; --ink-2:#4A4038;
+  --accent:#FF7A1A; --accent-hover:#F26A08; --accent-text:#B34A00;
+  --peach:#FFE3CC; --line:#EAD9C4; --off:#6F655C;
+  --radius:18px; --max:1080px; --bar-h:0px;
+  --num:"Inter","Helvetica Neue",Arial,sans-serif;
+  --sans:"M PLUS Rounded 1c",-apple-system,"Hiragino Maru Gothic ProN","Hiragino Sans",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:500;
+  font-size:16px;line-height:1.8;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere;padding-bottom:var(--bar-h)}
+img{max-width:100%;height:auto}
+a{color:var(--accent-text);text-underline-offset:.2em}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+h1,h2,h3{line-height:1.4;margin:0;font-weight:800}
+p{margin:0 0 1em}
+ul,ol{margin:0;padding:0}
+strong{font-weight:800}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 14px;border-radius:10px;z-index:100}
+.skip:focus{top:12px;color:#fff}
 
-  /* ---------- header ---------- */
-  header{position:fixed;top:0;left:0;right:0;z-index:50;
-    background:rgba(20,18,16,.72);backdrop-filter:blur(10px);
-    border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
-  header.scrolled{border-bottom-color:var(--line);background:rgba(20,18,16,.92)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:66px}
-  .brand{display:flex;align-items:baseline;gap:8px;font-family:"Saira Condensed",sans-serif;
-    font-weight:800;font-size:1.35rem;letter-spacing:.04em}
-  .brand small{font-size:.62rem;letter-spacing:.3em;color:var(--mut);font-weight:600}
-  .brand .dot{width:7px;height:7px;border-radius:50%;background:var(--amber);
-    display:inline-block;margin-left:2px;animation:pulse 2.4s infinite}
-  @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
-  .nav-links{display:flex;gap:26px;align-items:center}
-  .nav-links a{font-size:.86rem;color:var(--mut);transition:color .2s}
-  .nav-links a:hover{color:var(--bone)}
-  .btn{display:inline-block;font-family:"Saira Condensed",sans-serif;font-weight:700;
-    letter-spacing:.08em;text-transform:uppercase;font-size:.92rem;
-    padding:12px 22px;border-radius:2px;transition:transform .15s,background .2s,color .2s;cursor:pointer;border:none}
-  .btn-amber{background:var(--amber);color:#221a0e}
-  .btn-amber:hover{background:#f2b155;transform:translateY(-2px)}
-  .btn-ghost{border:1px solid var(--line);color:var(--bone)}
-  .btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
-  .nav-cta{padding:9px 18px;font-size:.82rem}
-  .burger{display:none;background:none;border:none;color:var(--bone);cursor:pointer;font-size:1.4rem;line-height:1}
-  .mobile-nav{position:fixed;inset:0;z-index:60;background:rgba(20,18,16,.98);backdrop-filter:blur(6px);
-    display:none;flex-direction:column;padding:80px 32px 40px;gap:4px}
-  .mobile-nav.open{display:flex}
-  .mobile-nav a{font-family:"Saira Condensed",sans-serif;font-weight:700;font-size:1.6rem;
-    letter-spacing:.05em;padding:12px 0;border-bottom:1px solid var(--line);color:var(--bone)}
-  .mobile-nav a.cta{border:none;color:var(--amber)}
-  .mobile-close{position:absolute;top:20px;right:24px;background:none;border:none;color:var(--bone);
-    font-size:1.8rem;cursor:pointer;line-height:1}
+/* ---------- Header ---------- */
+.site-head{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line)}
+.site-head .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:12px}
+/* 既存ロゴ（白・透過PNG）は描き直さず、暗い下地の上にそのまま配置 */
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;line-height:1}
+.brand small{font-family:var(--num);font-weight:800;font-size:.68rem;letter-spacing:.2em;color:var(--ink)}
+.logo-tile{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;background:var(--ink)}
+.logo-tile img{width:34px;height:auto;display:block}
+.foot-brand img{width:72px;height:auto;display:block}
+.head-right{display:flex;align-items:center;gap:10px}
+.gnav ul{list-style:none;display:flex;gap:2px}
+.gnav a{display:block;padding:10px 9px;color:var(--ink);text-decoration:none;font-size:.86rem;font-weight:700;border-radius:10px}
+.gnav a:hover{background:var(--peach)}
+.head-book{min-height:44px!important;padding:6px 18px!important;font-size:.9rem!important}
+.head-book small{display:none}
+.menu{display:none}
+@media (max-width:999px){
+  .gnav,.head-book{display:none!important}
+  .menu{display:block;position:relative}
+  .menu summary{list-style:none;cursor:pointer;min-height:44px;padding:0 16px;display:flex;align-items:center;
+    border:1.5px solid var(--ink);border-radius:99px;font-size:.9rem;font-weight:700;background:var(--paper)}
+  .menu summary::-webkit-details-marker{display:none}
+  .menu[open] summary{background:var(--ink);color:#fff}
+  .menu ul{list-style:none;position:absolute;right:0;top:calc(100% + 8px);width:min(80vw,260px);background:var(--paper);
+    border:1px solid var(--line);border-radius:var(--radius);padding:6px;box-shadow:0 10px 30px rgba(17,17,17,.12)}
+  .menu a{display:block;padding:12px 14px;color:var(--ink);text-decoration:none;border-radius:10px;font-weight:700}
+  .menu a:hover{background:var(--peach)}
+}
 
-  /* ---------- hero ---------- */
-  .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;
-    padding-bottom:56px;overflow:hidden}
-  .hero-grid{position:absolute;inset:0;
-    background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
-    background-size:54px 54px;opacity:.28;mask-image:radial-gradient(120% 90% at 70% 20%,#000 30%,transparent 78%)}
-  .hero-glow{position:absolute;width:70vw;height:70vw;right:-18vw;top:-24vw;border-radius:50%;
-    background:radial-gradient(circle,rgba(232,161,60,.22),transparent 62%);filter:blur(8px)}
-  .hero .wrap{position:relative;z-index:2;width:100%}
-  .hero-tag{margin-bottom:20px}
-  .hero h1{font-weight:800;font-size:clamp(3.4rem,13vw,10.5rem);letter-spacing:-.01em}
-  .hero h1 .sub{display:block;font-size:clamp(1.1rem,3.6vw,2rem);font-weight:700;
-    letter-spacing:.16em;color:var(--mut);margin-top:6px}
-  .hero-line{color:var(--bone);font-size:clamp(1.05rem,2.6vw,1.4rem);font-weight:500;
-    margin-top:26px;max-width:30ch;line-height:1.5}
-  .hero-line b{color:var(--amber);font-weight:700}
-  .hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;color:var(--mut);
-    font-size:.9rem;font-family:"Saira Condensed",sans-serif;letter-spacing:.06em}
-  .hero-meta span{display:flex;align-items:center;gap:8px}
-  .hero-meta span::before{content:"";width:6px;height:6px;background:var(--amber);border-radius:50%}
-  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
-  .hero-scroll{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);z-index:2;
-    color:var(--mut-2);font-size:.7rem;letter-spacing:.3em;font-family:"Saira Condensed",sans-serif;
-    writing-mode:vertical-rl}
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+  min-height:54px;padding:10px 26px;border-radius:99px;font-weight:800;font-size:1rem;line-height:1.35;
+  text-decoration:none;text-align:center;border:1.5px solid var(--ink);cursor:pointer;font-family:inherit;transition:background .15s}
+.btn small{font-size:.74rem;font-weight:700;opacity:.8}
+.btn-primary{background:var(--accent);color:var(--ink)}
+.btn-primary:hover{background:var(--accent-hover);color:var(--ink)}
+.btn-secondary{background:var(--paper);color:var(--ink)}
+.btn-secondary:hover{background:var(--ink);color:#fff}
+.btn.is-off{background:#F1E6D8;color:var(--off);border:1.5px dashed #B8A895;cursor:not-allowed}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+@media (max-width:599px){.btn-row .btn{width:100%}}
+.text-link{display:inline-flex;align-items:center;min-height:44px;font-weight:800}
 
-  /* ---------- marquee ---------- */
-  .marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);
-    background:var(--bg-2);overflow:hidden;padding:16px 0}
-  .marquee-track{display:flex;gap:40px;white-space:nowrap;width:max-content;
-    animation:scroll 26s linear infinite}
-  .marquee span{font-family:"Saira Condensed",sans-serif;font-weight:700;font-size:1.15rem;
-    letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
-  .marquee span b{color:var(--amber)}
-  @keyframes scroll{to{transform:translateX(-50%)}}
+/* ---------- Sections ---------- */
+section{padding:72px 0}
+@media (min-width:900px){section{padding:100px 0}}
+.sec-head{margin-bottom:34px;max-width:760px}
+.eyebrow{font-family:var(--num);font-weight:900;letter-spacing:-.03em;line-height:.95;
+  font-size:clamp(2rem,7vw,3.4rem);color:var(--ink);margin:0 0 8px;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.2rem,3.8vw,1.5rem)}
+.sec-head h2::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--accent);margin-right:8px;vertical-align:.12em}
+.sec-head p{margin-top:12px;color:var(--ink-2)}
+.lead{font-size:1.05rem}
+.muted{color:var(--ink-2)}
+.note{font-size:.88rem;color:var(--ink-2)}
 
-  /* ---------- section heading ---------- */
-  .sec-head{margin-bottom:44px}
-  .sec-head h2{font-weight:800;font-size:clamp(2rem,5.5vw,3.4rem);margin-top:10px;letter-spacing:-.01em}
-  .sec-head .jp{color:var(--mut);margin-top:14px;font-size:1rem;max-width:64ch}
+/* ---------- Hero ---------- */
+.hero{padding:36px 0 60px}
+@media (min-width:900px){.hero{padding:64px 0 96px}}
+.hero-grid{display:grid;gap:30px}
+@media (min-width:900px){.hero-grid{grid-template-columns:1.35fr .85fr;align-items:end;gap:48px}}
+.station{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:0 0 20px;padding:6px 16px 6px 6px;
+  background:var(--paper);border:1.5px solid var(--ink);border-radius:24px;font-size:.92rem;font-weight:700}
+.station strong{background:var(--ink);color:#fff;border-radius:99px;padding:3px 12px;font-size:1rem}
+.hero-en{font-family:var(--num);font-weight:900;font-size:clamp(3rem,13vw,6.6rem);line-height:.92;letter-spacing:-.045em;margin:0 0 18px}
+.hero-en .hl{display:inline-block;background:var(--accent);border-radius:.18em;padding:0 .1em .04em;margin-left:-.04em}
+.hero-jp{font-size:clamp(1.25rem,4.8vw,1.75rem);line-height:1.5;font-weight:800;margin:0 0 16px}
+.hero-desc{color:var(--ink-2);max-width:36em;margin-bottom:24px}
+.hero-sub{margin-top:8px}
+.hero-aside{background:var(--paper);border-radius:var(--radius);padding:20px 22px}
+.hero-aside dl{margin:0;display:grid;gap:14px}
+.hero-aside dt{font-family:var(--num);font-size:.78rem;font-weight:800;color:var(--ink-2)}
+.hero-aside dd{margin:0;font-weight:800}
 
-  /* ---------- concept ---------- */
-  .rwc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
-  .rwc-card{background:var(--bg-2);border:1px solid var(--line);border-radius:4px;padding:30px 26px;
-    position:relative;overflow:hidden}
-  .rwc-card .no{font-family:"Saira Condensed",sans-serif;font-weight:800;font-size:2.4rem;color:var(--amber);line-height:1}
-  .rwc-card h3{font-family:"Saira Condensed",sans-serif;font-weight:700;font-size:1.5rem;
-    letter-spacing:.05em;text-transform:uppercase;margin:14px 0 10px}
-  .rwc-card p{color:var(--mut);font-size:.94rem}
+/* ---------- First visit ---------- */
+.steps{list-style:none;display:grid;gap:18px;counter-reset:s}
+@media (min-width:760px){.steps{grid-template-columns:repeat(3,1fr);gap:24px}}
+.steps li{counter-increment:s;padding-top:14px;border-top:3px solid var(--ink)}
+.steps li::before{content:counter(s,decimal-leading-zero);display:block;font-family:var(--num);font-weight:900;font-size:2.2rem;line-height:1;letter-spacing:-.04em;color:var(--accent-text)}
+.steps h3{font-size:1.1rem;margin:8px 0 6px}
+.steps p{margin:0;color:var(--ink-2)}
+.callout{margin-top:40px;background:var(--peach);border-radius:var(--radius);padding:24px 22px}
+.callout h3{font-size:1.15rem;margin-bottom:6px}
+.callout p:last-of-type{margin-bottom:16px}
 
-  /* ---------- hyrox explainer ---------- */
-  .hyrox{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .hyrox-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-  .hyrox-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);
-    border:1px solid var(--line);border-radius:4px;overflow:hidden}
-  .hyrox-stats div{background:var(--bg);padding:24px 22px}
-  .hyrox-stats .num{font-family:"Saira Condensed",sans-serif;font-weight:800;font-size:2.6rem;color:var(--amber);line-height:1}
-  .hyrox-stats .lab{color:var(--mut);font-size:.84rem;margin-top:6px}
+/* ---------- Services ---------- */
+.svc{display:grid;gap:8px;padding:30px 0;border-top:1px solid var(--line)}
+.svc:first-of-type{border-top:0;padding-top:0}
+@media (min-width:900px){.svc{grid-template-columns:280px 1fr;gap:40px}}
+.svc-num{font-family:var(--num);font-weight:900;color:var(--accent-text);margin:0}
+.svc h3{font-size:1.3rem}
+.svc h3 .en{display:block;font-family:var(--num);font-size:.92rem;font-weight:800;letter-spacing:.04em;color:var(--ink-2)}
+.facts{display:flex;flex-wrap:wrap;gap:6px 8px;margin:4px 0 14px;list-style:none}
+.facts li{font-size:.85rem;font-weight:700;padding:3px 12px;border-radius:99px;background:var(--paper);border:1px solid var(--line)}
+.facts li.coach{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+.badge-off{display:inline-block;font-size:.8rem;font-weight:800;color:var(--off);border:1.5px dashed var(--off);border-radius:99px;padding:0 10px;margin:0 6px 0 4px;vertical-align:middle}
+.class-list{list-style:none;display:grid;gap:12px;margin:0 0 18px}
+.class-list li{padding-left:14px;border-left:3px solid var(--accent)}
+.class-list b{font-family:var(--num);font-weight:900;font-size:1.1rem}
+.compare{width:100%;border-collapse:collapse;font-size:.92rem;background:var(--paper);border-radius:var(--radius);overflow:hidden}
+.compare caption{text-align:left;font-weight:800;padding:0 0 10px}
+.compare th,.compare td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.compare tr:last-child th,.compare tr:last-child td{border-bottom:0}
+.compare thead th{background:var(--ink);color:#fff;font-size:.86rem}
+.compare tbody th{white-space:nowrap;color:var(--ink-2);font-weight:700}
+.table-scroll{overflow-x:auto;margin-top:40px}
 
-  /* ---------- programs ---------- */
-  .prog{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  .prog-card{background:var(--bg-2);border:1px solid var(--line);border-radius:4px;padding:0;overflow:hidden;
-    display:flex;flex-direction:column}
-  .prog-card .ph{padding:26px 26px 0}
-  .prog-tag{font-family:"Saira Condensed",sans-serif;font-weight:700;letter-spacing:.14em;
-    text-transform:uppercase;font-size:.74rem;color:var(--amber)}
-  .prog-card h3{font-weight:900;font-size:1.35rem;margin:8px 0 6px}
-  .prog-card .dur{color:var(--mut-2);font-family:"Saira Condensed",sans-serif;letter-spacing:.06em;font-size:.9rem}
-  .prog-card .body{padding:18px 26px 26px}
-  .prog-card p{color:var(--mut);font-size:.92rem}
-  .prog-card ul{list-style:none;margin-top:16px;border-top:1px solid var(--line);padding-top:16px}
-  .prog-card li{color:var(--bone);font-size:.9rem;padding:5px 0 5px 20px;position:relative}
-  .prog-card li::before{content:"";position:absolute;left:0;top:11px;width:8px;height:8px;
-    border-right:2px solid var(--amber);border-bottom:2px solid var(--amber);transform:rotate(45deg)}
-  .prog-card.feat{border-color:var(--amber-dim)}
-  .prog-card.feat .ph{background:linear-gradient(180deg,rgba(232,161,60,.12),transparent)}
+/* ---------- Cycle ---------- */
+.cycle{display:grid;gap:28px}
+@media (min-width:900px){.cycle{grid-template-columns:1fr 1.3fr;align-items:center;gap:48px}}
+.cycle-entry{padding:20px 22px;border-radius:var(--radius);background:var(--accent)}
+.cycle-entry .k,.loop li .k{font-family:var(--num);font-weight:900;letter-spacing:.08em;font-size:.82rem;margin:0}
+.cycle-entry h3{font-size:1.1rem;margin:2px 0 4px}
+.cycle-entry p{margin:0;font-size:.95rem}
+.loop{position:relative;list-style:none}
+.loop li{position:relative;background:var(--paper);border-radius:var(--radius);padding:14px 16px}
+.loop li .k{color:var(--accent-text)}
+.loop li h3{font-size:1rem;margin:2px 0}
+.loop li p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.loop-back{font-weight:900;color:var(--ink)}
+@media (max-width:899px){
+  .loop-wrap svg{display:none}
+  .cycle-entry{position:relative;margin-bottom:6px}
+  .cycle-entry::after,.loop li:not(:last-child)::after{content:"↓";position:absolute;left:50%;bottom:-28px;transform:translateX(-50%);color:var(--accent-text);font-weight:900}
+  .loop{display:grid;gap:32px;padding:16px;border:2px dashed #E7BF97;border-radius:24px}
+  .loop-back{text-align:center;margin:12px 0 0}
+}
+@media (min-width:900px){
+  .loop-wrap{position:relative;width:100%;max-width:560px;aspect-ratio:1/0.92;margin:0 auto}
+  .loop-wrap svg{position:absolute;inset:6% 14%;width:72%;height:auto}
+  .loop{position:absolute;inset:0}
+  .loop li{position:absolute;width:46%;box-shadow:0 2px 0 var(--line)}
+  .loop li:nth-child(1){left:27%;top:0}
+  .loop li:nth-child(2){right:0;bottom:4%}
+  .loop li:nth-child(3){left:0;bottom:4%}
+  .loop-back{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;text-align:center;font-size:1.05rem}
+}
+.cycle-notes{margin-top:48px;display:grid;gap:26px}
+@media (min-width:900px){.cycle-notes{grid-template-columns:repeat(3,1fr);gap:32px}}
+.cycle-notes h3{font-size:1.02rem;margin-bottom:6px}
+.cycle-notes p{margin:0;color:var(--ink-2);font-size:.95rem}
 
-  /* ---------- flow ---------- */
-  .flow{counter-reset:step;display:grid;gap:0}
-  .flow-row{display:grid;grid-template-columns:88px 1fr auto;gap:22px;align-items:baseline;
-    padding:22px 0;border-top:1px solid var(--line)}
-  .flow-row:last-child{border-bottom:1px solid var(--line)}
-  .flow-row .n{font-family:"Saira Condensed",sans-serif;font-weight:800;font-size:2rem;color:var(--amber)}
-  .flow-row h4{font-weight:700;font-size:1.12rem}
-  .flow-row p{color:var(--mut);font-size:.92rem;margin-top:4px}
-  .flow-row .t{color:var(--mut-2);font-family:"Saira Condensed",sans-serif;letter-spacing:.06em;white-space:nowrap}
+/* ---------- Pricing ---------- */
+.tablist{display:inline-flex;gap:4px;padding:4px;border:1.5px solid var(--ink);border-radius:99px;background:var(--paper);margin-bottom:26px;max-width:100%;overflow-x:auto;scrollbar-width:none}
+.tablist::-webkit-scrollbar{display:none}
+.tab{appearance:none;background:none;border:0;border-radius:99px;font:inherit;font-weight:800;color:var(--ink);
+  padding:8px 18px;min-height:44px;cursor:pointer;white-space:nowrap}
+.tab[aria-selected="true"]{background:var(--ink);color:#fff}
+.tab:hover:not([aria-selected="true"]){background:var(--peach)}
+.panel h3.panel-title{font-size:1.1rem;margin-bottom:12px}
+.js .panel h3.panel-title{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.no-js-panels .panel + .panel{margin-top:40px}
+.plans{list-style:none;display:grid;gap:12px}
+@media (min-width:760px){.plans{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}}
+.plans li{display:flex;flex-direction:column;gap:2px;background:var(--paper);border-radius:var(--radius);padding:20px 22px}
+.plan-name .en{font-family:var(--num);font-weight:900;font-size:1.2rem}
+.plan-price{font-family:var(--num);font-weight:900;font-size:2.4rem;line-height:1.05;letter-spacing:-.04em;margin-top:8px;order:3}
+.plan-price small{font-family:var(--sans);font-size:.9rem;font-weight:800;letter-spacing:0;margin-left:3px}
+.plan-detail{color:var(--ink-2);font-size:.9rem;font-weight:700;order:2}
+.panel-note{margin-top:14px}
+.price-common{margin-top:26px;list-style:disc;padding-left:1.2em;color:var(--ink-2);font-size:.92rem}
 
-  /* ---------- timetable ---------- */
-  .legend{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:26px}
-  .legend span{display:flex;align-items:center;gap:8px;font-size:.86rem;color:var(--mut)}
-  .legend i{width:14px;height:14px;border-radius:3px;display:inline-block}
-  .i-hy{background:var(--amber)}
-  .i-ba{background:#5c7f8a}
-  .i-tr{background:var(--ember)}
-  .tt-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:4px}
-  table.tt{width:100%;border-collapse:collapse;min-width:560px;font-size:.9rem}
-  table.tt th,table.tt td{border-bottom:1px solid var(--line);border-right:1px solid var(--line);
-    padding:12px 10px;text-align:center;vertical-align:middle}
-  table.tt th{background:var(--bg-3);font-family:"Saira Condensed",sans-serif;font-weight:700;
-    letter-spacing:.08em;color:var(--mut)}
-  table.tt td:first-child,table.tt th:first-child{text-align:left;font-family:"Saira Condensed",sans-serif;
-    color:var(--bone);background:var(--bg-2);white-space:nowrap}
-  .cell{display:inline-block;border-radius:3px;padding:5px 8px;font-size:.78rem;font-weight:700;line-height:1.2}
-  .c-hy{background:rgba(232,161,60,.16);color:var(--amber);border:1px solid rgba(232,161,60,.4)}
-  .c-ba{background:rgba(92,127,138,.16);color:#9ec4cf;border:1px solid rgba(92,127,138,.5)}
-  .c-tr{background:rgba(213,118,58,.16);color:#eaa079;border:1px solid rgba(213,118,58,.5)}
-  .tt-note{color:var(--mut-2);font-size:.82rem;margin-top:14px}
+/* ---------- Corporate（元HTMLの黒ブロックを踏襲） ---------- */
+.corp{background:var(--ink);color:#F5EDE3}
+.corp .eyebrow{color:#fff}
+.corp .sec-head h2{font-size:clamp(1.5rem,5vw,2.2rem);color:#fff}
+.corp .sec-head h2::before{display:none}
+.corp .lead{color:#F5EDE3}
+.corp .note,.corp p{color:#D9CFC3}
+.corp a:not(.btn){color:#FFB36B}
+.uses{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:0 0 44px}
+@media (min-width:760px){.uses{grid-template-columns:repeat(4,1fr)}}
+.uses li{padding:14px 14px;border-radius:14px;background:#262320;color:#fff;font-weight:800;font-size:.9rem;word-break:keep-all;overflow-wrap:anywhere}
+.uses li::before{content:"";display:block;width:18px;height:3px;background:var(--accent);margin-bottom:8px;border-radius:2px}
+.corp-options{display:grid;gap:22px;margin-bottom:28px}
+@media (min-width:900px){.corp-options{grid-template-columns:1.2fr 1fr;gap:24px}}
+.corp-option{border-radius:var(--radius);padding:24px 22px;background:#1E1B19;border:1px solid #3A3430}
+.corp-option:first-child{background:var(--accent);color:var(--ink);border-color:var(--accent)}
+.corp-option:first-child p,.corp-option:first-child dt,.corp-option:first-child dd.tbd{color:#2A1A0C}
+.corp-option h3{font-size:1.25rem;margin-bottom:6px;color:inherit}
+.corp-option .tag{font-size:.82rem;font-weight:800;margin-bottom:4px}
+.corp-option dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:16px 0 0;font-size:.92rem}
+.corp-option dt{color:#CFC4B8}
+.corp-option dd{margin:0;font-weight:800}
+.corp-option dd.tbd{font-weight:600;color:#CFC4B8}
+.corp .btn-primary{border-color:var(--accent)}
 
-  /* ---------- price ---------- */
-  .price-top{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;margin-bottom:30px;color:var(--mut)}
-  .price-top b{color:var(--amber);font-family:"Saira Condensed",sans-serif;font-size:1.3rem;letter-spacing:.04em}
-  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-  .plan{background:var(--bg-2);border:1px solid var(--line);border-radius:4px;padding:26px 20px;display:flex;flex-direction:column}
-  .plan.feat{border-color:var(--amber);background:linear-gradient(180deg,rgba(232,161,60,.10),var(--bg-2))}
-  .plan .badge{font-family:"Saira Condensed",sans-serif;font-size:.68rem;letter-spacing:.16em;
-    text-transform:uppercase;color:#221a0e;background:var(--amber);align-self:flex-start;
-    padding:3px 9px;border-radius:2px;margin-bottom:12px;font-weight:700}
-  .plan h3{font-family:"Saira Condensed",sans-serif;font-weight:700;font-size:1.5rem;letter-spacing:.04em}
-  .plan .freq{color:var(--mut);font-size:.86rem;margin-top:2px}
-  .plan .amt{font-family:"Saira Condensed",sans-serif;font-weight:800;font-size:2.2rem;margin:16px 0 2px;color:var(--bone)}
-  .plan .amt small{font-size:.9rem;color:var(--mut);font-weight:500}
-  .plan .amt.tbd{color:var(--amber);font-size:1.3rem}
-  .plan .yen{color:var(--mut-2);font-size:.78rem}
-  .plan ul{list-style:none;margin-top:18px;border-top:1px solid var(--line);padding-top:16px;flex:1}
-  .plan li{font-size:.86rem;color:var(--mut);padding:4px 0 4px 18px;position:relative}
-  .plan li::before{content:"›";position:absolute;left:0;color:var(--amber)}
-  .drop{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
-  .drop .plan .amt{font-size:1.9rem}
-  .price-fine{color:var(--mut-2);font-size:.82rem;margin-top:22px;line-height:1.7}
+/* ---------- FAQ ---------- */
+.faq details{background:var(--paper);border-radius:14px;margin-bottom:10px}
+.faq summary{cursor:pointer;list-style:none;padding:16px 48px 16px 18px;position:relative;font-weight:800;min-height:52px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:16px;top:12px;font-family:var(--num);font-size:1.5rem;font-weight:900;color:var(--accent-text)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{color:var(--ink-2);padding:0 18px 4px;margin-top:-4px}
 
-  /* founding */
-  .founding{background:linear-gradient(110deg,var(--bg-3),var(--bg-2));border:1px solid var(--amber-dim);
-    border-radius:6px;padding:40px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;margin-top:26px}
-  .founding .eyebrow{color:var(--ember)}
-  .founding h3{font-weight:900;font-size:clamp(1.4rem,3.5vw,2rem);margin:10px 0}
-  .founding p{color:var(--mut);font-size:.94rem;max-width:52ch}
-  .founding .slots{text-align:center;white-space:nowrap}
-  .founding .slots .n{font-family:"Saira Condensed",sans-serif;font-weight:800;font-size:4.2rem;color:var(--amber);line-height:1}
-  .founding .slots .l{color:var(--mut);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+/* ---------- Access ---------- */
+.access-grid{display:grid;gap:28px}
+@media (min-width:900px){.access-grid{grid-template-columns:1.2fr 1fr;gap:48px;align-items:end}}
+.access dl{margin:0;display:grid;gap:18px}
+.access dt{font-family:var(--num);font-size:.78rem;font-weight:800;color:var(--ink-2);letter-spacing:.08em}
+.access dd{margin:2px 0 0;font-weight:800;font-size:1.05rem}
+.access dd small{display:block;font-weight:600;font-size:.88rem;color:var(--ink-2)}
 
-  /* ---------- studio / access ---------- */
-  .access-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
-  .access dl{display:grid;grid-template-columns:96px 1fr;gap:14px 20px;margin-top:6px}
-  .access dt{font-family:"Saira Condensed",sans-serif;letter-spacing:.1em;text-transform:uppercase;
-    color:var(--amber);font-size:.82rem;padding-top:3px}
-  .access dd{color:var(--bone);font-size:.94rem}
-  .access dd small{color:var(--mut);display:block;margin-top:2px}
-  .studio-visual{aspect-ratio:4/3;background:
-    repeating-linear-gradient(45deg,var(--bg-2),var(--bg-2) 14px,var(--bg-3) 14px,var(--bg-3) 28px);
-    border:1px solid var(--line);border-radius:6px;display:flex;flex-direction:column;
-    align-items:center;justify-content:center;gap:8px;color:var(--mut-2);text-align:center;padding:20px}
-  .studio-visual .disp{font-size:1.6rem;color:var(--mut)}
+/* ---------- Footer ---------- */
+.site-foot{background:var(--ink);color:#EFE6DA;padding:44px 0}
+.site-foot a{color:#FFB36B}
+.site-foot .brand,.site-foot .brand small{color:#fff}
+.foot-links{list-style:none;display:flex;flex-wrap:wrap;gap:4px 18px;margin:18px 0}
+.foot-links a{display:inline-flex;min-height:44px;align-items:center;font-weight:700}
+.tagline{font-family:var(--num);font-weight:900;font-size:.8rem;letter-spacing:.12em;margin:0 0 6px;color:#fff}
+.copy{font-size:.8rem;color:#CDBDA9;margin:0}
 
-  /* ---------- faq ---------- */
-  .faq-item{border-top:1px solid var(--line)}
-  .faq-item:last-child{border-bottom:1px solid var(--line)}
-  .faq-q{width:100%;text-align:left;background:none;border:none;color:var(--bone);cursor:pointer;
-    padding:22px 40px 22px 0;font-size:1.02rem;font-weight:500;position:relative;font-family:inherit;line-height:1.5}
-  .faq-q::after{content:"+";position:absolute;right:2px;top:20px;color:var(--amber);font-size:1.5rem;
-    font-family:"Saira Condensed",sans-serif;transition:transform .25s}
-  .faq-item.open .faq-q::after{transform:rotate(45deg)}
-  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
-  .faq-a p{color:var(--mut);font-size:.94rem;padding:0 40px 24px 0}
-
-  /* ---------- final cta ---------- */
-  .cta-band{background:var(--amber);color:#201808;text-align:center;padding:88px 24px}
-  .cta-band h2{font-weight:800;font-size:clamp(2.2rem,6vw,4.4rem);letter-spacing:-.01em}
-  .cta-band p{max-width:44ch;margin:16px auto 30px;font-weight:500;opacity:.86}
-  .cta-band .btn-ghost{border-color:#201808;color:#201808}
-  .cta-band .btn-ghost:hover{background:#201808;color:var(--amber)}
-  .cta-band .btn-dark{background:#201808;color:var(--amber)}
-  .cta-band .btn-dark:hover{background:#000}
-
-  /* ---------- footer ---------- */
-  footer{padding:56px 0 40px;border-top:1px solid var(--line)}
-  .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
-  .foot .brand{font-size:1.6rem}
-  .foot-links{display:flex;gap:22px;flex-wrap:wrap}
-  .foot-links a{color:var(--mut);font-size:.86rem}
-  .foot-links a:hover{color:var(--amber)}
-  .foot-note{color:var(--mut-2);font-size:.78rem;margin-top:30px}
-
-  /* reveal */
-  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
-  .reveal.in{opacity:1;transform:none}
-
-  /* ---------- responsive ---------- */
-  @media(max-width:880px){
-    .nav-links{display:none}
-    .burger{display:block}
-    .hyrox-grid{grid-template-columns:1fr;gap:30px}
-    .rwc,.prog,.plans{grid-template-columns:1fr}
-    .drop{grid-template-columns:1fr}
-    .access-grid{grid-template-columns:1fr;gap:30px}
-    .founding{grid-template-columns:1fr;text-align:center;padding:32px 24px}
-    .founding .slots{order:-1}
-    .section{padding:76px 0}
-  }
-  @media (prefers-reduced-motion:reduce){
-    *{animation:none!important;scroll-behavior:auto}
-    .reveal{opacity:1;transform:none;transition:none}
-  }
-
-  /* キーボード操作時のフォーカス可視化。マウス操作では出ない */
-  :focus-visible{
-    outline:2px solid var(--amber);
-    outline-offset:3px;
-    border-radius:2px;
-  }
-  /* 暗い面の上でも輪郭が沈まないよう、ボタンだけ内側にも一本 */
-  .btn:focus-visible{
-    outline-offset:4px;
-    box-shadow:0 0 0 2px var(--bg);
-  }
-  /* キーボードでセクションへ飛べるスキップリンク */
-  .skip-link{
-    position:absolute;left:-9999px;top:0;z-index:200;
-    background:var(--amber);color:var(--bg);
-    font-family:"Saira Condensed",sans-serif;font-weight:700;
-    letter-spacing:.08em;padding:12px 20px;
-  }
-  .skip-link:focus-visible{left:0}
+/* ---------- Sticky booking bar (mobile) ---------- */
+.book-bar{display:none}
+@media (max-width:899px){
+  .book-bar{display:flex;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;
+    padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line)}
+  .book-bar .btn{flex:1;min-height:52px;padding:6px 14px;font-size:.95rem}
+  .book-bar .btn-secondary{flex:0 0 auto}
+  body{--bar-h:calc(90px + env(safe-area-inset-bottom))}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">本文へスキップ</a>
 
-<a class="skip-link" href="#program">クラス内容へ移動</a>
-
-<header id="hdr">
-  <div class="wrap nav">
-    <a href="#top" class="brand">ANIM<span class="dot"></span><small>MOVEMENT&nbsp;CLUB</small></a>
-    <nav class="nav-links">
-      <a href="#concept">CONCEPT</a>
-      <a href="#hyrox">HYROXとは</a>
-      <a href="#program">CLASS</a>
-      <a href="#timetable">スケジュール</a>
-      <a href="#opengym">Open Gym</a>
-      <a href="#rental">貸出</a>
-      <a href="#price">料金</a>
-      <a href="#access">アクセス</a>
-      <a href="#reserve" class="btn btn-amber nav-cta">クラスを予約</a>
+<header class="site-head">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="ANIM MOVEMENT CLUB トップへ"><span class="logo-tile"><img src="data:image/png;base64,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" alt="" width="160" height="162"></span><small>MOVEMENT&nbsp;CLUB</small></a>
+    <nav class="gnav" aria-label="ページ内メニュー">
+      <ul>
+        <li><a href="#first">はじめての方へ</a></li>
+        <li><a href="#classes">クラス・利用方法</a></li>
+        <li><a href="#cycle">成長の循環</a></li>
+        <li><a href="#price">料金</a></li>
+        <li><a href="#corporate">法人・団体</a></li>
+        <li><a href="#faq">よくある質問</a></li>
+        <li><a href="#access">アクセス</a></li>
+      </ul>
     </nav>
-    <button class="burger" id="burger" aria-label="メニューを開く">☰</button>
+    <div class="head-right">
+    <a class="btn btn-primary head-book" href="https://anim.stores.jp/reserve/animmovement_ikenoue/booking_pages" target="_blank" rel="noopener" data-book="classes" data-label="予約する">予約する<small>STORES予約が開きます</small></a>
+    <details class="menu">
+      <summary>メニュー</summary>
+      <nav aria-label="ページ内メニュー（モバイル）">
+        <ul>
+          <li><a href="#first">はじめての方へ</a></li>
+          <li><a href="#classes">クラス・利用方法</a></li>
+          <li><a href="#cycle">成長の循環</a></li>
+          <li><a href="#price">料金</a></li>
+          <li><a href="#corporate">法人・団体利用</a></li>
+          <li><a href="#faq">よくある質問</a></li>
+          <li><a href="#access">アクセス</a></li>
+        </ul>
+      </nav>
+    </details>
+    </div>
   </div>
 </header>
 
-<nav class="mobile-nav" id="mnav">
-  <button class="mobile-close" id="mclose" aria-label="閉じる">✕</button>
-  <a href="#concept">CONCEPT</a>
-  <a href="#hyrox">HYROXとは</a>
-  <a href="#program">CLASS</a>
-  <a href="#timetable">スケジュール</a>
-  <a href="#opengym">Open Gym</a>
-  <a href="#rental">貸出</a>
-  <a href="#price">料金</a>
-  <a href="#access">アクセス</a>
-  <a href="#faq">FAQ</a>
-  <a href="#reserve" class="cta">クラスを予約 →</a>
-</nav>
+<main id="main">
 
-<!-- ===== HERO ===== -->
-<section class="hero" id="top">
-  <div class="hero-grid"></div>
-  <div class="hero-glow"></div>
-  <div class="wrap">
-    <div class="hero-tag eyebrow">東京・世田谷 池ノ上 ／ HYROX STUDIO ／ NOW OPEN</div>
-    <h1 class="disp">ANIM<span class="sub">MOVEMENT CLUB</span></h1>
-    <p class="hero-line">地下に、走る場所ができた。<br><b>走る・鍛える・つながる。</b>座りっぱなしの毎日に、動く理由を。</p>
-    <div class="hero-meta">
-      <span>RUN + WORKOUT + COFFEE</span>
-      <span>少人数コーチング</span>
-      <span>初心者〜レース対策</span>
+<!-- 1. ファーストビュー -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="station"><strong>池ノ上駅 徒歩30秒</strong>京王井の頭線／世田谷区代沢</p>
+      <h1 id="hero-title">
+        <span class="hero-en" lang="en" style="display:block">Train<br><span class="hl">together.</span></span>
+        <span class="hero-jp" style="display:block">コーチと仲間と、みんなで動く。<br>もう一度、部活みたいに。</span>
+      </h1>
+      <p class="hero-desc">ANIMは、HYROXをベースにしたトレーニングクラブです。走る動きとさまざまなトレーニングを組み合わせたコーチ付きクラスで、運動がひさしぶりの人も、自分に合った負荷で参加できます。</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://anim.stores.jp/reserve/animmovement_ikenoue/booking_pages" target="_blank" rel="noopener" data-book="beginner" data-label="はじめての方｜クラスを予約">はじめての方｜クラスを予約<small>STORES予約が開きます</small></a>
+        <a class="btn btn-secondary" href="#price">料金を見る</a>
+      </div>
+      <p class="hero-sub"><a class="text-link" href="#corporate">法人・団体利用はこちら →</a></p>
     </div>
-    <div class="hero-cta">
-      <a href="#reserve" class="btn btn-amber">クラスを予約する</a>
-      <a href="#program" class="btn btn-ghost">プログラムを見る</a>
-    </div>
+    <aside class="hero-aside" aria-label="概要">
+      <dl>
+        <div><dt>はじめての方</dt><dd>BEGINNERクラスから（コーチ付き）</dd></div>
+        <div><dt>クラス</dt><dd>HYROX／BEGINNER／WOMEN’S</dd></div>
+        <div><dt>場所</dt><dd>東京都世田谷区代沢2-42-10 B1F</dd></div>
+      </dl>
+    </aside>
   </div>
-  <div class="hero-scroll">SCROLL</div>
 </section>
 
-<!-- ===== MARQUEE ===== -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span>走る <b>◆</b> RUN</span><span>鍛える <b>◆</b> WORKOUT</span><span>つながる <b>◆</b> COMMUNITY</span>
-    <span>珈琲 <b>◆</b> COFFEE</span><span>HYROX <b>◆</b> READY</span>
-    <span>走る <b>◆</b> RUN</span><span>鍛える <b>◆</b> WORKOUT</span><span>つながる <b>◆</b> COMMUNITY</span>
-    <span>珈琲 <b>◆</b> COFFEE</span><span>HYROX <b>◆</b> READY</span>
-  </div>
-</div>
-
-<!-- ===== CONCEPT ===== -->
-<section class="section" id="concept">
+<!-- 2. はじめての方へ -->
+<section id="first" aria-labelledby="first-title">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="eyebrow">CONCEPT</div>
-      <h2 class="disp">ただ運動する場所じゃない。</h2>
-      <p class="jp">ANIM（アニム）は、「動くこと」を取り戻すためのコミュニティです。上の階はカフェ、その地下でHYROXを軸に走って・鍛える。ひとりで黙々とではなく、仲間と一緒に、自分のペースで続けられる。運動が続かないのは意志の弱さじゃなく、環境がないだけ。ここはその環境です。</p>
+    <div class="sec-head">
+      <p class="eyebrow" lang="en">First visit</p>
+      <h2 id="first-title">はじめての方へ</h2>
+      <p class="lead"><strong>HYROX（ハイロックス）</strong>は、ランニングと、さまざまなトレーニング種目を組み合わせて行うフィットネス競技です。ANIMのクラスはこの形式をベースに、走る・押す・引く・運ぶといった動きを、コーチと一緒に練習します。</p>
     </div>
-    <div class="rwc">
-      <div class="rwc-card reveal">
-        <div class="no disp">01</div>
-        <h3>Run</h3>
-        <p>HYROXの核はラン。走る習慣を、無理なく日常に。ペースも距離も、その日のあなたに合わせて調整します。</p>
-      </div>
-      <div class="rwc-card reveal">
-        <div class="no disp">02</div>
-        <h3>Workout</h3>
-        <p>スレッド、ウォールボール、ローイングなどHYROX8種目の機能的トレーニング。少人数だから動作をきちんと見ます。</p>
-      </div>
-      <div class="rwc-card reveal">
-        <div class="no disp">03</div>
-        <h3>Coffee</h3>
-        <p>終わったら上のカフェで一杯。トレーニングの前後に人がつながる、それがANIMの続く理由。</p>
-      </div>
+    <ol class="steps">
+      <li><h3>予約する</h3><p>はじめての方はBEGINNERクラスを予約してください。</p></li>
+      <li><h3>来店・動作説明</h3><p>コーチがその日の流れと、使う動きや器具の扱い方を説明します。</p></li>
+      <li><h3>自分に合った負荷で参加</h3><p>重さや回数はコーチと相談しながら調整します。まわりのペースに合わせる必要はありません。</p></li>
+    </ol>
+    <div class="callout">
+      <h3>初参加はBEGINNERクラスへ</h3>
+      <p>BEGINNERはコーチ付きクラスのひとつです。動作の基本を確認しながら進めるので、運動経験やHYROXの経験がなくても参加できます。</p>
+      <a class="btn btn-primary" href="https://anim.stores.jp/reserve/animmovement_ikenoue/booking_pages" target="_blank" rel="noopener" data-book="beginner" data-label="BEGINNERクラスを予約">BEGINNERクラスを予約<small>STORES予約が開きます</small></a>
     </div>
   </div>
 </section>
 
-<!-- ===== HYROX ===== -->
-<section class="section hyrox" id="hyrox">
+<!-- 3. クラス・利用方法 -->
+<section id="classes" aria-labelledby="classes-title">
   <div class="wrap">
-    <div class="hyrox-grid">
-      <div class="reveal">
-        <div class="eyebrow">WHAT'S HYROX</div>
-        <h2 class="disp" style="font-size:clamp(2rem,5vw,3.2rem);margin:10px 0 18px">世界一わかりやすい、<br>フィットネスの「レース」。</h2>
-        <p class="lead">HYROX（ハイロックス）は、<b style="color:var(--amber)">8kmのラン</b>と<b style="color:var(--amber)">8つの機能的トレーニング</b>を交互に行う、誰でも挑戦できるフィットネスレース。世界中で参加者が急増している、いま最も勢いのある競技のひとつです。ルールは全世界共通。だから、ここで積んだトレーニングが、そのまま世界の舞台につながります。<br><br>とはいえ、いきなりレースに出る必要はありません。ANIMは「運動を続けたい人」の日常づくりから、「本気で戦いたい人」のレース対策まで対応します。</p>
-      </div>
-      <div class="hyrox-stats reveal">
-        <div><div class="num disp">8+8</div><div class="lab">ラン × ワークアウト種目</div></div>
-        <div><div class="num disp">1</div><div class="lab">世界共通のルール</div></div>
-        <div><div class="num disp">60<small style="font-size:1rem">分</small></div><div class="lab">1クラスの目安</div></div>
-        <div><div class="num disp">0</div><div class="lab">経験・年齢の壁</div></div>
-      </div>
+    <div class="sec-head">
+      <p class="eyebrow" lang="en">Classes</p>
+      <h2 id="classes-title">クラス・利用方法</h2>
+      <p>利用方法は4つ。コーチがつくかどうか、メニューを誰が決めるかが違います。サービスごとに時間が異なります。</p>
     </div>
-  </div>
-</section>
 
-<!-- ===== PROGRAM ===== -->
-<section class="section" id="program">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="eyebrow">PROGRAM</div>
-      <h2 class="disp">3つの入り口。</h2>
-      <p class="jp">はじめての人も、経験者も。今の自分に合ったところから始められます。「思っていたのと違った」をなくすために、それぞれ中身をはっきり書いておきます。</p>
-    </div>
-    <div class="prog">
-      <div class="prog-card reveal">
-        <div class="ph">
-          <div class="prog-tag">はじめての人へ / ビギナー</div>
-          <h3>HYROX Basic</h3>
-          <div class="dur">約60分</div>
-        </div>
-        <div class="body">
-          <p>フォームと動作の習得を中心にした基礎クラス。いきなり追い込むのではなく、正しい動きを身につけてケガなく続けるための土台をつくります。運動を再開したい人にも。</p>
-          <ul>
-            <li>動作・フォーム重視でゆっくり</li>
-            <li>初級〜中級の入り口に最適</li>
-            <li>週末に開講</li>
-          </ul>
+    <article class="svc" aria-labelledby="svc1">
+      <div><p class="svc-num">01</p><h3 id="svc1">コーチ付きクラス<span class="en" lang="en">Coached Class</span></h3></div>
+      <div>
+        <ul class="facts" aria-label="特徴">
+          <li class="coach">コーチあり</li>
+          <li data-cfg="durations.coachedClass">60分</li>
+          <li>はじめての方はここから</li>
+        </ul>
+        <p>コーチが動作を説明し、一人ひとりの負荷を調整します。初心者の方も、まずはこのクラスから。</p>
+        <ul class="class-list">
+          <li><b lang="en">BEGINNER</b><br>HYROXの種目をひとつずつ覚えるクラス。はじめての方はここから。</li>
+          <li><b lang="en">HYROX</b><br>コーチが種目のやり方を解説して、みんなでサーキット。</li>
+          <li><b lang="en">WOMEN’S</b><br>女性だけのHYROXクラス。<span data-cfg="schedule.womens"></span></li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://anim.stores.jp/reserve/animmovement_ikenoue/booking_pages" target="_blank" rel="noopener" data-book="beginner" data-label="BEGINNERを予約">BEGINNERを予約<small>STORES予約が開きます</small></a>
+          <a class="btn btn-secondary" href="https://anim.stores.jp/reserve/animmovement_ikenoue/booking_pages" target="_blank" rel="noopener" data-book="classes" data-label="クラス一覧から予約">クラス一覧から予約<small>STORES予約が開きます</small></a>
         </div>
       </div>
-      <div class="prog-card reveal">
-        <div class="ph">
-          <div class="prog-tag">走って・鍛える</div>
-          <h3>HYROX Class</h3>
-          <div class="dur">約60分</div>
-        </div>
-        <div class="body">
-          <p>ラン込みのHYROX形式でしっかり追い込む通常クラス。日常の運動習慣づくりから、レースに向けた実戦的なトレーニングまで。強度は選べるので、初心者と経験者が同じ場所で高め合えます。</p>
-          <ul>
-            <li>平日 朝・夜に毎日開講</li>
-            <li>強度スケーリング対応</li>
-            <li>レース対策もここで</li>
-          </ul>
-        </div>
-      </div>
-      <div class="prog-card reveal">
-        <div class="ph">
-          <div class="prog-tag">慣れたら・自分のペースで</div>
-          <h3>Open Gym</h3>
-          <div class="dur">90分 ／ ¥4,000</div>
-        </div>
-        <div class="body">
-          <p>器具を自由に使える自主トレ枠。コーチはつきません。クラスで動き方を覚えたら、自分のメニューでランやレースシミュレーションに使えます。</p>
-          <ul>
-            <li>経験者向け・コーチなし</li>
-            <li>月額会員・Flex Passでも利用可</li>
-            <li>クラスと重ならない時間（平日午前中心）</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+    </article>
 
-<!-- ===== FLOW ===== -->
-<section class="section-sm" style="background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
-  <div class="wrap">
-    <div class="sec-head reveal" style="margin-bottom:30px">
-      <div class="eyebrow">A DAY AT ANIM</div>
-      <h2 class="disp" style="font-size:clamp(1.8rem,4.5vw,2.8rem)">1回のクラスの流れ</h2>
-      <p class="jp">来てから帰るまで。イメージと現実がずれないように。</p>
-    </div>
-    <div class="flow">
-      <div class="flow-row reveal"><span class="n disp">01</span><div><h4>チェックイン & ブリーフィング</h4><p>その日の内容と目標を共有。初めての人にはここで丁寧に説明します。</p></div><span class="t">5 min</span></div>
-      <div class="flow-row reveal"><span class="n disp">02</span><div><h4>ウォームアップ</h4><p>関節を動かし、今日使う動作を体に入れていきます。</p></div><span class="t">10 min</span></div>
-      <div class="flow-row reveal"><span class="n disp">03</span><div><h4>スキル & フォーム</h4><p>種目の動きをコーチがチェック。安全に効かせるコツを習得。</p></div><span class="t">15 min</span></div>
-      <div class="flow-row reveal"><span class="n disp">04</span><div><h4>ワークアウト（ラン + 種目）</h4><p>HYROX形式でメインパート。強度は自分に合わせて調整できます。</p></div><span class="t">25 min</span></div>
-      <div class="flow-row reveal"><span class="n disp">05</span><div><h4>クールダウン & コーヒー</h4><p>ストレッチで整えて、上のカフェへ。ここで生まれる会話も含めてANIM。</p></div><span class="t">5 min +</span></div>
-    </div>
-  </div>
-</section>
+    <article class="svc" aria-labelledby="svc2">
+      <div><p class="svc-num">02</p><h3 id="svc2">みんトレ｜個人参加サーキット<span class="en" lang="en">旧 OPEN CIRCUIT</span></h3></div>
+      <div>
+        <ul class="facts" aria-label="特徴">
+          <li>コーチなし</li>
+          <li data-cfg="durations.minTore">60分</li>
+          <li>用意されたメニュー</li>
+        </ul>
+        <p><span data-status="minTore"></span>1人で予約し、その回に集まった仲間と、用意されたメニューに取り組む枠です。<strong>基本動作と器具の扱いを確認済みの方</strong>が対象です。</p>
+        <span class="btn btn-secondary is-off" data-book="minTore" data-label="みんトレを予約" aria-disabled="true">みんトレを予約<small>予約先設定中</small></span>
+      </div>
+    </article>
 
-<!-- ===== TIMETABLE ===== -->
-<section class="section" id="timetable">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="eyebrow">TIMETABLE</div>
-      <h2 class="disp">スケジュール</h2>
-      <p class="jp">平日は朝と夜、週末は昼に開講。仕事前・仕事後どちらでも通えます。</p>
-    </div>
-    <div class="legend reveal">
-      <span><i class="i-hy"></i>HYROX Class</span>
-      <span><i class="i-ba"></i>HYROX Basic</span>
-    </div>
-    <div class="tt-wrap reveal">
-      <table class="tt">
-        <thead>
-          <tr><th>TIME</th><th>MON</th><th>TUE</th><th>WED</th><th>THU</th><th>FRI</th><th>SAT</th><th>SUN</th></tr>
-        </thead>
+    <article class="svc" aria-labelledby="svc3">
+      <div><p class="svc-num">03</p><h3 id="svc3">OPEN GYM<span class="en">自主トレ利用</span></h3></div>
+      <div>
+        <ul class="facts" aria-label="特徴">
+          <li>コーチなし</li>
+          <li data-cfg="durations.openGym">90分</li>
+          <li>メニューは自分で決める</li>
+        </ul>
+        <p>器具とスペースを使って、自分で決めた内容でトレーニングする利用方法です。基本動作と器具の扱いを確認済みの方が対象です。</p>
+        <a class="btn btn-secondary" href="https://anim.stores.jp/reserve/animmovement_ikenoue/booking_pages" target="_blank" rel="noopener" data-book="openGym" data-label="OPEN GYMを予約">OPEN GYMを予約<small>STORES予約が開きます</small></a>
+      </div>
+    </article>
+
+    <article class="svc" aria-labelledby="svc4">
+      <div><p class="svc-num">04</p><h3 id="svc4">HALF HYROX<span class="en">測定・記録会</span></h3></div>
+      <div>
+        <ul class="facts" aria-label="特徴">
+          <li data-cfg="schedule.halfHyrox">毎週土曜 13:30〜</li>
+          <li>総合タイム・種目別記録を測定</li>
+          <li>参加は任意</li>
+        </ul>
+        <p><span data-status="halfHyrox"></span>総合タイムや種目ごとの記録を測り、前回の自分からの成長を確認する機会です。普段は24時間ジムや公園でトレーニングしていて、<strong>測定だけ参加したい方</strong>も対象です。</p>
+        <span class="btn btn-secondary is-off" data-book="halfHyrox" data-label="HALF HYROXを予約" aria-disabled="true">HALF HYROXを予約<small>予約先設定中</small></span>
+      </div>
+    </article>
+
+    <div class="table-scroll">
+      <table class="compare">
+        <caption>みんトレ と OPEN GYM の違い</caption>
+        <thead><tr><th scope="col"><span class="sr-only">項目</span></th><th scope="col">みんトレ</th><th scope="col">OPEN GYM</th></tr></thead>
         <tbody>
-          <tr>
-            <td>06:30–07:30</td>
-            <td><span class="cell c-hy">HYROX</span></td><td><span class="cell c-hy">HYROX</span></td><td><span class="cell c-hy">HYROX</span></td><td><span class="cell c-hy">HYROX</span></td><td><span class="cell c-hy">HYROX</span></td>
-            <td>–</td><td>–</td>
-          </tr>
-          <tr>
-            <td>08:00–09:00</td>
-            <td><span class="cell c-hy">HYROX</span></td><td><span class="cell c-hy">HYROX</span></td><td><span class="cell c-hy">HYROX</span></td><td><span class="cell c-hy">HYROX</span></td><td><span class="cell c-hy">HYROX</span></td>
-            <td>–</td><td>–</td>
-          </tr>
-          <tr>
-            <td>10:00–11:00</td>
-            <td>–</td><td>–</td><td>–</td><td>–</td><td>–</td>
-            <td><span class="cell c-hy">HYROX</span></td><td>–</td>
-          </tr>
-          <tr>
-            <td>14:00–15:00</td>
-            <td>–</td><td>–</td><td>–</td><td>–</td><td>–</td>
-            <td>–</td><td><span class="cell c-ba">Basic</span></td>
-          </tr>
-          <tr>
-            <td>16:00–17:00</td>
-            <td>–</td><td>–</td><td>–</td><td>–</td><td>–</td>
-            <td>–</td><td>–</td>
-          </tr>
-          <tr>
-            <td>19:15–20:15</td>
-            <td><span class="cell c-hy">HYROX</span></td><td><span class="cell c-hy">HYROX</span></td><td><span class="cell c-hy">HYROX</span></td><td><span class="cell c-hy">HYROX</span></td><td><span class="cell c-hy">HYROX</span></td>
-            <td>–</td><td>–</td>
-          </tr>
-          <tr>
-            <td>20:30–21:30</td>
-            <td><span class="cell c-hy">HYROX</span></td><td><span class="cell c-hy">HYROX</span></td><td><span class="cell c-hy">HYROX</span></td><td><span class="cell c-hy">HYROX</span></td><td><span class="cell c-hy">HYROX</span></td>
-            <td>–</td><td>–</td>
-          </tr>
+          <tr><th scope="row">メニュー</th><td>用意されたメニュー</td><td>自分で決める</td></tr>
+          <tr><th scope="row">一緒に動く人</th><td>その回に集まった仲間</td><td>個人で利用</td></tr>
+          <tr><th scope="row">コーチ</th><td>なし</td><td>なし</td></tr>
+          <tr><th scope="row">時間</th><td data-cfg="durations.minTore">60分</td><td data-cfg="durations.openGym">90分</td></tr>
+          <tr><th scope="row">対象</th><td colspan="2">基本動作と器具の扱いを確認済みの方</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="tt-note reveal">※ 各クラス定員8名・予約制（定員に達し次第締め切り）。予約はInstagramのDM、または各回の予約リンクから。週末はレベル別・レースシミュレーション回も設定予定。</p>
-    <div style="margin-top:22px" class="reveal"><a id="btn-dropin" href="https://ig.me/m/anim_movement" class="btn btn-amber">クラスをドロップインで予約する ¥4,500</a></div>
-    <script>
-      // Stripeの単発決済リンクができたらここに貼る（空ならDMにフォールバック）
-      (function(){ const DROPIN_STRIPE = ""; if(DROPIN_STRIPE){ const b=document.getElementById("btn-dropin"); b.href=DROPIN_STRIPE; b.target="_blank"; b.rel="noopener"; } })();
-    </script>
   </div>
 </section>
 
-<!-- ===== OPEN GYM ===== -->
-<section class="section" id="opengym">
+<!-- 4. 学ぶ・鍛える・測るの循環 -->
+<section id="cycle" aria-labelledby="cycle-title">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="eyebrow">OPEN GYM</div>
-      <h2 class="disp">クラス以外の時間は、<br>自分のトレーニングに。</h2>
-      <p class="jp">Open Gym（オープンジム）は、クラスがない時間帯にスタジオを開放する自主トレ枠。自分のメニューで走って・鍛えたい人、レースに向けて追い込みたい人のための時間です。器具はそのまま使えます。</p>
+    <div class="sec-head">
+      <p class="eyebrow" lang="en">Learn / Train / Measure</p>
+      <h2 id="cycle-title">学ぶ・鍛える・測るの循環</h2>
+      <p>BEGINNERで動きを覚えたら、あとは「鍛える → 確認する → 次に活かす」を繰り返します。くらべる相手は、ほかの誰かより過去の自分です。</p>
     </div>
-    <div class="rwc">
-      <div class="rwc-card reveal">
-        <div class="no disp">1</div>
-        <h3 style="font-size:1.25rem">DMでリクエスト</h3>
-        <p>InstagramのDMに希望の日時を送るだけ。クラスと重ならない枠でご案内します。</p>
+    <div class="cycle">
+      <div class="cycle-entry">
+        <p class="k" lang="en">START</p>
+        <h3>BEGINNERで動作を学ぶ</h3>
+        <p>コーチと一緒に、基本の動きと器具の扱い方を確認します。</p>
       </div>
-      <div class="rwc-card reveal">
-        <div class="no disp">2</div>
-        <h3 style="font-size:1.25rem">予約確定</h3>
-        <p>空きがあれば確定の返信をお送りします。支払いは当日、現金またはPayPayで。</p>
-      </div>
-      <div class="rwc-card reveal">
-        <div class="no disp">3</div>
-        <h3 style="font-size:1.25rem">トレーニング</h3>
-        <p>あとは自分のペースで。ラン・機能的トレーニング・レースシミュレーション、自由に。</p>
-      </div>
-    </div>
-    <p class="tt-note reveal" style="margin-top:26px">※ 1回 ¥4,000（税込・90分）。月額会員・Flex Pass でも利用できます。開放枠は平日午前を中心に、DMでご相談ください。</p>
-    <div style="margin-top:22px" class="reveal"><a href="https://ig.me/m/anim_movement" class="btn btn-amber">DMでOpen Gymを予約</a></div>
-  </div>
-</section>
-
-<!-- ===== RENTAL ===== -->
-<section class="section" id="rental" style="background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="eyebrow">STUDIO RENTAL / 貸出</div>
-      <h2 class="disp">スタジオを、あなたの場に。</h2>
-      <p class="jp">約87㎡の地下スタジオを時間単位で貸し出します。パーソナルトレーナー、フィットネスコミュニティ、チームやサークルの練習、撮影・イベントまで。HYROX器具をそのまま使える環境を、必要な時間だけ。</p>
-    </div>
-    <div class="prog">
-      <div class="prog-card reveal">
-        <div class="ph">
-          <div class="prog-tag">FOR TRAINERS</div>
-          <h3>パーソナル・少人数指導</h3>
-        </div>
-        <div class="body">
-          <p>トレーナーが自分のクライアントを指導する場として。器具付き・完全個室感のある地下空間。</p>
-          <ul><li>時間貸し</li><li>器具利用込み</li><li>定期利用の相談可</li></ul>
-        </div>
-      </div>
-      <div class="prog-card reveal">
-        <div class="ph">
-          <div class="prog-tag">FOR COMMUNITIES</div>
-          <h3>コミュニティ・チーム利用</h3>
-        </div>
-        <div class="body">
-          <p>フィットネスコミュニティやチームの定期練習に。曜日・時間帯を固定した継続利用も対応。</p>
-          <ul><li>定期枠（週次）の設定可</li><li>グループでの利用</li><li>法人契約の相談可</li></ul>
-        </div>
-      </div>
-      <div class="prog-card reveal">
-        <div class="ph">
-          <div class="prog-tag">FOR EVENTS</div>
-          <h3>撮影・イベント</h3>
-        </div>
-        <div class="body">
-          <p>ワークショップ、イベント、撮影ロケーションとして。独特の地下スタジオの雰囲気を丸ごと。</p>
-          <ul><li>スポット利用</li><li>撮影・収録に</li><li>要相談</li></ul>
-        </div>
-      </div>
-    </div>
-    <p class="tt-note reveal" style="margin-top:26px">※ スペースレンタル・グループセッション・少人数貸切は別途お見積り。料金・空き状況はDMでご相談ください。</p>
-    <div style="margin-top:22px" class="reveal"><a href="https://ig.me/m/anim_movement" class="btn btn-ghost">DMで貸出について問い合わせる</a></div>
-  </div>
-</section>
-
-<!-- ===== PRICE ===== -->
-<section class="section" id="price" style="background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="eyebrow">PRICE</div>
-      <h2 class="disp">料金</h2>
-      <p class="jp">通う頻度に合わせて選べる月額プランと、使う分だけの回数券（Flex Pass）。CLASS・Open Gym どちらにも使えます。はじめての方は、まずビギナークラス（Class Drop-in ¥4,500）から。</p>
-    </div>
-    <div class="price-top reveal">
-      <span>入会金・事務手数料 <b>¥0</b></span>
-      <span>表示はすべて税込</span>
-    </div>
-
-    <div class="plans">
-      <div class="plan reveal">
-        <h3>Monthly 4</h3>
-        <div class="freq">月4回</div>
-        <div class="amt">¥14,500 <small>／月</small></div>
-        <div class="yen">税込・いつでも解約OK</div>
-        <ul><li>CLASS / Open Gym に利用可</li><li>週1で運動習慣をつくる</li></ul>
-      </div>
-      <div class="plan feat reveal">
-        <div class="badge">人気</div>
-        <h3>Monthly 8</h3>
-        <div class="freq">月8回</div>
-        <div class="amt">¥25,000 <small>／月</small></div>
-        <div class="yen">税込・いつでも解約OK</div>
-        <ul><li>CLASS / Open Gym に利用可</li><li>体が変わる頻度</li></ul>
-      </div>
-      <div class="plan reveal">
-        <h3>Unlimited</h3>
-        <div class="freq">回数無制限</div>
-        <div class="amt">¥33,000 <small>／月</small></div>
-        <div class="yen">税込・いつでも解約OK</div>
-        <ul><li>CLASS・Open Gym 通い放題</li><li>レース対策に</li></ul>
+      <div class="loop-wrap">
+        <svg viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+          <defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#FF7A1A"/></marker></defs>
+          <path d="M150 52 A72 72 0 0 1 166 128" fill="none" stroke="#E7BF97" stroke-width="2.5" marker-end="url(#ah)"/>
+          <path d="M130 170 A72 72 0 0 1 70 170" fill="none" stroke="#E7BF97" stroke-width="2.5" marker-end="url(#ah)"/>
+          <path d="M34 128 A72 72 0 0 1 50 52" fill="none" stroke="#E7BF97" stroke-width="2.5" marker-end="url(#ah)"/>
+        </svg>
+        <ol class="loop">
+          <li><p class="k" lang="en">TRAIN</p><h3>コーチ付きクラス／みんトレで鍛える</h3><p>みんトレは基本動作を確認済みの方向け<span data-status="minTore" data-short></span></p></li>
+          <li><p class="k" lang="en">CHECK</p><h3>日々の記録・HALF HYROXで成長を確認</h3><p>測定への参加は任意です</p></li>
+          <li><p class="k" lang="en">NEXT</p><h3>次の目標・負荷・参加枠へ反映</h3><p>コーチと相談しながら決めます</p></li>
+        </ol>
+        <p class="loop-back">↻ また鍛える</p>
       </div>
     </div>
 
-    <div class="drop">
-      <div class="plan reveal">
-        <h3>10 Flex Pass</h3>
-        <div class="amt">¥39,800</div>
-        <div class="yen">税込・¥3,980／回・有効期限3ヶ月</div>
-        <ul><li>回数券・10回分</li><li>CLASS / Open Gym どちらでも</li></ul>
-      </div>
-      <div class="plan reveal">
-        <h3>20 Flex Pass</h3>
-        <div class="amt">¥76,000</div>
-        <div class="yen">税込・¥3,800／回・有効期限2027年1月末まで</div>
-        <ul><li>回数券・20回分</li><li>CLASS / Open Gym どちらでも</li></ul>
-      </div>
-    </div>
-
-    <div class="drop" style="margin-top:14px">
-      <div class="plan reveal">
-        <h3>Class Drop-in</h3>
-        <div class="amt" style="font-size:1.9rem">¥4,500 <small>／回</small></div>
-        <div class="yen">税込・単発でクラス参加</div>
-        <ul><li>旅行者・HYROX経験者向け</li></ul>
-      </div>
-      <div class="plan reveal">
-        <h3>Open Gym</h3>
-        <div class="amt" style="font-size:1.9rem">¥4,000 <small>／回</small></div>
-        <div class="yen">税込・90分・自主トレ枠（DM予約）</div>
-        <ul><li>経験者向け・コーチなし</li></ul>
-      </div>
-    </div>
-
-    <div class="drop" style="margin-top:14px">
-      <div class="plan reveal" style="justify-content:center;align-items:flex-start;background:transparent;border-style:dashed">
-        <h3 style="color:var(--mut)">GROUP / 貸切・団体</h3>
-        <div class="yen" style="margin-top:8px">スペースレンタル（貸切）¥33,000／コーチ付き¥43,000／グループセッション¥45,000。法人・定期利用はDMでご相談ください。</div>
-      </div>
-    </div>
-
-    <p class="price-fine reveal">※ 表示はすべて税込。単発メニューの支払いは当日、現金またはPayPay。月額会員はカードの継続課金（いつでも解約可・解約手数料なし）。<br>※ はじめての方はビギナークラス（Class Drop-in ¥4,500）から。最新のスケジュールはInstagram（@anim_movement）で。</p>
-
-    <!-- FOUNDING MEMBER -->
-    <div class="founding reveal">
+    <div class="cycle-notes">
       <div>
-        <div class="eyebrow">FOUNDING MEMBER</div>
-        <h3 class="disp">オープンをつくる、最初の15人。</h3>
-        <p>ANIMの立ち上げメンバーを募集中。特別価格や優先予約など、創業メンバーだけの条件を用意しています（内容は調整中）。この場所を一緒に育てたい人へ。</p>
+        <h3>ANIM LOG<span data-status="animLog"></span></h3>
+        <p>トレーニングの記録・測定結果・レベルを管理する仕組みです。過去の自分の記録と比べて、成長を確かめられます。</p>
       </div>
-      <div class="slots">
-        <div class="n disp">15</div>
-        <div class="l">SLOTS ONLY</div>
+      <div>
+        <h3>「体力レベル」と「参加条件」は別のもの</h3>
+        <p>体力レベルは、記録や測定から自分の現在地を知るための目安です。みんトレ・OPEN GYMの参加条件は「基本動作と器具を安全に扱えること」で、体力の高さは問いません。</p>
+      </div>
+      <div>
+        <h3>測定は必須ではありません</h3>
+        <p>HALF HYROXなどの測定は、成長を確かめたい人のための機会です。測定に参加しなくても、クラスは利用できます。</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===== ACCESS ===== -->
-<section class="section" id="access">
+<!-- 5. 料金 -->
+<section id="price" aria-labelledby="price-title">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="eyebrow">STUDIO / ACCESS</div>
-      <h2 class="disp">地下に、その場所はある。</h2>
+    <div class="sec-head">
+      <p class="eyebrow" lang="en">Price</p>
+      <h2 id="price-title">料金</h2>
+      <p>はじめての方は、まず都度利用（Class Drop-in）でBEGINNERクラスへ。通う頻度が決まったら月額プランや回数券を選べます。</p>
     </div>
-    <div class="access-grid">
-      <div class="access reveal">
-        <p class="lead" style="margin-bottom:26px">約87㎡の地下スタジオ。上の階はカフェ。派手さより、集中できて、帰りたくなる空間を。少人数制なので、混雑に流されず自分のトレーニングに向き合えます。</p>
-        <dl>
-          <dt>Address</dt><dd>東京都世田谷区代沢2-42-10 B1F<small>@arvo.corp の入る建物の地下です</small></dd>
-          <dt>Access</dt><dd>京王井の頭線「池ノ上駅」徒歩30秒<small>小田急線・井の頭線「下北沢駅」徒歩8分</small></dd>
-          <dt>Space</dt><dd>地下スタジオ 約87㎡<small>1F はカフェ（Run + Workout + Coffee）</small></dd>
-          <dt>定員</dt><dd>1クラス8名まで<small>少人数制・コーチが全員の動作を見ます</small></dd>
+
+    <div class="tablist" role="tablist" aria-label="料金の種類" hidden></div>
+    <div class="no-js-panels" id="price-panels">
+      <!-- JS無効時の表示用。JSが動くと ANIM_CONFIG.prices から再描画されます（値は同じにしておく） -->
+      <div class="panel" id="panel-dropin" data-tab="都度利用">
+        <h3 class="panel-title">都度利用</h3>
+        <ul class="plans">
+          <li><span class="plan-name"><span class="en">Class Drop-in</span></span><span class="plan-price">¥4,500<small>／回</small></span><span class="plan-detail">コーチ付きクラス1回（BEGINNER・HYROX・WOMEN’S）</span></li>
+          <li><span class="plan-name"><span class="en">Open Gym</span></span><span class="plan-price">¥4,000<small>／回</small></span><span class="plan-detail">コーチなしの自主トレ利用1回（90分）</span></li>
+        </ul>
+      </div>
+      <div class="panel" id="panel-monthly" data-tab="月額プラン">
+        <h3 class="panel-title">月額プラン</h3>
+        <ul class="plans">
+          <li><span class="plan-name"><span class="en">Monthly 4</span></span><span class="plan-price">¥14,500<small>／月</small></span><span class="plan-detail">月4回・週1ペース</span></li>
+          <li><span class="plan-name"><span class="en">Monthly 8</span></span><span class="plan-price">¥25,000<small>／月</small></span><span class="plan-detail">月8回・週2ペース</span></li>
+          <li><span class="plan-name"><span class="en">Unlimited</span></span><span class="plan-price">¥33,000<small>／月</small></span><span class="plan-detail">回数無制限</span></li>
+        </ul>
+        <p class="note panel-note">対象：コーチ付きクラス・OPEN GYM・みんトレ（みんトレは提供開始後）</p>
+      </div>
+      <div class="panel" id="panel-flex" data-tab="回数券">
+        <h3 class="panel-title">回数券（Flex Pass）</h3>
+        <ul class="plans">
+          <li><span class="plan-name"><span class="en">10 Flex Pass</span></span><span class="plan-price">¥39,800</span><span class="plan-detail">10回分（1回あたり¥3,980）／有効期限：購入から3ヶ月</span></li>
+          <li><span class="plan-name"><span class="en">20 Flex Pass</span></span><span class="plan-price">¥76,000</span><span class="plan-detail">20回分（1回あたり¥3,800）／有効期限：2027年1月末まで</span></li>
+        </ul>
+        <p class="note panel-note">対象：コーチ付きクラス・OPEN GYM</p>
+      </div>
+    </div>
+
+    <ul class="price-common" id="price-common">
+      <li>表示はすべて税込です。</li>
+      <li>入会金・事務手数料はかかりません。</li>
+    </ul>
+    <div class="btn-row" style="margin-top:28px">
+      <a class="btn btn-primary" href="https://anim.stores.jp/reserve/animmovement_ikenoue/booking_pages" target="_blank" rel="noopener" data-book="beginner" data-label="はじめての方｜クラスを予約">はじめての方｜クラスを予約<small>STORES予約が開きます</small></a>
+    </div>
+  </div>
+</section>
+
+<!-- 6. 法人・団体利用 -->
+<section id="corporate" class="corp" aria-labelledby="corp-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" lang="en">For Teams</p>
+      <h2 id="corp-title">会社の仲間と、大人の部活。</h2>
+      <p class="lead" style="color:var(--ink)">それぞれのペースで挑みながら、仲間と声をかけ合う。HYROXをベースにした、みんなで汗をかくチームオフサイト。</p>
+    </div>
+
+    <h3 class="sr-only">ご利用シーン</h3>
+    <ul class="uses">
+      <li>チームビルディング</li>
+      <li>新入社員交流</li>
+      <li>部署間交流</li>
+      <li>定期的な運動機会</li>
+    </ul>
+
+    <div class="corp-options">
+      <div class="corp-option">
+        <p class="tag">おすすめ｜初心者も参加しやすい</p>
+        <h3>コーチ付きグループセッション</h3>
+        <p>ANIMのコーチが進行し、動作の説明から負荷の調整まで行います。ペアやグループに分かれて、みんなで楽しく取り組む内容です。運動習慣がない方が混ざっていても、それぞれのペースで参加できます。内容はご相談に応じて調整します。</p>
+        <dl data-corp="groupSession">
+          <dt>所要時間</dt><dd>60分</dd>
+          <dt>人数</dt><dd class="tbd">お問い合わせ時にご案内します</dd>
+          <dt>料金</dt><dd class="tbd">お問い合わせ時にご案内します</dd>
         </dl>
       </div>
-      <div class="studio-visual reveal">
-        <div class="disp">STUDIO PHOTO</div>
-        <div style="font-size:.82rem">COMING SOON — 最新の様子はInstagramで</div>
+      <div class="corp-option sub">
+        <p class="tag">場所のみ</p>
+        <h3>スタジオ貸切</h3>
+        <p>コーチはつかず、スペースと器具のみをご利用いただく形です。進行は皆さまで行っていただきます。</p>
+        <dl data-corp="spaceRental">
+          <dt>所要時間</dt><dd class="tbd">ご相談ください</dd>
+          <dt>人数</dt><dd class="tbd">ご相談ください</dd>
+          <dt>料金目安</dt><dd class="tbd">ご相談ください</dd>
+        </dl>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- ===== FAQ ===== -->
-<section class="section" id="faq" style="background:var(--bg-2);border-top:1px solid var(--line)">
-  <div class="wrap" style="max-width:820px">
-    <div class="sec-head reveal">
-      <div class="eyebrow">FAQ</div>
-      <h2 class="disp">よくある質問</h2>
-    </div>
-    <div class="reveal">
-      <div class="faq-item"><button class="faq-q">運動経験がなくても大丈夫ですか？</button><div class="faq-a"><p>はい。HYROX Basic（ビギナークラス）は、まさに初心者の方のためのクラスです。動きはひとつずつ説明し、強度もその場で調整します。「ついていけないかも」という心配はいりません。</p></div></div>
-      <div class="faq-item"><button class="faq-q">HYROXをやったことがありません。どこから始めれば？</button><div class="faq-a"><p>まずはビギナークラス（HYROX Basic）がおすすめです。Class Drop-in ¥4,500 で1回から参加でき、雰囲気と強度を確かめてから続けるか決められます。その後は Basic → 通常クラスへと自然にステップアップできます。</p></div></div>
-      <div class="faq-item"><button class="faq-q">持ち物は何が必要ですか？</button><div class="faq-a"><p>動きやすい服装、室内用シューズ、タオル、飲み物があればOKです。着替えスペースはあります（シャワーはありません。汗拭きシートの持参がおすすめです）。</p></div></div>
-      <div class="faq-item"><button class="faq-q">予約はどうすればいいですか？</button><div class="faq-a"><p>InstagramのDM（@anim_movement）から受け付けています。ページ下の「クラスを予約」からどうぞ。希望の日時を送っていただければ折り返しご案内します。</p></div></div>
-      <div class="faq-item"><button class="faq-q">どのくらいの頻度で通えばいいですか？</button><div class="faq-a"><p>週1回からでも変化は出ます。まずは Monthly 4（月4回・¥14,500）で習慣化し、慣れてきたら Monthly 8（月8回・¥25,000）や Unlimited（¥33,000）に上げるのが続けやすい流れです。都度払いなら Class Drop-in ¥4,500、回数券の Flex Pass（10回¥39,800／20回¥76,000）もあります。</p></div></div>
-      <div class="faq-item"><button class="faq-q">レースに出る予定はないのですが、参加できますか？</button><div class="faq-a"><p>もちろんです。ANIMに通う人の多くは「健康・体力づくり」「運動習慣」が目的。レースはあくまで選択肢のひとつです。走って鍛えて、気持ちよく続ける——それで十分です。</p></div></div>
-      <div class="faq-item"><button class="faq-q">Open Gym（自主トレ枠）はどう使えますか？</button><div class="faq-a"><p>InstagramのDMに希望日時を送ってください。クラスと重ならない枠（平日午前中心）でご案内します。1回¥4,000（90分）、月額会員・Flex Pass でも利用できます。自分のメニューで走る・鍛える・レースシミュレーションに使えます。</p></div></div>
-      <div class="faq-item"><button class="faq-q">スタジオを借りることはできますか？</button><div class="faq-a"><p>はい。約87㎡の地下スタジオを貸し出します（スペースレンタル／グループセッション／少人数貸切）。料金は内容・人数に応じて別途お見積り。パーソナル指導、チーム練習、撮影・イベント、定期利用・法人契約まで、DMでご相談ください。</p></div></div>
+    <p class="lead">体力差があっても大丈夫。重さや回数をそれぞれに合わせて、一緒に取り組めます。</p>
+    <p class="note">人数・料金などの詳細は、お問い合わせ時にご案内します。人数や日程が決まっていなくても、お気軽にどうぞ。</p>
+    <div class="btn-row" style="margin-top:20px">
+      <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSe4JtEIQL5ZMN2RcVuDofuwtzs4ZSbDgZiuh3NLsJUvmky59g/viewform" target="_blank" rel="noopener" data-cfg-href="inquiryForm">法人・団体利用を相談する<small>問い合わせフォームが開きます</small></a>
     </div>
   </div>
 </section>
 
-<!-- ===== FINAL CTA ===== -->
-<section class="cta-band" id="reserve">
-  <h2 class="disp">まずは、動いてみる。</h2>
-  <p>迷っているなら、まずビギナークラスへ。Class Drop-in ¥4,500、持ち物は服とシューズだけ。座ったままでは何も変わりません。</p>
-  <div class="hero-cta" style="justify-content:center">
-    <a href="https://ig.me/m/anim_movement" class="btn btn-dark">クラスを予約する</a>
-    <a href="https://www.instagram.com/anim_movement" class="btn btn-ghost">Instagramを見る</a>
-  </div>
-  <p style="font-size:.78rem;margin-top:18px;opacity:.7">ビギナークラスは毎週日曜。各回定員8名。最新はInstagram（@anim_movement）で。</p>
-</section>
-
-<!-- ===== FOOTER ===== -->
-<footer>
+<!-- 7. よくある質問 -->
+<section id="faq" class="faq" aria-labelledby="faq-title">
   <div class="wrap">
-    <div class="foot">
-      <a href="#top" class="brand disp">ANIM<span class="dot"></span><small>MOVEMENT&nbsp;CLUB</small></a>
-      <div class="foot-links">
-        <a href="#concept">CONCEPT</a>
-        <a href="#program">PROGRAM</a>
-        <a href="#timetable">スケジュール</a>
-        <a href="#price">料金</a>
-        <a href="#access">アクセス</a>
-        <a href="https://www.instagram.com/anim_movement">Instagram</a>
-      </div>
+    <div class="sec-head">
+      <p class="eyebrow" lang="en">FAQ</p>
+      <h2 id="faq-title">よくある質問</h2>
     </div>
-    <p class="foot-note">東京・世田谷 池ノ上／HYROX STUDIO 　©2026 ANIM MOVEMENT CLUB</p>
+    <details>
+      <summary>運動経験がなく、HYROXも知りません。参加できますか？</summary>
+      <p>はい。はじめての方はBEGINNERクラスにご参加ください。コーチが動作を説明し、重さや回数をその人に合わせて調整します。</p>
+    </details>
+    <details>
+      <summary>みんトレとOPEN GYMはどう違いますか？</summary>
+      <p>どちらもコーチはつきません。みんトレは用意されたメニューに、その回に集まった仲間と取り組む60分の枠です。OPEN GYMは自分で内容を決めて行う自主トレ利用です。どちらも基本動作と器具の扱いを確認済みの方が対象です。</p>
+    </details>
+    <details>
+      <summary>測定（HALF HYROX）に参加しないとクラスを使えませんか？</summary>
+      <p>いいえ。測定への参加は任意です。成長を数字で確かめたいときにご利用ください。</p>
+    </details>
+    <details>
+      <summary>普段は別のジムで鍛えています。測定だけ参加できますか？</summary>
+      <p>はい。HALF HYROXは、24時間ジムや公園などでトレーニングしている方の測定参加も対象です。</p>
+    </details>
+    <details>
+      <summary>月額プラン・回数券はどのサービスに使えますか？</summary>
+      <p>月額プランは、コーチ付きクラス・OPEN GYM・みんトレ（提供開始後）にご利用いただけます。回数券（Flex Pass）は、コーチ付きクラスとOPEN GYMにご利用いただけます。</p>
+    </details>
+    <details>
+      <summary>会社やサークルでの利用はできますか？</summary>
+      <p>はい。コーチ付きのグループセッションと、場所のみの貸切があります。<a href="#corporate">法人・団体利用</a>からご相談ください。</p>
+    </details>
+  </div>
+</section>
+
+<!-- 8. アクセス -->
+<section id="access" class="access" aria-labelledby="access-title">
+  <div class="wrap access-grid">
+    <div>
+      <div class="sec-head">
+        <p class="eyebrow" lang="en">Access</p>
+        <h2 id="access-title">アクセス</h2>
+      </div>
+      <dl>
+        <div><dt>STATION</dt><dd>京王井の頭線「池ノ上駅」徒歩30秒<small>下北沢駅 徒歩8分／代々木上原駅 徒歩20分</small></dd></div>
+        <div><dt>ADDRESS</dt><dd>東京都世田谷区代沢2-42-10 B1F<small>1階にカフェが入る建物の地下です</small></dd></div>
+        <div><dt>CONTACT</dt><dd>Instagram DM：<a href="https://www.instagram.com/anim_movement" data-cfg-href="instagram" rel="noopener">@anim_movement</a><small>最新のお知らせもこちら</small></dd></div>
+      </dl>
+    </div>
+    <div>
+      <p><a class="btn btn-secondary" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E4%BB%A3%E6%B2%A22-42-10" rel="noopener" target="_blank">Googleマップで開く<small>新しいタブで開きます</small></a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <a href="#top" class="brand foot-brand" aria-label="ANIM MOVEMENT CLUB トップへ"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACiCAYAAADGB8YmAAAvmUlEQVR42u19Z5hkR3nu+53uyTMbtEmrsMppJa0isELIIKJNEAgTLlhgwIDANsE2xhguJl2y78XYxmDCgyQwyIDIQSYIhCKSQDnnsKuweXLq/u6P8xb7qqjT3TPTO6vVnnqefrqnp0+dOlVfjkA5HjXc3dzdyp0oRznKUY5ylKMc5ShHOcpRjnKUoxzYbUwhlXInyrEzgC8rd6EcOxX43H2Zuz/d3TvKXSnHfAPfk9z9Cs/HS/hdpZ33mS9Px2zuw/VV3b3Cl812LvXsPJY4iz7XY2ZBfD/O3e8l8NXd/d38vtomwOveVWXi2QBhDHQ8+GxnP4eO6mNgY6tmNuXuBwD4LIBVACYBdAJYSeCrzxX4zKzu7ie4+2EAzgLgAGBmvgM3ei8Aj5jZVCvXmJm7+ykA1gL4HYAhALeZ2VZ5BmtlzfL7KoAuAEvN7F691zyfc+BwdX6uz+caGmKDu/e5+0WkfNN8H3L3T7t731xZEN+PcPdvufuwu39lLnPOgKJ/o1UxIrAld/8pn38d33/p7h9192uIPE0VNbn/W9z9Rne/zt1vcPd3EdF3b2VP5L093f157v5VbvYEWe+0u9fc/dlzkQGDvOfuh7v7gxGAP6Pd8qXIXJm797r7Te5+9UyA3d0vdPdRrrPOfZjgmr/r7h2N5pK9/Sd/9BjnXFdxbdl8nDP340Cu/bvufpm7n+Puy3Y28O3h7rdHGzQhm+3ufuRcsFUowdc53xjnr7n7pTsi9Eru+VlBqobPIde8kmsMgFd390F3H3H3reQKxxfNJfM8292nONegIN1WAvdx80EFZT1f9D8cn0Dgy/PJdimXLAZwLoClALZRxqvwvZPymQPomaPcV3P35QBexLm7Oe8UgPVm5u2UQ7jhdVLXVwMY5PM8jz/JmogKr+Iaa1znNgDGfXAAY03k4bq79wB4E+/VCWBA7jsK4CoAD4Tb7mARK5z1M/gsNQD38znWzCsAckHm7gsA/BeAEwBsAtDHddQIhOBnA3BAs4Nrcs8eAP8ogAceSheAIwMbaCMlCIL1+wD0Agh2zBObHHi4bqt8Z1xnQMYBACMANjdSYnjfw3m9zuUAlgA4EsBL5rKvLY6M6/knAHtzXQZgORHqkZ1i+3H3F5C9bBZzS40suM7vJvn+8dmYYYTNr5Y560L+A0v6cLsAUO55Jtc/Lfe50t37U7KgXLfW3R/hOusiC7uw8gl3/1Qwp0SKXGB3J5P91uW9Ls+/wd0/sCPk34JnGuH5evRML5pvFhyw/FBi42K+jwKYlrW4sJkDZrsHfF8H4NIGv3kSN8vbJFosBfAhUj4TKlRrRCn4/qcAlgn1D/+bBDBOsWEbgAWBokXiQ7jmBJrXpnmdy/PVSX1Od/cOiii2gzjdQgBfJeXTc60A+A6AH+4MGfAQAE8XeS+wmQ5hVyaseHKWtwrKxRoAR0UHpAc23SY5KFCjp1KurUV7e72ZDRfY3wIQrOVaLIFIU3xdDuCNZjbdYC0HCrAF5Mpk3j7aWhfuoGOumFkNwLsBHBQRlyBqHQ7gCfMGgNzgYwC8AcDTZKOd2LoJwIPynbdAORpDYH7QT+RG1wuoztEAFtIAPCdKIPdLAdBICgkEIHsAHBxRzWC8rVCGXUTAsQJADn/3y/Udgsx6/6Hod20Ts8xs2t1fDOBvCHzxvZ37Meruls2T2SUD8CQAr4hIctDsPpsQmmcFgMIOFwB4ThG88N4rSXnmouhk1PZWATitYK7pgsMOv3se2a9SLV2rifZuBQhTl98HT1JHAvkeJsIf1E4AlH1YAeA/eO8sep46Cc5ZZnYtgMqOtgNlZhbkjjMA7CMyTmANXwVwC4A9hS3PhS2GZ3o71f96AXCFex0z1+ckNXomWYtHVAwAjiVi1BKIAACHiVii4kFgv2P8fBUPOVMKKG68RaTCVdnDmF0v4DO/qt3yH9f0DwBWyDkr+w/Pt0+4dzYPNr8FAL4E4CliagmHdCeAd4pP2iJ2smE2yg6xsTdSaIrGM+U6m92j+gBlzXrEEoMS8Z8F9sbwXU8DKj0OYCKwVAKxFQDyEiKynmtnpAQEqvibdtlAuW9Ot+nzE7JsGB18nh/y3jvGEh4wlAfzTQAvIyZWIkr1ATPbCuCICEPCuHeWmBi0rUoDJAvfH+bu/bM5DKFEa0h5soj6hQNf6e6dCXNSAPrjE+wwIGpFDNN7FNgTw3WHRwpeTPGnBbBfRCOxt4EShn04nXIqIqo3wXsPA/iFmV0SHAXZDqR83QDeBeDZZCMVWdAU2cmPaR9bG2tS/N22mVjshRUNcCMmWpBxlpFlzEYecqE8AwVrdeRekSdH9rpMFJenCMVUthm8N8Gss6lAxgzrPonmLSPQ1gV4K6SGGb9/NoC3CrLO1eO0BsC/ivHcBAk7xTLwHY2O2VEUsBvACwC8WQRPxYhOAJeb2SYAq0UzrsgG64bPVP47BcDJwn6KFJE6N+yY2SgiQjWPALB/AvAyanwfMLNfRVReTTf9CapVEytBP5H2/AZADipVevgZgbmWoEoudtZ2sOKPE/hjE1RFNPJeAHsG9tt2ABRSfjCAv6XA65HWawBuAvAp/n4TgIsFIBRABmZJkZ5CqlZvQtXCek6c6UFImNdiAtGC6JDD84wAuDUyxuvn1ZHpCSITV0WjHQJwTdE6uZ5YwQsIFrP+YKj+apviLNeS+rrY+iaj8xynqW2JPkPbKSA39ekAjhU5zESzqwD4opndxUsGAVwnh1YTjB2eBevvJ0BUW2Cp4f/PdPeuGSoiJlRneQFVMgC3AbhDZFNd60Bwyhew1UA5JgH8GMDh7t4bAlNlrhr3fVkEoFkDJK0QKOYEg3x/uRi2gyMh3v9pAFsAXJBiWe1UPJ6DPAAAERY4//5vAOe4e5Wb9lcA/jhS2wNFmI1s9hJsd/dZCyy7Tqv8k7iebIab/xDyCA9LaMFTAC4mwFQS+34cckf9dAMboQO4D3kQwinBcxIrTe6+l8jS1uSZMwLfce7eORsWTKOzu/vbAbwy8QyqkE2Tih8B4I/aDoCRL/QfI1PApCzuOgB/QdkvjIXE3ErChnbITIhvsLkhd4fVWwTcIA+dPsvH3wfb3V+xF6QKYN8G1+7P31QSa3XRXPcC8BYA15jZRHRuJsC8JPIyNRI7NvOcupSizjDUagWAN5IDKIJNkqAEV2eNADgO4De67qxNwOfu3gvgzyn818g6OoUk3wPgtWY2QmoQ2OwWAOsja3kHKcs5BeaZZhTJm7AfJDD1OaQG9RkC/BFiRor/nwG4rMk6Hom8BeHARvleFc2yUQjTgoQMra6v2Ai+ghr25BzMLs+itWGqwJM1zufoEpFiQbtlwOD4PwDA64X3OwXnCjfgNWZ2K0l3TTDpAgDfKohkubNV5YBIUCU7tSZAUyTLHcp5shYN0EYWmtIyMwDnATgruKkSz6gKgkfac5/spQG4AsBvEwiplL8rgUD1hI85WBxeL4b4bAYEp0aC82ZqttVo/RXheiHIZIwA/9y2KyHEhlOJDTVZzCDf32RmF1Luq8k1VVLJPSPtDWQ7S2eofS+hWwsJijJJKlwviIpZRFm0qcwpMlgG4MUSxRzLf182s7Hgv00gyzFEXI8iRhRYpmjPvBbAWIJVOjnKEQVUtkYgyRImohtEs67PgOBUKWo9OTL7KFepCgcMMv29AL7YNhYsst9aYkOHsJ5RUocfm9l/EfimI4CpUHZJHXwPtruoWpVP1iYs8RpV8lsAP29ARfZiNYZWD2NFQosN114J4OogLyWQpRJZCRDZAPVzDcCvzGxS2N/v95/Iuipah96nVuDm6wGwagYJUyaxnM8rkFk17q8iFH6EotbzCAv1OUXDiBlgX2LDat4s+D9DDsBHZeHxWEzqsTWBuR0SOdNqPsYa2g49iiAJm3IHbZCewFgA+LMWw7PC7/eL7qfG1xEAGxIuPnWbrS0QMaaEk4wB2Ajg7sRvTX4/nfh/oP4TBc+xBsCJM9D+AyV/Kil3UXDFQ1xzcL9NU6Q4KRi/AxfJ5hL1ysU8h3JETTBgklj5bTO7nL+tFQjjIyInxMbY+gz8sasBvK3ggMa4pkv5bg004t4WqK4CEQrkrhEm3BclgW+NTFQ6ugWBugDcSMRJARgoV61OrHsSwF0JQAkI8xCA77ciZ0vAwQDyYNNFkZhj8lpIoJ8Q9tsH4Ptm9gINqM1mK/ORhB4L4B3CKisSfHkngDcWhLyHTVqE3MFeTVCXzhmu7zDKgLE80sH1TZGK/Ap5VphS5fD7PWlSKATA4HEgq35Tgzi/3xbssR5abxMgH+L74iJtles5nc9YS7g8xxI+dRVP9m3AoVKa76kUm+rC8YKYEfz8fTzXEWq9FQLjL9SGOJcgzCXuvj+NyIcJz99C0tsD4B8Y6dKoDMQAcrfZPlGAKrj5W1rAzvC/UwvCr8Kh/LeZXU+g35SYN1Dv1ze5ZziIk5EHEtQjo3FGw/FXCuYJvz1N4geLzqGLQDoBYFLjAIWydopPN6Z+YwSWpQXhbrfTHpg1igYSu99C5C7W4cSaM85VldyTPWX/awDe6+5HU4ueeTACs9q6uXHHIE/xq0n0yiRvei2A74byalLpKRNSbhRKrxSXUCZANCjA2Mz7cgD9uVYQK2fUgIN8cl+COgU2ckiLFOHkhA9XbZnbmoRObW2ifdaoNdYAXEYASdna9kc6ujkY9s8F8LNoreG5jwHwwWBIb2B+CgD6Fsp/PQk58wrxCLnIsYFKbgTwE4oXM/eECMYt541WEBDrxIgg7HcD+KCZ1c1sin7K8AoO+DBX0NC6G3gCWhlHYHtMnbK4IGv8nAhhZI1XNrjXxhYCXivI/d1FgaGrUJxzEbwOSyKWiShoA2RlXwXwk0REdSaI0B3NFfZ2A4Cvi9wbU/xFyFMlxlsIt1pB7uARxTci2x7Ic2xM4jBrsq/3MQj2SvWLV2fo7QgpgUsBvFXizcbF1XIrgLvc/SSyj+VczBQF4hvIThZynqooIsE0YGK7a2YMzjhPykUVNMkvmtktTEUcpPgwIR4GiCtpmVTssij0PUR/7CluQktQ0U+b2QNiJkmNw5u4zAJijyFPWSiqarW//D5OQPoe8rjLd0bZaeH/oyQW9zdaK+1+7yjIpBvjXAdHHEDjOp2iVtXdP6sppTMtzxZKRLyG7HdSKE0HsaAC4BIKn+N8LZKFXUcvR5+UjuiPhGejiWNvmk7+4KAEKTpok+pLyGMVIsRlpDrTrJZwD78/Ug4tCNJPA/Bld391A/b5TIm9yyLvx/0APhbZ25AITd9HqETqHnWu83UAzqUhX2169ajqQhbllNRog13v7hdSFuyJTEZVAMsZyPBgAuEqpH4voImqIzIsm4hgwevVG5mEakKhL5PAjFrLAMiD7qLw/lrkCUbjnHiChx/8fJP826UMRk0O61i+FNNrEfCB2DnZREt05Jl2TxINzCQQdZIbs1Fse4Y8sPNwSQaK5cXTAOxhZhslsSqwzw4ALxRh2yLWeSGAzSmKEkWLH1jEorlP64nQPwVwuRq0o+CPtZH8HObcCiBUIr03Outwjw4A7ydF+ogCRpTl9iqebV8EeA9xnmXIw872k/tXhTiF8707fuaZKCEDxKI3k6JVRFMbiFiQRkF4FB+mYeKxUKwR0UNi0mmU0HN8yJeVAAgXe+R96sIys1EAN9Mm+FCBba2CPGT995slGuiqhOdGk79vKZDt4uShZrkqoW7ODSECRqiTmo16CkKgbgRwEq95OIrPs8je2p/aB157BgmGAl9d9ngz5dRLSP3qgpxbZC+2URx4lOKVzaB75DiA/8XwonExHsf2pYpsRCWh+mfyf4sooMp9E0VacJT7sUcUS6jsdBGAO4LCE6igmQ1zM1IRxlPcyFMKgOfAKO9B//cwgG+2YNJ4JTVXj/ZHDdNBkfllE0N4R0SJA3VaQvshqIw8lOAe4V4bC6wLr6ZxP5VoNMz1raM4c0C0hgqRY4zcrJN7i5lqwQGIDqcg2SmUyguiQGLHukcJ1gp4FSHXwYcMAL8GMN6knOwimhKqCSqWkRp9IcY6AsFUlDMSO9WfwtJucazc4QW+WwfwIwB3RGwbkd+2ijwos9ogaDZEktwttW1SCsKTG5zhpQDeKZr/PQU+8BoRJ1a0VgI4k1S2Q4jEBAF2Kw36KykupIIgtonMe5ukJnhLAMhNm+amv5haUF9Ux8VFGckkxm8LyfMEF7KeWLiOhx8CBKaEggU5skas6yzyy0oI2OICo3LGxKd7IoAIAL2EGzIRsa5AUY4EcKT4SQMgrmogk/6c98kayNNT5CBWED+o2XCjAFLuvJD7fHSBDLkewDkhEod7c1PBkoYBXK9yLGXBt0ZJ7sG2OUYE2Z/ff5C2xr0TxGiM5roHeO0fGMyrLSgfewD4awr6+4mwq6yjk4bju7mY/yEgVXnTw6jNPkiyvYSAXENeveBUwfwJzjcZDj2mgAKUT6TP2aN1TdPK//nYqCyA+BsCwlq+NGk+UKoz3P0yAFO851Jsjzf0yIRTp4mpiFoFA/ziBEuLqfB9lFOvNrMJdWcKhTo6CodSrfMuALeI0lUXNhubjTq5nusE2J7DVxYpZ1v4++V0aX7EzH7m7ntLPopG4SwigF/F6x6Iz6PaJLrE+ZBH02zQnaAyY4TwSwB8zMxuL6gb0mlm49H3h4s7S+PIIA/0KPuXfO6ntpoltFED8BUzu6wBOxx09/uoIZ4YbXY4iNcB+IyZ/Q7bgz5PTrB7o6y2vgXX4WpSj8kGaaOj1NRvayD/rSiIfg6mkroE104XGLpDsMOJyMul9VDDP5NnHtd1Cea0ewCcYWbrJAppUUKM2EZ5+gQAnzOzzRqQjCasokYqtS8F/cWyeI/K6F5H3+/t4nL7vfuNHpBxaZoS+lVUuJFdAkQhjmywQD7KJPXy2AI5ygBsFQpQNIZILaYSRYECJXyquKhOiXJXTIJGv2dmm1pogbC/5IugIDh2G/LEqjsazHNiIpo6aKfD4fnJ8vslODiL1u4A9qBpaBWR7oRIRp0iwnST4LyPwNcpLtiNibWYGPzXp0SprEl520WE7kMTizZJbrmBpo7Q/6Gu7rcAeFKTuU6qdDcF5LgoYwbgSpof4gMNn/+kQBsND72xCBBEG94M4OqCsrdhrjfQnrYEefqhFXg/hlsAeNBjsKiBkbomtrNNDUKwjiAFVeo+QUr8L8HlyTMZFt+zJ3KET+V8JxBBuhOa9QR/e6GZnRsoq0S2L43skd0yz1IAyxL+bGQNzC4DpE4v5w2qkX1tmqziSwD+GcCY+HpT4VtFHoEDouJE9cjFlEqEXo288Hiq9ssECzle1MTZHzbid5QHJwp+s4ob+FzKsrWE/W+0hWI/wWuzOEJiJIJRF1AxGElEwNRJeQ5LlG/rpXz9OwU2Xn8VqVeWYMcbaBY6g8pE7O+doAL6CICPCKKFgkQviuI3TQIR+kloLkmdR1aQ39HLjThDtFI9tJBMcxfyPN+JGeaWaiTHPgnb1BTymoEoiADZlxsSs81QBOeHZvagxp2lChjxQO9kJMdIIkawTjHkVVTCUsnnk/RW3FkURSNs+bm0JniB9goqT38N4NdawiJRhndNQQhWT4RM4frbeF4KeHXxHK2hSBM3iBznvBPIc3uujzodDVARRCInZoKuyZuK5N0s1WSFQHcS8kBHjWyYkpJhGwB8CsBdBdHOrdZwfjCypQXsW9Mkq/+3CYMqJPllJtHdt4sGGyszdQLf0Qn2G0wNlye8FShw3E8mtGilGncDuMXM7m4gT/Ym6v6FNf+K5YDjtYyJqFGLPE+rkEf3LE0gxzSR/bNm9oNYiSCs9BYUylxMOftBALelwr2yBPXrEg1wVaQcmES2fIN+z6GZ9h4TM8pmzjEdRa9UkOecFvUYeRcRRJ8hbMqXzOy7IYyoRWp8DQF6MGGUzriWwxPFLoPdcqrFCqJPFEuCJRz7Q6RA7yjISQnfHSRmrDA2cx1X6L7IXk+JwTmLkGlAWDqismoDNOh/KIpuN0GGVQmYCu7UhQC2mNkWUeAeXQRHXFurONlRFPLjcrlVTjpBM8nWmWbVR/cLlQOqkswehPB1CRdejYd4vPT+0FrT62mHbCmTLrA4d99A08KGgoJIPTzwaWElwZOzmXZPNGK/tJUdL9fHlDQczq1hvgZIvTCR59tFyp/M+uM5Ffm++wuKhIaAg3fRbFVJIPWeBYWZMu7bEnqHkuJJlgg4OBh5qH1vQr0PKv5tAD5Ps0M2x0qbXYnFjwNY7O6dCQDfN+F6g0ThzKamYKg8NVIAuB5VG4V0IrqF7KUons6EVVVo0opNFZlQk6vM7OJEQfMQGLoWwEsjA3iNQDQqVWVTsuO2gv9VC8qV9AL4RgHrVdfknok87CA/XgDg1oDsMaxkimlmdiMP4aiEb1RJ7tclRGiuteVWRhQlJNOcRICKKxGcGMXwQQTpG0LwZoNA0KJxHYAvk4pofusUD3Y4YnkPAzgbwNtS5oUE8A5K4pDKutN81ekBuaQgNN7EFvmESFRQDrJXgccDyCtsTQrgjhcUgtdI5881yW1ZGOXe6GucnGUQTUJ/tGvOGtmgacHScIN7adUea0O/3elIY8uifnGWYJkjkUkoYNodAM6eQWmNWB4NGujDEYBXyBkGothB5+aPt6jxH0Rb2zSplCLPGM1GrzCzB0gpihBoKe85HRnUt3FvxhpwgHujeL56QTeCsLb3mNnNpH5F6xmPRIFpQawJIkR30ZoyEZCrtK89I4qYNaEwFzEAdM5Nj6NDj4FxC4XprXFfYen+Y4l83qmZlnOT51hJyuK8v0WJ3xNi5pmmhrevugwb2P/6RQHp5jUeFeJ8CoCvuPsRBUhUlwigYdmDUIlqDHnE8brY/CRizMMAPkGAHYxEgJrMlSHP4f1MA9artXEQIWwI15vgvmYNO/wIdP8tHfN1qXAAPvB65LkON6V4+SyGRWHkmbjhemigziSWr0472t8l4tq6ab64eqZigXhFbqZR/WoeEKL4vCxa838CeK6Z/bpI/hP5eCmNtdORi3GawB3MOZ8kxXmU/1oUmS765peK0tJFSryX2FSLkKybXo8eMZ9oN6WQwXYRgDcniiqlWq/1J5KeXBD2WxIKVkgBK8j7ajwziizJSNpvRR7ec17KuT/LYkYBg4+I2O8kP9+dsPGNEotTieB/Sxl2VuuToNtBKVsWAK5bEuVr4noab5HdVymfbhCnvUlYfCic9EJ3f1qioKV6jqZE0K9H8tdNKQ4gFHWUcmYo/TssUcvTEpy6hpXCkjUWBSGWI0/OmoqsJd3Io3neZmZnMT88Ka5lAgynSaKMakcDtLyPtLmxScZYwyvw6NCgAPy/odZXicqZZQnhegtFiFkpRaKEbaBZJY531II7AXCqZjbYJPEeURTM0Tz0euRrDQnoN0pAbkomWyYIq4byjKmm/yG1olN1XerI63GrEbpXimQO8/UdADe2sJ8rKLb0yDMNEZiPA3C+u3/C3buKmoMH9ft0qWC0QB5qlJNfBOD/tquiuiSnLxSNriJYXpNaJ/Wo6M1wIhp7HMCDc+n5JlTifGraR0up39jACgDfLuj/lgURhZQsM7M73P1qavbdif7IIXr7vYF6F8hdfWIKqggAVgCcR7NYtUkzw5BG2yXKQdjjQQB/Y2bfayLnB8BcKkEKIbh4iP87n+z3+hBPWSQDLkcecLCALpNQDmxQwmzeQ603a1d3HW70cgFA9TyMMKAgpVAsTXgr3i+uq7mKB9cibzlwH/2YcRtZA/ADAN8uoDbewH04zPcxYaEZcif/NwLANlheCPytJTTyXzeiWFIO4xzkNVrU86TG/18Gl2yDs87EJ70gyt1ZyHWOArjAzO5oRLQyCpGrkYegHxbVk+sB8FEA1zYRSGc7HqF8OR1F2WQSaq/a6ImUoUaFArzTzD7fBoN40BYrZnYVgK9R8RqMgl7HAfyAcXbJaO2CPr5fIIKPi/IQDPsvM7OzGyBQJmx8IBGA8A0irDVxPxqDgs8Rn36oatHBAIhBYdfNfPlHJQqq93G+FwF4W7MQtVBVIBOMgLT9/Hcz+5SZDRaFWs1BA4a0N1hPUv4IKe5ZAL4qubAuFbd+JG6nt5vZJ5vYqTCLXnNGI/O/USselILhWSL8vBlQZ2Z2DUuh9Ui+RwbgW6F6LDlSIwr4ZPHFg5SnCuD8JsbwGHAupkLUI/OMAfhus+eSEr0d0hukU8Sn4IJbyD7Jjdfl7nu7+4+llf2ktIk/JEQwYwe09HL3fnc/yt0v5P0edvevsNjQHxTLcfequ7/Q3d/t7gc3KajTrnWudfcfuPsY17je3Y+byb0lEvw4d/+lu0/JHp/NPnJavCmVHgF3/0u5bppretjd92tlPVJUNJMzH3f3IXdf5+77NJtH5ljq7g+5e83d67KuUXefcPcfuXt3kfIRT/pX7n6/THKLu7+OB247sIk13H2Bu5/l7p9x95cT6AspQai4FRmzsYOB8CB3f7q7v9/dXzGbe8vzrnL397r7Re7+7+5+aIvAE0xmZ7r79XJWn5gFMmTu/nkCyiDn+QgRoVUgrrr7tQJ0o+6+2d23uvtl7v7UltbFBZ3o7ue6+wfd/Z8Zfr7DD7gl7Cg4jB1N+eKDb/bdDKjgUnc/1d1XhO6ZM6jRHCjhalK+90Ru1Jms42Xu/iAB6GrmhLS0FkGG75P6jZGKbiQh+65wKGtlUVWmHOoBVzCPQ5KYDI+xESdZtRkBZ1qjMQDhojk+T+bu7yHQPGEmgCwA+HECcI0igbv7FaSme82YiM1mQ8oxa0pobWwOOVvxp4el6jDDTkkBAP+MlDgA3z3u/mbmks/Pw5Rj5wHyzppLAPgZ7v51d7+RMuDPWdKjZTGlmuh9W45dYLTjvKTbQX0WXiMzs1+4+2bkbTpuZmnmbW2KEy1HOVpmxYe5+5PKHSnHThMF1DxWjh1ogilHqT+UG1uOcpSjHOUoRznKUY7HtMej3IlylKMc5ShHOcpRjnKUoxzlKEc5yoGZFfEpx/bwpUR9vd8XyizD2koAbDewYSb1BlPVBKRTpyfm9hbKxhW2q41/t6shQAmAacD7g/rS/H4B8jp/25CXCQld30eRJ2lfywoNv6+VwgT2nRVEEVf915LGjwlgtd2dwjVoU9+FvOTZfsjrxNyBPGl+GHm/4FORV7Q6H3kS/7v5+ULkZT2GkCfQ34/t7VMfYeL2QuRVpR7h/0N7rT34/w3IE8UXIC9T0oHttVecvzuE93+A1ywKJVVmEuHcjmpnJQDOIs6voJ5fBXlpiVcir0IQahX+MfJCO7chr87wUgLXpcg7EJ2EvDrAwwSGrcirKGwmwB6BvEXrh0kxu8CSJ8gbyGwhoD2LVRiuJwA/gdf3cu4tBMLjuL6LAJyHvLjlcs5xD7ZXt/8OqXUPgfhermVdKDtsZtNzLTZaAuAM0xpZWuIQAB8iFdrEAwuU6oX87gZSt4NICSeR59F08X/LpVXDJIGjSqDpQV7xaoBA10eAHSCgnCIlkMO8HXxt41oWS43qMSmnNsh1dpMqL+ZvxvldqG5/D7YXDAodkdYSiUaQNyi81sx+s7OA0HY3tkuh/UwAf0/AGoqq7ndL9altUp64V6pJTUtps6lEy7C6tHyNS+zurCjruEbLKClqBXmBp6/sDHZsu2F08zGU1/40KjrZDEg8qhmNqLeGJ3rApapk1aLWDF5Qe6/Vs/MI6BE1DaxIFa0OqdjfKR2ONgM4wswemW9KmO1O4evc2NcCeCpZmpYAjgHHo24B2htuWLo7IdGxM+64Gf8uK7Ajpq4resW/rURsvBIVme+Sz6H3W2i/thDb+w/P6zlmu2Ee7b9QS+1LtBmwRD9diw6ygzJfp9QMbPXQUobsKQFwmwVb9QTrT/UQ1gaMS6WUWnit2qUBcFcwgFLGuZvaYyiGWeX7ZPTyglfYt3Gpch+urydYoct3YxGw1AQA6tIGQudxqWJa1M+jJnNZomtRvaAXi1Lf40oKOC8w6AbgY6SC3cKyMilV29ECCwz1mkMv5c6IonjUhyOL5tW2FKE9Qpd8zqLKrOG3qjlPRV3b4zXWRMatRZ2VOiLWv2xnHEgVu1k5C1LBR9z9PABvoSa4kGaTHh7sVgGSLgLXuHwXesstQd5ZYIy2tQ0EkAryrgOG3NA8yfvcwf9fQ/POQmk+M0lloI92xRry/r5DlDnHaSe8X1orrENulD4U2w3SJxOwBpH3cNvE7w+RxoRxDxSPWqaVWvA8uan25qEv4sH08qA3C6Xooe1uKOrrsYGHNSDtskJPkWEah09EXrt5C+91AVvX3yXrGSAA3cP7VgEcSDnzXiKDm9mUu+/L+TcAGDWzSdb165HC4Cul9HEoMv9+5B2u1HwEoZxVANeY2fHt6IJVjl3AGF5UjndHVGlw92e5+8WsYBqXYQ7lde+kD3teLRrVsvQGUkW0vQUO4QX2uFi+rse/0UCHOJKlKFImauHgDSJmLKFwbCTV7BB5clqUFiBvjXY48qLs81bdqrqblzirN2m+08oheIOGME3nSbV5aBCiVW/B+uAC3AFw+8jWewXgKgJodXEpzqtoVhbf2T1GR0En+NAPOXhnVs73wkoA3D0CjkODnXri+w6Bg2UlBSwrbu2IsVDahHnU5kzXs6CkgGVp3XaOQPF+S9tjvYmCUW1XQ8oSAMuhtZzvA/A7MaYXac77MCi3Xu5eOdpZw/nF7n5f1CKsFn2us8r9ovkUFUoKuHsoIWvoMqwmkpS06/o0Ht3RvQTAcrRFBvwwgH+VyJiU0TxE9SwslZBytDv4YgrAlcjzQLJE/CMkiWrTfCoiJQDuBnBIee4JyM0sqYDVCbLn5yBPyCopYDnabvr5KYEtiwJdTdIOqgCOmk9bZQmAu8/Yg5ROs/g0X2QAuanme7tkUlI5HvPjaXi02y01DgNwbMmCy7EjTDEPSnJV0Vgy3x6bEgB3n6GJU57wdoQkqQ2lIbocaHNFBCBPOaglEuM1c68LwHJ372ihPFwJgOWYEQDejry4UkeBIVqrPPSXMmA52i0DjgHYX0p1pBLcQ1LVdAmA5Wg3AB6DPOVzskHtmjuQJ+13lwBYDrTZHzyOPHW0M8GCw993Ic8vHp4vTTjbxbt0G9Mbs7IvW1MK2InG5drCb6tmNjZfzbqzXbjGX2ZmbmZ1vspE6sZjM/JClhOJIkmhLMl+yKsyoEzLLCirS+AbMLMhd+8HsBp5yuF1ZnZTmdVfODZJPcRhyoI9BL5OAuBGADV37zWz0fnYy+quVLWenz8AYK27b0Ve0Wkl8jK7X3P3TwPYWAJhUr5bK5QuVAQboWJiyOvM/A+A3wS5cT72sLqLtEuoufthAP4CwMvIKnSD9wHwPADnmdkGqXiw22fgMTG9Iqx1lK868hLES/m5n98Pmdk4dufSHELBaize83IArwJwPDdqiFgbqll1IS+3dn3Y9JLw/UEa6Ea+90QFN7VG4GGUEeetQFH1sSrrkYqdBuB9yEuLjRH4xqJQogBs17PlQCVRyHF3joiucl9+iLxiV0a2O4K8D0rgIt0UZ/pmWKv68QOAAnz7Avh/yKN4Q7b+UgmaHBMNPmzYJSXINZQB75Si5S77prCwoMBT8vgHQAG+owC8B8CfcJPqAmwVaX8wJV2FPgfg55yjpH5pO+AC4RjKeoMLLvQVsd0KAMlqjVruWgBfJCuoRmFDWdSjoxfAzQBeamY3xjJLZJjO2LfN4+aBcSPBFkORrKAFQ1FpN0sYgL2Fnh4W1aa2ojkkCd3jZ+DnBxNRMDpnH/JC5T27VaFG+bza3S909zF3n5Ck6Wm+4mTqb5BVw9071SNSZMVvZt0PczxO93o/d98ke1rja4RJ6SPufpG7nzrXgpi7BAUM7JJA9HqaCfaVzkQQtqus4k4Af2lmPxXsn0wUI+8itVyCvE/b90LnSv6vQmNrFUCPmQ0F7Zmb34XtnZPqyMOYtpDyHojcZzrOtYb+b6PIjbxV5AUfJ6il74XtdZxvQV6691o8unjQ/lQMltMm10VOcA3FjL2Rl+vtJzVbxmfroxmqmxzhUN73LgA/FwVjCfK60XskPB3ONVfm23xV3cny3jsA/Dk3M1Tu7BBlI2YTFwI4HcC4uy/jYRxCQBjjaz2AM5GnF25GXvXzAAA/cfeLeQhLAVTcfROBo8fdN/KQQthSp2iMfcg9CZu41n0A3EqA20igOZBrvh15ldEni8y1RoqEX4K8YeCvuP5h3nclnzsUPD+ACHkl77Wav/sdAWxvzn0w7zvAV4VAD167ntdtkw5PJpaCHmleMy3dlB5/Rcopi1RoFngW8lRBELMXRhujLabu5sF8jJt0GuWVvaWt6TYCzSRyQ3W/AHGw+E8TaII3oJ/AOyGtq9YJNejie68ghfMgxySQc0quqUhV+z5sb07YJTX6BoSiT0plfQ0WHeJzZdJuYYjX90rhSVUqJhKJR8MClHXOGaKip7mu0OHzRgCfNrNvzlffuOpOsE1Nu/vzAbyNLGkZ8nokHgFeqGF8A/Jq8YsBvIkYP4W8tVQHN3ixXFOV9MNJztdHgKlKV0zI4fVIyFJo2aBVourivqpJG9fQy2NC7j/FQ+6TTkh9fL4eYXOZaPg98l0YXZIwrqaTuogEKXPLVCTC9Aulm5D7amclk24A+z7ughEoU2WUzZ4F4Evc1LEIi10AIQDgErLEqtQuqQjlqpGt9grFrEubhYqYbKpR9EelIPiyVhAtVE3smfPeFUEeF2qmCeCVyKxkBZFJLuuKtel4TTHQFkU7h2qo2lGpW4A7sOHscSUDimuszmCBV0sFpriK/CRZZCbJ03sLCxsQAAkKwBKReaoJQAoHvp4HsFIOI2U2qSfEgGZiTCW6X0dkQgpzT8j/K7JmLwCaGGBTJp5m/erqkdttkuvsjDxG25C7M+963HhCJHbvKORBBK8R1hLCgXQzasTKrgh4aiKsa1X3ALADIj9Ocr4JYXsTpLZLhfJ5QfPATBoRegSYHrU/UAO5tsJSil5JAMyEUOx6olNnRZ4zyHVVCadCgSYLuS6IH50iHkC6ZkKQfCvycPwrAfx6PlmwzYMT/EgAZyMPJBgmgG3mRvTLRkwKdZiWLj56gB1ikHaRubJEn1wTljQqrKdD+mXEQymUGsI90Wo1k3Vm0qutI5JH4z7E48Je64lOmpBnM6HuqrR0RshZ5ZwuVK0aAeekIElo5fUgOcwNyL1P68xs3eOGBZP67UFAq4sMsjDS+AL16+FBTvGazqjDdyUCsM5EqLlSmm28T2/i/9t4aFt57xWRDFWL2Gs8BrneEX5ezN9ewfU7RY29aaYBvTznAXgrgf1mAtow8tjGo0jNV/H/F9L8cgDvM0GzTy/3x8U+2UkqH5pRD/J/Y9y7TQS0YOZ5SLTsS+cb8ObVDOPubwDwfOTBBQtFYLeE9huvaUhkv01aPoIb6aSoP+RvKwCOBvAFGn37aXcz6Yuxjdd28/MYbXt/RPvdxaQOiwmIXSKwb+Uc6whYG2gcP5ga/Z28z0oC4AiAU2h8fpeZXe7uRwLYYmbrZY9Cv7oV0sPuds7xdwBuAnAZ778sEgUe4edhqXQ6GfUCcTObaNY1ar4DeW0+cziQhwOdie2N88a5OQOkxjVpRxraSZ1LjL6H1GUx7XwTAK4i9t9rZlseIy6vfq57Odc4ZGaj6n4MARMipsxbEIUG68q5+M6KILf59Hzw80rk0ct/j7ydaDDAdkZG4SmykYcA3GJmr2rBr2yJundFz+kJzdKaZIylupQ/KjggdZDi+bEmARCW0MgbrWlG7cUei2kKNs9eEBNAPJGs5Vjk/sle2cBgSO6WJnvfB/BesezXmx38Ts7as6JIlXLs5AOS9gEL3P3T7n6jRGe4u9/v7reyhehD7r7R3cfd/WxpI1Am1ZejLT0squ7+Onf/GYHO3X2UPS3GCHh1dx929wfc/d+kr20JhOVoX980dx8glQuxfxN8TUmTlRp/M1ACYTnayZa13MYnJfA0UMAaKeMwKePZ7r5EAknL0hw7iZM9bvY+AsRT3P0mAuEUgXCKADhIgLzA3Z9ZgkE5dpR8uNjdv0YgnCTlC2w4sOQN7v4ud+8uqWA5dlS+yP+WvJAxkQ2HmOdwnbs/o5QJd72RPYaTqmvBZGNm/wd5NE2wCY4g94mGiN4x7E7ZXOWYd2pY5ftB7n61UMIgC25195eXFLAc8wGEK9z9C+6+WWTDX7r7XvPZXqAcu2BSUpt9yvsDOBm5C+9SADeVrq5db/x/lhO9N1JNY2wAAAAASUVORK5CYII=" alt="" width="160" height="162"><small>MOVEMENT&nbsp;CLUB</small></a>
+    <ul class="foot-links">
+      <li><a href="#first">はじめての方へ</a></li>
+      <li><a href="#price">料金</a></li>
+      <li><a href="#corporate">法人・団体利用</a></li>
+      <li><a href="#access">アクセス</a></li>
+      <li><a href="https://www.instagram.com/anim_movement" data-cfg-href="instagram" rel="noopener">Instagram</a></li>
+    </ul>
+    <p class="tagline" lang="en">BACK TO BASIC. HABITS OVER MOTIVATION.</p>
+    <p class="copy">東京都世田谷区代沢2-42-10 B1F　© ANIM MOVEMENT CLUB</p>
   </div>
 </footer>
 
+<div class="book-bar" role="region" aria-label="予約">
+  <a class="btn btn-primary" href="https://anim.stores.jp/reserve/animmovement_ikenoue/booking_pages" target="_blank" rel="noopener" data-book="beginner" data-label="はじめての方｜クラスを予約">はじめての方｜クラスを予約<small>STORES予約が開きます</small></a>
+  <a class="btn btn-secondary" href="#price">料金</a>
+</div>
+
 <script>
-  // header shadow on scroll
-  const hdr=document.getElementById('hdr');
-  addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>20));
+/* =========================================================
+   ANIM_CONFIG — 公開前に編集するのはここだけ
+   ・URL が空欄のボタンは「予約先設定中」で操作不可のまま表示されます
+   ・status: "available" | "preparing"（準備中は予約ボタンを出さない）
+   ========================================================= */
+const ANIM_CONFIG = {
+  booking: {
+    beginner:  "https://anim.stores.jp/reserve/animmovement_ikenoue/booking_pages", // STORES予約
+    classes:   "https://anim.stores.jp/reserve/animmovement_ikenoue/booking_pages",
+    minTore:   "https://anim.stores.jp/reserve/animmovement_ikenoue/booking_pages", // status が available になるまでボタンは「準備中」
+    openGym:   "https://anim.stores.jp/reserve/animmovement_ikenoue/booking_pages",
+    halfHyrox: ""         // HALF HYROX（STORESにメニューを作ったらURLを入れる）
+  },
+  links: {
+    inquiryForm: "https://docs.google.com/forms/d/e/1FAIpQLSe4JtEIQL5ZMN2RcVuDofuwtzs4ZSbDgZiuh3NLsJUvmky59g/viewform", // 既存の問い合わせフォームURL（法人・団体の相談先）
+    instagram: "https://www.instagram.com/anim_movement"
+  },
 
-  // reveal on scroll
-  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  status: {
+    minTore:   "preparing",
+    animLog:   "available",
+    halfHyrox: "available"
+  },
 
-  // faq accordion
-  document.querySelectorAll('.faq-q').forEach(q=>{
-    q.addEventListener('click',()=>{
-      const item=q.parentElement;
-      const a=item.querySelector('.faq-a');
-      const open=item.classList.toggle('open');
-      a.style.maxHeight=open?a.scrollHeight+'px':0;
-    });
+  schedule: {            // 確定した開講日時のみ。空なら非表示
+    womens: "",           // 例: "（日曜 17:00〜）"
+    halfHyrox: "毎週土曜 13:30〜"
+  },
+
+  durations: {            // サービスごとの利用時間（一括表記しない）
+    coachedClass: "60分",
+    minTore: "60分",
+    openGym: "90分"
+  },
+
+  pricingVerified: false, // 最新料金を確認したら true に
+  prices: {
+    order: ["dropin", "monthly", "flex"],
+    dropin: { tab: "都度利用", title: "都度利用", note: "", items: [
+      { name: "Class Drop-in", price: 4500, unit: "回", detail: "コーチ付きクラス1回（BEGINNER・HYROX・WOMEN’S）" },
+      { name: "Open Gym",      price: 4000, unit: "回", detail: "コーチなしの自主トレ利用1回（90分）" }
+    ]},
+    monthly: { tab: "月額プラン", title: "月額プラン", note: "対象：コーチ付きクラス・OPEN GYM・みんトレ（みんトレは提供開始後）", items: [
+      { name: "Monthly 4", price: 14500, unit: "月", detail: "月4回・週1ペース" },
+      { name: "Monthly 8", price: 25000, unit: "月", detail: "月8回・週2ペース" },
+      { name: "Unlimited", price: 33000, unit: "月", detail: "回数無制限" }
+    ]},
+    flex: { tab: "回数券", title: "回数券（Flex Pass）", note: "対象：コーチ付きクラス・OPEN GYM", items: [
+      { name: "10 Flex Pass", price: 39800, unit: "", detail: "10回分（1回あたり¥3,980）／有効期限：購入から3ヶ月" },
+      { name: "20 Flex Pass", price: 76000, unit: "", detail: "20回分（1回あたり¥3,800）／有効期限：2027年1月末まで" }
+    ]},
+    common: ["表示はすべて税込です。", "入会金・事務手数料はかかりません。"],
+    membershipTerms: "",  // 月額プランの変更・解約条件（確認できた文面のみ入れる。空なら非表示）
+    promo: { enabled: false, text: "" } // 例：月額会員のOPEN GYM無料（対象・年・期間を確認するまで false）
+  },
+
+  corporate: {           // confirmed:false の値は表示せず「ご相談ください」になる
+    groupSession: { confirmed: true, duration: "60分", headcount: "", price: "" }, // 人数・料金は問い合わせ時に個別案内
+    spaceRental:  { confirmed: false, duration: "", headcount: "", price: "" }
+  }
+};
+
+(function(){
+  "use strict";
+  const C = ANIM_CONFIG;
+  const $ = (s, r=document) => Array.from(r.querySelectorAll(s));
+  const yen = n => "¥" + Number(n).toLocaleString("ja-JP");
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const isUrl = u => typeof u === "string" && /^https?:\/\//.test(u.trim());
+  document.documentElement.classList.add("js");
+
+  // 2) 予約ボタン・フォームボタン：URLがあればリンク化、なければ「設定中」のまま
+  function activate(el, url){
+    const a = document.createElement("a");
+    a.className = el.className.replace(/\bis-off\b/, "").trim();
+    a.href = url; a.target = "_blank"; a.rel = "noopener";
+    a.innerHTML = esc(el.dataset.label) + "<small>STORES予約が開きます</small>";
+    el.replaceWith(a);
+  }
+  $("[data-book]").forEach(el => {
+    const key = el.dataset.book;
+    if (C.status[key] === "preparing") { el.innerHTML = esc(el.dataset.label) + "<small>準備中</small>"; return; }
+    if (isUrl(C.booking[key])) activate(el, C.booking[key]);
+  });
+  $("[data-link]").forEach(el => {
+    const url = C.links[el.dataset.link];
+    if (isUrl(url)) activate(el, url);
+  });
+  // 問い合わせフォームは「予約ページ」ではないので補足文言を差し替え
+  $("#corporate a.btn-primary small").forEach(s => s.textContent = "問い合わせフォームが開きます");
+  $("[data-cfg-href]").forEach(a => { const u = C.links[a.dataset.cfgHref]; if (isUrl(u)) a.href = u; });
+
+  // 3) 準備中バッジ
+  $("[data-status]").forEach(el => {
+    if (C.status[el.dataset.status] === "preparing") {
+      el.outerHTML = '<span class="badge-off">準備中</span>' + (el.hasAttribute("data-short") ? "" : " ");
+    } else el.remove();
   });
 
-  // mobile menu
-  const mnav=document.getElementById('mnav');
-  document.getElementById('burger').addEventListener('click',()=>mnav.classList.add('open'));
-  document.getElementById('mclose').addEventListener('click',()=>mnav.classList.remove('open'));
-  mnav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mnav.classList.remove('open')));
-</script>
+  // 4) 利用時間
+  $("[data-cfg]").forEach(el => {
+    const v = el.dataset.cfg.split(".").reduce((o,k)=>o && o[k], C);
+    if (v) { el.textContent = v; el.hidden = false; }
+  });
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ExerciseGym",
-  "@id": "https://s12118421.github.io/anim-lp/#studio",
-  "name": "ANIM MOVEMENT CLUB",
-  "url": "https://s12118421.github.io/anim-lp/",
-  "description": "東京・世田谷 池ノ上の地下にあるHYROX専用スタジオ。1クラス8名までの少人数コーチング。初めての方はビギナークラスから。",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "代沢2-42-10 B1F",
-    "addressLocality": "世田谷区",
-    "addressRegion": "東京都",
-    "postalCode": "155-0032",
-    "addressCountry": "JP"
-  },
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=東京都世田谷区代沢2-42-10",
-  "publicAccess": true,
-  "isAccessibleForFree": false,
-  "amenityFeature": [
-    {"@type": "LocationFeatureSpecification", "name": "最寄駅: 京王井の頭線 池ノ上駅 徒歩30秒", "value": true},
-    {"@type": "LocationFeatureSpecification", "name": "シャワー", "value": false},
-    {"@type": "LocationFeatureSpecification", "name": "駐車場", "value": false}
-  ],
-  "priceRange": "¥4,000〜¥33,000",
-  "makesOffer": [
-    {"@type": "Offer", "name": "Open Gym", "price": 4000, "priceCurrency": "JPY", "description": "器具自由・コーチなし・経験者向け・90分"},
-    {"@type": "Offer", "name": "Class Drop-in（ビギナークラス含む）", "price": 4500, "priceCurrency": "JPY", "description": "コーチ付き60分クラスを1回"},
-    {"@type": "Offer", "name": "Monthly 4", "price": 14500, "priceCurrency": "JPY", "description": "月額・月4回"},
-    {"@type": "Offer", "name": "Monthly 8", "price": 25000, "priceCurrency": "JPY", "description": "月額・月8回"},
-    {"@type": "Offer", "name": "Unlimited", "price": 33000, "priceCurrency": "JPY", "description": "月額・回数無制限"},
-    {"@type": "Offer", "name": "10 Flex Pass", "price": 39800, "priceCurrency": "JPY", "description": "10回券・有効期限3ヶ月"},
-    {"@type": "Offer", "name": "20 Flex Pass", "price": 76000, "priceCurrency": "JPY", "description": "20回券"},
-    {"@type": "Offer", "name": "Space Rental（貸切）", "price": 33000, "priceCurrency": "JPY", "description": "団体貸切・コーチなし"}
-  ],
-  "sameAs": ["https://www.instagram.com/anim_movement"]
-}
+  // 5) 法人・団体：確定値のみ表示
+  $("[data-corp]").forEach(dl => {
+    const d = C.corporate[dl.dataset.corp];
+    if (!d || !d.confirmed) return;
+    const dds = $("dd", dl);
+    [d.duration, d.headcount, d.price].forEach((v,i) => { if (v) { dds[i].textContent = v; dds[i].classList.remove("tbd"); } });
+  });
+
+  // 6) 料金：設定から描画 + タブ（WAI-ARIA Tabs）
+  const P = C.prices, wrap = document.getElementById("price-panels"), list = document.querySelector(".tablist");
+  try {
+    wrap.innerHTML = P.order.map(k => {
+      const g = P[k];
+      const items = g.items.map(i => '<li><span class="plan-name"><span class="en">' + esc(i.name) + '</span></span>' +
+        '<span class="plan-price">' + yen(i.price) + (i.unit ? '<small>／' + esc(i.unit) + '</small>' : '') + '</span>' +
+        '<span class="plan-detail">' + esc(i.detail) + '</span></li>').join("");
+      const extra = (k === "monthly" && P.membershipTerms) ? '<p class="note panel-note">' + esc(P.membershipTerms) + '</p>' : "";
+      return '<div class="panel" id="panel-' + k + '" role="tabpanel" aria-labelledby="tab-' + k + '" tabindex="0">' +
+        '<h3 class="panel-title">' + esc(g.title) + '</h3><ul class="plans">' + items + '</ul>' +
+        (g.note ? '<p class="note panel-note">' + esc(g.note) + '</p>' : '') + extra + '</div>';
+    }).join("");
+    wrap.classList.remove("no-js-panels");
+    const common = P.common.slice();
+    if (P.promo && P.promo.enabled && P.promo.text) common.push(P.promo.text);
+    document.getElementById("price-common").innerHTML = common.map(t => "<li>" + esc(t) + "</li>").join("");
+
+    list.innerHTML = P.order.map((k,i) =>
+      '<button type="button" class="tab" role="tab" id="tab-' + k + '" aria-controls="panel-' + k + '" aria-selected="' + (i===0) + '" tabindex="' + (i===0 ? 0 : -1) + '">' + esc(P[k].tab) + '</button>').join("");
+    list.hidden = false;
+    const tabs = $(".tab", list);
+    function select(t, focus){
+      tabs.forEach(x => {
+        const on = x === t;
+        x.setAttribute("aria-selected", on); x.tabIndex = on ? 0 : -1;
+        document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+      });
+      if (focus) t.focus();
+    }
+    tabs.forEach((t,i) => {
+      t.addEventListener("click", () => select(t));
+      t.addEventListener("keydown", e => {
+        let n = null;
+        if (e.key === "ArrowRight") n = tabs[(i+1) % tabs.length];
+        else if (e.key === "ArrowLeft") n = tabs[(i-1+tabs.length) % tabs.length];
+        else if (e.key === "Home") n = tabs[0];
+        else if (e.key === "End") n = tabs[tabs.length-1];
+        if (n) { e.preventDefault(); select(n, true); }
+      });
+    });
+    select(tabs[0]);
+  } catch (err) {
+    // 失敗時は HTML 内の静的な料金表をそのまま見せる
+    console.error("[ANIM] 料金の描画に失敗しました", err);
+    if (list) list.hidden = true;
+  }
+
+  // 7) メニュー：リンクを押したら閉じる
+  $(".menu a").forEach(a => a.addEventListener("click", () => a.closest("details").removeAttribute("open")));
+
+  // 8) 公開前チェック（コンソール）
+  const todo = [];
+  Object.entries(C.booking).forEach(([k,v]) => { if (!isUrl(v) && C.status[k] !== "preparing") todo.push("予約URL未設定: " + k); });
+  if (!isUrl(C.links.inquiryForm)) todo.push("問い合わせフォームURL未設定");
+  if (!C.pricingVerified) todo.push("料金が最新か未確認（pricingVerified=false）");
+  if (todo.length) console.warn("[ANIM] 公開前に確認:\n- " + todo.join("\n- "));
+})();
 </script>
 </body>
 </html>
