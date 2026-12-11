@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FFF4E6">
+<title>ANIM LEVEL / ANIM LOG｜ANIM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&family=M+PLUS+Rounded+1c:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#FFF4E6;--paper:#fff;--ink:#111;--accent:#FF7A1A;--peach:#FFD3AE;--yellow:#FFE14D;--sub:rgba(17,17,17,.6);
+    --num:"Inter","DIN Alternate","Helvetica Neue",sans-serif;--sans:"M PLUS Rounded 1c",-apple-system,"Hiragino Maru Gothic ProN","Hiragino Sans",sans-serif;
+    --r:18px;--bw:2.5px;--sh:5px 5px 0 var(--ink)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:500;line-height:1.7;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:880px;margin:0 auto;padding:0 22px}
+  nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:var(--bw) solid var(--ink)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .logo{display:flex;align-items:center;gap:10px;font-family:var(--num);font-weight:900;font-size:20px;letter-spacing:.04em}
+  .logo svg{width:36px;height:36px}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);border:var(--bw) solid var(--ink);border-radius:99px;padding:12px 22px;font-weight:900;font-size:14px;box-shadow:3px 3px 0 var(--ink)}
+  .btn.w{background:var(--paper)} .btn.k{background:var(--paper);color:var(--ink)}
+  section{padding:64px 0}
+  .en{display:block;font-family:var(--num);font-weight:900;font-size:clamp(40px,7vw,72px);line-height:.9;letter-spacing:-.04em}
+  h2{font-size:16px;font-weight:800;margin-top:10px}
+  .card{background:var(--paper);border:var(--bw) solid var(--ink);border-radius:var(--r);box-shadow:var(--sh);padding:24px;margin-top:26px}
+  .lead{font-size:clamp(18px,2.6vw,22px);font-weight:900;line-height:1.6;margin-top:22px}
+  .how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+  .how .card{margin-top:0}
+  .how b{font-family:var(--num);font-weight:900;font-size:40px;line-height:1;display:block}
+  .how p{font-weight:800;font-size:14px;margin-top:8px}
+  table{width:100%;border-collapse:collapse;font-weight:800}
+  th{text-align:left;font-size:12px;letter-spacing:.08em;color:var(--sub);padding:0 8px 10px}
+  td{padding:7px 8px;border-top:2px solid rgba(17,17,17,.1)}
+  td.n,th.n{text-align:right;font-family:var(--num);font-weight:900;font-size:17px}
+  .chip{display:inline-flex;align-items:center;gap:10px;border:2.5px solid var(--ink);border-radius:9px;padding:3px 10px;font-family:var(--num);font-weight:900;font-size:13px;letter-spacing:.08em;min-width:150px;justify-content:space-between}
+  .chip em{display:flex;gap:3px} .chip i{display:block;width:5px;height:16px;background:currentColor;border-radius:2px}
+  .note{font-size:12px;color:var(--sub);font-weight:700;margin-top:14px}
+  .log{background:var(--accent)}
+  .log ul{list-style:none;display:grid;gap:8px;margin-top:14px;font-weight:900}
+  .log li::before{content:"✓";margin-right:8px}
+  .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+  footer{border-top:var(--bw) solid var(--ink);padding:26px 0;font-family:var(--num);font-weight:900;font-size:12px;letter-spacing:.12em}
+  @media(max-width:640px){.how{grid-template-columns:1fr}.chip{min-width:0}}
+  .pyr{display:flex;flex-direction:column;align-items:center;gap:5px;margin-top:20px}
+  .pyr span{height:30px;border:2.5px solid var(--ink);border-radius:8px;display:flex;align-items:center;justify-content:center;gap:8px;font-family:var(--num);font-weight:900;font-size:11px;letter-spacing:.1em}
+  .pyr span small{font-size:10px;letter-spacing:0;opacity:.8}
+  .pyr-sub{display:flex;justify-content:space-between;font-size:12px;font-weight:800;margin-top:8px;color:var(--sub)}
+  .pyr span{height:38px;font-size:13px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="mark" viewBox="70 70 372 372"><g transform="rotate(-7 256 256)" stroke-linejoin="round"><path d="M96 96H416V424H176V240H96Z" fill="#111" stroke="#111" stroke-width="22" transform="translate(24 24)"/><path d="M96 96H416V424H176V240H96Z" fill="#fff" stroke="#111" stroke-width="22"/><path d="M128 124H388V396H204V212H128Z" fill="#FF7A1A"/><path d="M340 164V320H266" fill="none" stroke="#111" stroke-width="36" stroke-linecap="square" stroke-linejoin="miter"/><path d="M222 320L278 276V364Z" fill="#111"/></g></symbol></svg>
+<nav><div class="wrap"><a href="anim_lp_white.html" class="logo"><svg><use href="#mark"/></svg>ANIM</a><a class="btn w" href="anim_lp_white.html#level">← トップへ</a></div></nav>
+
+<section>
+  <div class="wrap">
+    <span class="en">ANIM LEVEL</span><h2>レベルの基準</h2>
+    <p class="lead">HALF HYROXのタイムで、今のレベルが決まる。<br>6色 × ライン3本 ＝ 18段階。</p>
+    <div class="card"><div class="pyr" aria-label="ANIM LEVEL：上からBLACK・RED・ORANGE・YELLOW・BLUE・WHITE"><span style="width:34%;background:#111;color:#fff">BLACK<small>〜24:59</small></span><span style="width:47%;background:#E8352B;color:#fff">RED<small>〜27:59</small></span><span style="width:60%;background:#FF7A1A;color:#111">ORANGE<small>〜30:59</small></span><span style="width:74%;background:#FFE14D;color:#111">YELLOW<small>〜33:59</small></span><span style="width:87%;background:#4F7BFF;color:#fff">BLUE<small>〜36:59</small></span><span style="width:100%;background:#fff;color:#111">WHITE<small>〜39:59</small></span></div><p class="pyr-sub" style="justify-content:center">↑ 上がるほど速い（男性の基準・女性は+3分）</p></div>
+    <div class="how">
+      <div class="card"><b>1</b><p>HALF HYROX計測会に出る（ラン500m固定）</p></div>
+      <div class="card" style="background:var(--peach)"><b>2</b><p>タイムをANIM LOGに記録</p></div>
+      <div class="card" style="background:var(--accent)"><b>3</b><p>タイムに合わせてレベルが決まる</p></div>
+    </div>
+    <div class="card">
+      <table>
+        <thead><tr><th>レベル</th><th class="n">男性</th><th class="n">女性</th></tr></thead>
+        <tbody>
+<tr><td><span class="chip" style="background:#FFFFFF;color:#111">WHITE<em><i></i></em></span></td><td class="n">39:59</td><td class="n">42:59</td></tr>
+<tr><td><span class="chip" style="background:#FFFFFF;color:#111">WHITE<em><i></i><i></i></em></span></td><td class="n">38:59</td><td class="n">41:59</td></tr>
+<tr><td><span class="chip" style="background:#FFFFFF;color:#111">WHITE<em><i></i><i></i><i></i></em></span></td><td class="n">37:59</td><td class="n">40:59</td></tr>
+<tr><td><span class="chip" style="background:#4F7BFF;color:#fff">BLUE<em><i></i></em></span></td><td class="n">36:59</td><td class="n">39:59</td></tr>
+<tr><td><span class="chip" style="background:#4F7BFF;color:#fff">BLUE<em><i></i><i></i></em></span></td><td class="n">35:59</td><td class="n">38:59</td></tr>
+<tr><td><span class="chip" style="background:#4F7BFF;color:#fff">BLUE<em><i></i><i></i><i></i></em></span></td><td class="n">34:59</td><td class="n">37:59</td></tr>
+<tr><td><span class="chip" style="background:#FFE14D;color:#111">YELLOW<em><i></i></em></span></td><td class="n">33:59</td><td class="n">36:59</td></tr>
+<tr><td><span class="chip" style="background:#FFE14D;color:#111">YELLOW<em><i></i><i></i></em></span></td><td class="n">32:59</td><td class="n">35:59</td></tr>
+<tr><td><span class="chip" style="background:#FFE14D;color:#111">YELLOW<em><i></i><i></i><i></i></em></span></td><td class="n">31:59</td><td class="n">34:59</td></tr>
+<tr><td><span class="chip" style="background:#FF7A1A;color:#111">ORANGE<em><i></i></em></span></td><td class="n">30:59</td><td class="n">33:59</td></tr>
+<tr><td><span class="chip" style="background:#FF7A1A;color:#111">ORANGE<em><i></i><i></i></em></span></td><td class="n">29:59</td><td class="n">32:59</td></tr>
+<tr><td><span class="chip" style="background:#FF7A1A;color:#111">ORANGE<em><i></i><i></i><i></i></em></span></td><td class="n">28:59</td><td class="n">31:59</td></tr>
+<tr><td><span class="chip" style="background:#E8352B;color:#fff">RED<em><i></i></em></span></td><td class="n">27:59</td><td class="n">30:59</td></tr>
+<tr><td><span class="chip" style="background:#E8352B;color:#fff">RED<em><i></i><i></i></em></span></td><td class="n">26:59</td><td class="n">29:59</td></tr>
+<tr><td><span class="chip" style="background:#E8352B;color:#fff">RED<em><i></i><i></i><i></i></em></span></td><td class="n">25:59</td><td class="n">28:59</td></tr>
+<tr><td><span class="chip" style="background:#111111;color:#fff">BLACK<em><i></i></em></span></td><td class="n">24:59</td><td class="n">27:59</td></tr>
+<tr><td><span class="chip" style="background:#111111;color:#fff">BLACK<em><i></i><i></i></em></span></td><td class="n">23:59</td><td class="n">26:59</td></tr>
+<tr><td><span class="chip" style="background:#111111;color:#fff">BLACK<em><i></i><i></i><i></i></em></span></td><td class="n">22:59</td><td class="n">25:59</td></tr>
+        </tbody>
+      </table>
+      <p class="note">※ 完走タイムがこの時間以内で認定。基準は記録が増えたら見直します。</p>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <span class="en">ANIM LOG</span><h2>記録アプリ</h2>
+    <div class="card log">
+      <p class="lead" style="margin-top:0">通った日も、タイムも、ぜんぶ残る。</p>
+      <ul>
+        <li>来館をQRでチェックイン</li>
+        <li>HALF HYROXやサーキットの記録</li>
+        <li>今のANIM LEVELと、次のレベルまでの差</li>
+      </ul>
+      <div class="row"><a class="btn k" href="https://anim-points.anim-points.workers.dev" target="_blank" rel="noopener">ANIM LOGを開く →</a></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">ANIM MOVEMENT CLUB　HIT THE KEY.</div></footer>
+</body>
+</html>

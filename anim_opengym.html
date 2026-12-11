@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FFF4E6">
+<title>OPEN GYM ご利用ガイド｜ANIM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&family=M+PLUS+Rounded+1c:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#FFF1DE;--paper:#FFFAF2;--blue:#6E95FF;--ink:#111;--accent:#FF7A1A;--peach:#FFD3AE;--yellow:#FFE14D;--sub:rgba(17,17,17,.6);
+    --num:"Inter","DIN Alternate","Helvetica Neue",sans-serif;--sans:"M PLUS Rounded 1c",-apple-system,"Hiragino Maru Gothic ProN","Hiragino Sans",sans-serif;
+    --r:18px;--bw:2.5px;--sh:5px 5px 0 var(--ink)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:500;line-height:1.7;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:880px;margin:0 auto;padding:0 22px}
+  nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:var(--bw) solid var(--ink)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .logo{display:flex;align-items:center;gap:10px;font-family:var(--num);font-weight:900;font-size:20px;letter-spacing:.04em}
+  .logo svg{width:36px;height:36px}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);border:var(--bw) solid var(--ink);border-radius:99px;padding:12px 22px;font-weight:900;font-size:14px;box-shadow:3px 3px 0 var(--ink)}
+  .btn.w{background:var(--paper)} .btn.k{background:var(--paper);color:var(--ink)}
+  section{padding:64px 0}
+  .en{display:block;font-family:var(--num);font-weight:900;font-size:clamp(40px,7vw,72px);line-height:.9;letter-spacing:-.04em}
+  h2{font-size:16px;font-weight:800;margin-top:10px}
+  .card{background:var(--paper);border:var(--bw) solid var(--ink);border-radius:var(--r);box-shadow:var(--sh);padding:24px;margin-top:26px}
+  .lead{font-size:clamp(18px,2.6vw,22px);font-weight:900;line-height:1.6;margin-top:22px}
+  .how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+  .how .card{margin-top:0}
+  .how b{font-family:var(--num);font-weight:900;font-size:40px;line-height:1;display:block}
+  .how p{font-weight:800;font-size:14px;margin-top:8px}
+  table{width:100%;border-collapse:collapse;font-weight:800}
+  th{text-align:left;font-size:12px;letter-spacing:.08em;color:var(--sub);padding:0 8px 10px}
+  td{padding:7px 8px;border-top:2px solid rgba(17,17,17,.1)}
+  td.n,th.n{text-align:right;font-family:var(--num);font-weight:900;font-size:17px}
+  .chip{display:inline-flex;align-items:center;gap:10px;border:2.5px solid var(--ink);border-radius:9px;padding:3px 10px;font-family:var(--num);font-weight:900;font-size:13px;letter-spacing:.08em;min-width:150px;justify-content:space-between}
+  .chip em{display:flex;gap:3px} .chip i{display:block;width:5px;height:16px;background:currentColor;border-radius:2px}
+  .note{font-size:12px;color:var(--sub);font-weight:700;margin-top:14px}
+  .log{background:var(--accent)}
+  .log ul{list-style:none;display:grid;gap:8px;margin-top:14px;font-weight:900}
+  .log li::before{content:"✓";margin-right:8px}
+  .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+  footer{border-top:var(--bw) solid var(--ink);padding:26px 0;font-family:var(--num);font-weight:900;font-size:12px;letter-spacing:.12em}
+  @media(max-width:640px){.how{grid-template-columns:1fr}.chip{min-width:0}}
+
+  .hero-og{background:var(--blue);border-bottom:var(--bw) solid var(--ink)}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+  .chips span{background:var(--paper);border:var(--bw) solid var(--ink);border-radius:99px;padding:5px 14px;font-weight:900;font-size:14px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+  .grid2 .card{margin-top:0}
+  .st{list-style:none;counter-reset:s;display:grid;gap:8px;margin-top:12px}
+  .st li{counter-increment:s;display:flex;gap:12px;align-items:baseline;font-weight:800;font-size:15px;border-top:2px solid rgba(17,17,17,.1);padding-top:8px}
+  .st li::before{content:counter(s,decimal-leading-zero);font-family:var(--num);font-weight:900;font-size:13px;min-width:22px}
+  .st li small{display:block;font-size:12px;color:var(--sub);font-weight:700}
+  h3{font-size:19px;font-weight:900}
+  .card p{font-weight:700;font-size:14.5px;margin-top:8px}
+  ul.dot{margin:10px 0 0 1.2em;font-weight:800;font-size:14.5px;display:grid;gap:4px}
+  .rule b{display:block;font-size:16px;font-weight:900}
+  .rule{border-top:2px solid rgba(17,17,17,.1);padding:10px 0}
+  .rule:first-of-type{border-top:0}
+  .warn{background:var(--yellow)}
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
+  .flow .card{margin-top:0}
+  .flow b{font-family:var(--num);font-weight:900;font-size:34px;line-height:1;display:block}
+  .flow p{font-weight:800;font-size:14px;margin-top:6px}
+  footer{background:var(--ink);color:var(--paper)}
+  @media(max-width:760px){.grid2,.flow{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="mark" viewBox="70 70 372 372"><g transform="rotate(-7 256 256)" stroke-linejoin="round"><path d="M96 96H416V424H176V240H96Z" fill="#111" stroke="#111" stroke-width="22" transform="translate(24 24)"/><path d="M96 96H416V424H176V240H96Z" fill="#fff" stroke="#111" stroke-width="22"/><path d="M128 124H388V396H204V212H128Z" fill="#FF7A1A"/><path d="M340 164V320H266" fill="none" stroke="#111" stroke-width="36" stroke-linecap="square" stroke-linejoin="miter"/><path d="M222 320L278 276V364Z" fill="#111"/></g></symbol></svg>
+<nav><div class="wrap"><a href="anim_lp_white.html" class="logo"><svg><use href="#mark"/></svg>ANIM</a><a class="btn" href="https://anim.stores.jp/reserve/animmovement_ikenoue/booking_pages" target="_blank" rel="noopener">予約する</a></div></nav>
+
+<header class="hero-og"><section><div class="wrap">
+  <span class="en">OPEN GYM</span><h2>ご利用ガイド</h2>
+  <p class="lead">HYROXの全種目の器具を、自分のペースで。</p>
+  <div class="chips"><span>コーチなし</span><span>90分</span><span>完全予約制</span><span>回数券・月額でも利用OK</span></div>
+  <div class="row"><a class="btn" href="https://anim.stores.jp/reserve/animmovement_ikenoue/booking_pages" target="_blank" rel="noopener">STORESで予約する →</a><a class="btn w" href="anim_lp_white.html#class">← トップへ</a></div>
+</div></section></header>
+
+<section><div class="wrap">
+  <span class="en" style="font-size:clamp(32px,5vw,52px)">FLOW</span><h2>利用の流れ</h2>
+  <div class="flow">
+    <div class="card"><b>01</b><p>STORESで日時を選んで予約</p></div>
+    <div class="card" style="background:var(--peach)"><b>02</b><p>池ノ上駅から徒歩30秒、B1Fのスタジオへ。入室方法は予約した方にお知らせします</p></div>
+    <div class="card" style="background:var(--yellow)"><b>03</b><p>90分、自分のペースでトレーニング</p></div>
+    <div class="card" style="background:var(--accent)"><b>04</b><p>器具を戻して拭いて、時間内に退室</p></div>
+  </div>
+  <p class="note">※ 予約した人数分の方が利用できます。友達と来るときは人数分予約してください。着替え・片付けも90分に含みます。</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <span class="en" style="font-size:clamp(32px,5vw,52px)">EQUIPMENT</span><h2>HYROX 8種目の練習ができます</h2>
+  <div class="card"><ol class="st"><li><span>SkiErg 1000m<small>SkiErg</small></span></li><li><span>スレッドプッシュ<small>人工芝レーン 10m</small></span></li><li><span>スレッドプル<small>人工芝レーン 10m</small></span></li><li><span>バーピーブロードジャンプ<small>床・マット</small></span></li><li><span>ローイング 1000m<small>RowErg</small></span></li><li><span>ファーマーズキャリー<small>ケトルベル 8/12/16kg</small></span></li><li><span>サンドバッグランジ<small>ケトルベル・プレートで代用</small></span></li><li><span>ウォールボール<small>メディシンボール 3〜9kg</small></span></li></ol><p class="note">重さ・距離は自分に合わせて調整してください。</p></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <span class="en" style="font-size:clamp(32px,5vw,52px)">BEFORE YOU COME</span><h2>来る前に</h2>
+  <div class="grid2">
+    <div class="card"><h3>持ち物</h3><ul class="dot"><li>トレーニングウェア</li><li>タオル・飲み物・着替え</li><li>室内履きは不要</li></ul></div>
+    <div class="card" style="background:var(--peach)"><h3>着替え・シャワー</h3><p>更衣室あり。シャワーはありません。<br>近くの銭湯・温浴施設：石川湯／美しの湯／文化浴泉／hubhub</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <span class="en" style="font-size:clamp(32px,5vw,52px)">RULES</span><h2>利用中のルール</h2>
+  <div class="card">
+    <div class="rule"><b>ドロップ禁止</b><p>バーベル・ダンベルは落とさず、静かに置く（床と建物を守るため）。</p></div>
+    <div class="rule"><b>無理な重さはやらない</b><p>コーチ不在の時間です。ご自身の責任でご利用ください。</p></div>
+    <div class="rule"><b>器具は譲り合って</b><p>同じ時間にほかの利用者がいることもあります。</p></div>
+    <div class="rule"><b>汗はその場で拭く</b><p>使ったベンチ・マット・器具は、アルコールスプレーとペーパーで拭いてください。</p></div>
+    <div class="rule"><b>時間を守る</b><p>片付け・着替えを含めて、予約時間内に退室してください。</p></div>
+  </div>
+  <div class="card warn">
+    <h3>外を走るとき</h3>
+    <p>ANIMのまわりは住宅街で、すぐ隣に小学校と保育園があります。</p>
+    <ul class="dot"><li>シャツを着て走る（上半身裸はNG）</li><li>広がらず、2列以内で走る</li><li>子どもと保護者の方に道をゆずり、スピードを落とす</li><li>大声・道にたまる・ゴミを捨てる、はしない</li></ul>
+    <p style="font-size:12px;color:var(--sub)">ルールが守られない場合、今後のご利用をお断りすることがあります。</p>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="card" style="background:var(--accent)">
+    <h3>困ったときは</h3>
+    <p>入室できない・器具が壊れた・ケガをした、などのときは、すぐに Instagram DM（@anim_movement）へご連絡ください。</p>
+    <div class="row"><a class="btn" style="background:var(--paper)" href="https://www.instagram.com/anim_movement" target="_blank" rel="noopener">Instagram DM →</a><a class="btn" style="background:var(--paper)" href="https://anim.stores.jp/reserve/animmovement_ikenoue/booking_pages" target="_blank" rel="noopener">予約する →</a></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">ANIM MOVEMENT CLUB　HIT THE KEY.</div></footer>
+</body>
+</html>
