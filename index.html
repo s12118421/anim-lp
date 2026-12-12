@@ -7,6 +7,9 @@
 <title>ANIM MOVEMENT CLUB｜池ノ上駅徒歩30秒のHYROXトレーニングクラブ</title>
 <meta name="description" content="池ノ上駅から徒歩30秒。コーチと仲間と、みんなで動くHYROXトレーニングクラブ。はじめての方はBEGINNERクラスから。法人・団体利用のご相談も受け付けています。">
 <link rel="canonical" href="https://animmovement.com/">
+<link rel="alternate" hreflang="ja" href="https://animmovement.com/">
+<link rel="alternate" hreflang="en" href="https://animmovement.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://animmovement.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ANIM MOVEMENT CLUB">
 <meta property="og:locale" content="ja_JP">
@@ -15,7 +18,7 @@
 <meta property="og:description" content="HIT THE KEY. 1人じゃないから、続けられる。はじめての方はBEGINNERクラスから。">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ExerciseGym","name":"ANIM MOVEMENT CLUB","url":"https://animmovement.com/",
+{"@context":"https://schema.org","@type":"ExerciseGym","name":"ANIM MOVEMENT CLUB","url":"https://animmovement.com/","email":"info@animmovement.com",
  "address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"東京都","addressLocality":"世田谷区","streetAddress":"代沢2-42-10 B1F"},
  "sameAs":["https://www.instagram.com/anim_movement"]}
 </script>
@@ -50,6 +53,9 @@
   nav ul{display:flex;gap:26px;list-style:none;font-family:var(--num);font-weight:800;font-size:13px;letter-spacing:.12em}
   nav ul a:hover{color:var(--accent)}
   @media(max-width:760px){nav ul{display:none}}
+  .nav-r{display:flex;align-items:center;gap:14px}
+  .lang{font-family:var(--num);font-weight:900;font-size:13px;letter-spacing:.12em;border:2px solid var(--ink);border-radius:99px;padding:5px 11px}
+  .lang:hover{background:var(--yellow)}
 
   .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border:var(--bw) solid var(--ink);border-radius:99px;background:var(--accent);font-weight:800;font-size:15px;box-shadow:var(--sh-s);transition:transform .12s,box-shadow .12s}
   .btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
@@ -75,7 +81,7 @@
   @media(prefers-reduced-motion:reduce){.hero h1 .key{animation:none}}
   .hero .lead{font-size:clamp(20px,3vw,28px);font-weight:900;line-height:1.45;margin-bottom:30px}
   .ctas{display:flex;gap:12px;flex-wrap:wrap}
-  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:52px}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:52px}
   .stat{padding:18px 20px}
   .stat .v{font-family:var(--num);font-weight:900;font-size:clamp(40px,6vw,64px);line-height:.95;letter-spacing:-.04em}
   .stat .v small{font-family:var(--sans);font-size:16px;font-weight:800;letter-spacing:0;margin-left:4px}
@@ -270,7 +276,7 @@
       <li><a href="#teams">FOR TEAMS</a></li>
       <li><a href="#access">ACCESS</a></li>
     </ul>
-    <a class="btn sm" data-book="top" href="#" target="_blank" rel="noopener">予約する</a>
+    <div class="nav-r"><a class="lang" href="en/">EN</a><a class="btn sm" data-book="top" href="#" target="_blank" rel="noopener">予約する</a></div>
   </div>
 </nav>
 
@@ -285,7 +291,6 @@
     </div>
     <div class="stats">
       <div class="card c-y stat rise"><div class="v">60<small>分</small></div><div class="k">1クラス</div></div>
-      <div class="card c-pe stat rise"><div class="v">24<small>名</small></div><div class="k">1クラスの最大人数</div></div>
       <div class="card c-acc stat rise"><div class="v">30<small>秒</small></div><div class="k">池ノ上駅から</div></div>
     </div>
   </div>
