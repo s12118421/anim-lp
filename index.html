@@ -2,8 +2,8 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#FFF4E6">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF1DE">
 <title>ANIM MOVEMENT CLUB｜池ノ上駅徒歩30秒のHYROXトレーニングクラブ</title>
 <meta name="description" content="池ノ上駅から徒歩30秒。コーチと仲間と、みんなで動くHYROXトレーニングクラブ。はじめての方はBEGINNERクラスから。法人・団体利用のご相談も受け付けています。">
 <link rel="canonical" href="https://animmovement.com/">
@@ -24,555 +24,506 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&family=M+PLUS+Rounded+1c:wght@500;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800;900&family=M+PLUS+Rounded+1c:wght@500;700;800;900&display=swap" rel="stylesheet">
 <style>
+  /* ============================================================
+     ANIM LP v3 — スマホ優先。色：クリーム / オレンジ / 黒。黒背景の帯・カードは使わない
+     公開前の確認事項は lp_v3_checklist.md。予約先は末尾の BOOK だけ編集する
+     ============================================================ */
   :root{
-    --bg:#FFF1DE; --paper:#FFFAF2; --ink:#111111; --accent:#FF7A1A;
-    /* 色分け：濃いオレンジ(--accent)・薄いオレンジ(--peach)・黄色(--yellow)。ピンク・青・ラベンダーはクラスの区別（WOMEN'S / OPEN GYM / HALF HYROX）だけに使う。黒背景のボタン・カードは使わない */
-    --yellow:#FFE14D; --pink:#FF6FAE; --blue:#6E95FF; --lav:#C9B6FF; --peach:#FFD3AE; --orange:#FFB36B;
-    --sub:rgba(17,17,17,.6);
+    --bg:#FFF1DE; --paper:#FFFAF2; --ink:#111; --accent:#FF7A1A;
+    --yellow:#FFE14D; --peach:#FFD3AE; --pink:#FF6FAE; --blue:#6E95FF; --lav:#C9B6FF; --red:#E8352B;
+    --sub:rgba(17,17,17,.62);
     --num:"Inter","DIN Alternate","Helvetica Neue",sans-serif;
     --sans:"M PLUS Rounded 1c",-apple-system,"Hiragino Maru Gothic ProN","Hiragino Sans",sans-serif;
-    --r:18px; --bw:2.5px; --sh:5px 5px 0 var(--ink); --sh-s:3px 3px 0 var(--ink);
+    --r:16px; --bw:2.5px; --sh:4px 4px 0 var(--ink); --sh-s:3px 3px 0 var(--ink);
+    --bar:76px; /* スマホ下部の予約バーの高さ */
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.07;mix-blend-mode:multiply;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-  body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:500;line-height:1.7;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+  html{scroll-behavior:smooth;scroll-padding-top:64px}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:500;line-height:1.7;-webkit-font-smoothing:antialiased;font-feature-settings:"palt";padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom))}
+  @media(min-width:900px){body{padding-bottom:0}}
   a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
   .en{font-family:var(--num)}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 
   /* nav */
-  nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:var(--bw) solid var(--ink)}
-  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
-  .logo{display:flex;align-items:center;gap:10px;font-family:var(--num);font-weight:900;font-size:20px;letter-spacing:.04em}
-  .logo svg{width:36px;height:36px;transition:transform .3s cubic-bezier(.2,1.4,.4,1)}
-  .logo:hover svg{transform:rotate(-8deg)}
-  nav ul{display:flex;gap:26px;list-style:none;font-family:var(--num);font-weight:800;font-size:13px;letter-spacing:.12em}
+  nav{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:var(--bw) solid var(--ink)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:12px}
+  .logo{display:flex;align-items:center;gap:8px;font-family:var(--num);font-weight:900;font-size:19px;letter-spacing:.04em}
+  .logo svg{width:32px;height:32px}
+  nav ul{display:none;gap:22px;list-style:none;font-weight:800;font-size:14px}
   nav ul a:hover{color:var(--accent)}
-  @media(max-width:760px){nav ul{display:none}}
-  .nav-r{display:flex;align-items:center;gap:14px}
-  .lang{font-family:var(--num);font-weight:900;font-size:13px;letter-spacing:.12em;border:2px solid var(--ink);border-radius:99px;padding:5px 11px}
-  .lang:hover{background:var(--yellow)}
+  @media(min-width:900px){nav ul{display:flex}}
 
-  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border:var(--bw) solid var(--ink);border-radius:99px;background:var(--accent);font-weight:800;font-size:15px;box-shadow:var(--sh-s);transition:transform .12s,box-shadow .12s}
-  .btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:50px;padding:12px 22px;border:var(--bw) solid var(--ink);border-radius:99px;background:var(--accent);font-weight:900;font-size:15px;line-height:1.3;box-shadow:var(--sh-s);transition:transform .1s,box-shadow .1s;text-align:center}
   .btn:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--ink)}
+  @media(hover:hover){.btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}}
   .btn.w{background:var(--paper)}
-  .btn.k{background:var(--paper);color:var(--ink)}
-  .btn.sm{padding:9px 18px;font-size:13px}
+  .btn.sm{min-height:40px;padding:7px 16px;font-size:13px}
+  .btn.full{width:100%}
+  .link{font-weight:900;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
 
-  /* cards */
-  .card{background:var(--paper);border:var(--bw) solid var(--ink);border-radius:var(--r);box-shadow:var(--sh);padding:24px}
-  .c-acc{background:var(--accent)} .c-y{background:var(--yellow)} .c-p{background:var(--pink)} .c-b{background:var(--blue)} .c-l{background:var(--lav)} .c-pe{background:var(--peach)}
-  .c-k{background:var(--ink);color:var(--paper)} .c-o{background:var(--orange)}
-  .no{font-family:var(--num);font-weight:900;font-size:13px;letter-spacing:.14em}
-
-  /* hero */
-  .hero{padding:60px 0 68px}
-  .eyebrow{display:inline-flex;gap:10px;align-items:center;font-family:var(--num);font-weight:800;font-size:13px;letter-spacing:.16em;border:var(--bw) solid var(--ink);border-radius:99px;padding:6px 14px 6px 6px;background:var(--paper)}
-  .eyebrow b{background:var(--ink);color:var(--paper);border-radius:99px;padding:3px 10px}
-  .hero h1{font-family:var(--num);font-weight:900;font-size:clamp(64px,13.5vw,168px);line-height:.86;letter-spacing:-.05em;margin:28px 0 30px;text-transform:uppercase}
-  .hero h1 .hl{display:inline-block;background:var(--accent);border:var(--bw) solid var(--ink);border-radius:22px;padding:0 .12em .04em;box-shadow:var(--sh);transform:rotate(-2deg);margin-left:-.04em}
-  .hero h1 .key{display:inline-block;width:.86em;height:.86em;vertical-align:-.1em;margin-left:.14em;animation:press 3.2s ease-in-out infinite}
-  @keyframes press{0%,78%,100%{transform:translate(0,0)}84%{transform:translate(.04em,.05em) scale(.96)}90%{transform:translate(0,0)}}
-  @media(prefers-reduced-motion:reduce){.hero h1 .key{animation:none}}
-  .hero .lead{font-size:clamp(20px,3vw,28px);font-weight:900;line-height:1.45;margin-bottom:30px}
-  .ctas{display:flex;gap:12px;flex-wrap:wrap}
-  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:52px}
-  .stat{padding:18px 20px}
-  .stat .v{font-family:var(--num);font-weight:900;font-size:clamp(40px,6vw,64px);line-height:.95;letter-spacing:-.04em}
-  .stat .v small{font-family:var(--sans);font-size:16px;font-weight:800;letter-spacing:0;margin-left:4px}
-  .stat .k{font-size:13px;font-weight:800;margin-top:6px}
-  @media(max-width:640px){.stats{grid-template-columns:1fr}}
-
-  /* ticker */
-  .ticker{background:var(--yellow);color:var(--ink);border-block:var(--bw) solid var(--ink);overflow:hidden;white-space:nowrap}
-  .ticker div{display:inline-block;padding:14px 0;font-family:var(--num);font-weight:900;font-size:22px;letter-spacing:.06em;animation:tick 28s linear infinite}
-  .ticker span{margin:0 22px}
-  .ticker i{font-style:normal;color:var(--accent)}
-  @keyframes tick{to{transform:translateX(-50%)}}
+  .card{background:var(--paper);border:var(--bw) solid var(--ink);border-radius:var(--r);box-shadow:var(--sh)}
+  .ph{position:relative;overflow:hidden;border:var(--bw) solid var(--ink);border-radius:var(--r);background:#ddd}
+  .ph img{width:100%;height:100%;object-fit:cover}
 
   /* section */
-  section{padding:88px 0}
-  .head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:30px;flex-wrap:wrap}
-  .head .en{display:block;font-weight:900;font-size:clamp(44px,7vw,80px);line-height:.9;letter-spacing:-.04em}
-  .head h2{font-size:16px;font-weight:800;margin-top:10px}
-  .head p{font-size:15px;font-weight:800}
-  .grp{display:flex;align-items:baseline;gap:10px;font-family:var(--num);font-weight:900;font-size:13px;letter-spacing:.16em;margin:26px 0 12px}
-  .grp span{font-family:var(--sans);font-weight:800;font-size:12px;letter-spacing:0;color:var(--sub)}
+  section{padding:56px 0}
+  @media(min-width:900px){section{padding:84px 0}}
+  .head{margin-bottom:22px}
+  .head .en{display:block;font-weight:900;font-size:clamp(30px,7vw,54px);line-height:.95;letter-spacing:-.035em;text-transform:uppercase}
+  .head h2{font-size:clamp(20px,4.6vw,26px);font-weight:900;line-height:1.4;margin-top:8px}
+  .head p{font-size:15px;font-weight:700;color:var(--sub);margin-top:6px}
+  .band{background:var(--paper);border-block:var(--bw) solid var(--ink)}
 
-  /* class */
-  .cls{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}
-  .main{display:flex;flex-direction:column;justify-content:space-between;min-height:330px}
-  .main h3{font-family:var(--num);font-weight:900;font-size:clamp(44px,6vw,72px);line-height:.9;letter-spacing:-.04em;text-transform:uppercase}
-  .main p{font-size:17px;font-weight:800;margin-top:14px}
-  .flow{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
-  .flow span{background:var(--paper);border:var(--bw) solid var(--ink);border-radius:99px;padding:5px 14px;font-weight:800;font-size:13px}
-  .side{display:grid;gap:14px}
-  .tile{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 22px}
-  .tile h3{font-family:var(--num);font-weight:900;font-size:24px;letter-spacing:-.02em;line-height:1}
-  .tile p{font-size:13px;font-weight:800;margin-top:6px;opacity:.75}
-  .tile .no{opacity:.45}
-  .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-  .tile.dash{border-style:dashed;box-shadow:none;background:transparent}
-  .gym{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:24px 26px}
-  .gym h3{font-family:var(--num);font-weight:900;font-size:30px;letter-spacing:-.02em;line-height:1}
-  .gym p{font-size:14px;font-weight:800;margin-top:8px}
-  .gym .flow{margin-top:0}
-  .og-btns{display:flex;gap:10px;flex-wrap:wrap}
-  .gym .flow .hot{background:var(--accent)}
-  .soon{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:22px;font-size:13px}
-  .soon b{font-family:var(--num);font-weight:900;letter-spacing:.14em;color:var(--sub)}
-  .soon span{border:var(--bw) dashed var(--ink);border-radius:99px;padding:5px 14px;font-family:var(--num);font-weight:900;opacity:.6}
-  @media(max-width:820px){.cls,.row3{grid-template-columns:1fr}.main{min-height:0}}
-
-  /* roadmap */
-  .road{background:var(--paper);border-block:var(--bw) solid var(--ink)}
-  .road .head p{font-size:clamp(18px,2.6vw,24px);font-weight:900}
-  .steps{display:grid;grid-template-columns:1fr 46px 1fr 46px 1fr 46px 1fr;align-items:stretch}
-  .step{position:relative;display:flex;flex-direction:column;padding:0;overflow:hidden}
-  .step .big-no{font-family:var(--num);font-weight:900;font-size:clamp(64px,8vw,104px);line-height:.8;letter-spacing:-.05em;padding:30px 20px 12px;border-bottom:2.5px dashed var(--ink)}
-  .step .tx{padding:16px 20px 20px}
-  .step .no{display:flex;gap:8px;align-items:center}
-  .step .no b{background:var(--ink);color:var(--paper);border-radius:7px;padding:1px 7px}
-  .step h3{font-size:17px;font-weight:900;line-height:1.45;margin-top:8px}
-  .step .cs{position:absolute;top:12px;left:12px;font-style:normal;font-family:var(--num);font-weight:900;font-size:10px;letter-spacing:.12em;background:var(--paper);border:2px solid var(--ink);border-radius:99px;padding:2px 9px}
-  .step.c-acc .big-no{padding-top:40px}
-  .arr{display:flex;align-items:center;justify-content:center;margin:0 -8px;z-index:1}
-  .arr svg{width:48px;height:46px;overflow:visible}
-  @media(max-width:860px){
-    .steps{grid-template-columns:1fr;max-width:520px;margin:0 auto}
-    .step{flex-direction:row}
-    .step .big-no{border-bottom:none;border-right:2.5px dashed var(--ink);padding:14px 10px;font-size:54px;display:flex;align-items:center;min-width:96px;justify-content:center}
-    .step .tx{padding:14px 16px}.step h3{font-size:16px;word-break:keep-all}
-    .step.c-acc .big-no{padding-top:30px}
-    .step .tx{display:flex;flex-direction:column;justify-content:center}
-    .arr{margin:-6px 0;height:52px}.arr svg{transform:rotate(90deg)}
+  /* 1. hero */
+  .hero{padding:18px 0 40px}
+  .hero-grid{display:grid;gap:22px}
+  .hero-ph{aspect-ratio:4/3;box-shadow:var(--sh)}
+  .hero-ph img{object-position:50% 50%}
+  .key-chip{position:absolute;left:10px;bottom:10px;display:inline-flex;align-items:center;gap:8px;background:var(--accent);border:var(--bw) solid var(--ink);border-radius:12px;padding:6px 12px 6px 8px;font-family:var(--num);font-weight:900;font-size:clamp(18px,5vw,26px);letter-spacing:-.02em;line-height:1;box-shadow:var(--sh-s);transform:rotate(-2deg)}
+  .key-chip svg{width:1.3em;height:1.3em}
+  .hero h1{font-size:clamp(28px,7.6vw,46px);font-weight:900;line-height:1.3;letter-spacing:-.01em}
+  .hero .desc{font-size:clamp(16px,4.2vw,19px);font-weight:800;line-height:1.75;margin-top:12px}
+  .hero .note{display:inline-block;margin-top:14px;background:var(--yellow);border:2px solid var(--ink);border-radius:8px;padding:3px 10px;font-size:14px;font-weight:900}
+  .ctas{display:grid;gap:10px;margin-top:20px}
+  .facts{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+  .facts span{display:inline-flex;align-items:baseline;gap:4px;background:var(--paper);border:2px solid var(--ink);border-radius:99px;padding:3px 12px;font-size:13px;font-weight:800}
+  .facts b{font-family:var(--num);font-weight:900;font-size:17px}
+  @media(min-width:900px){
+    .hero{padding:40px 0 70px}
+    .hero-grid{grid-template-columns:1.15fr 1fr;align-items:center;gap:44px}
+    .hero-ph{aspect-ratio:5/4}
+    .ctas{grid-template-columns:auto auto;justify-content:start}
   }
-  .extras{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
-  .extras span{background:var(--paper);border:var(--bw) solid var(--ink);border-radius:99px;padding:7px 16px;font-weight:800;font-size:14px;box-shadow:var(--sh-s)}
-  .extras span b{font-family:var(--num);font-weight:900;margin-right:6px}
 
-  /* ANIM LEVEL / LOG */
-  .lvl{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}
-  .lvl h3{font-family:var(--num);font-weight:900;font-size:clamp(30px,4vw,44px);letter-spacing:-.03em;line-height:1}
-  .lvl p{font-size:15px;font-weight:800;margin-top:12px;line-height:1.7}
-  .pyr{display:flex;flex-direction:column;align-items:center;gap:5px;margin-top:20px}
-  .pyr span{height:30px;border:2.5px solid var(--ink);border-radius:8px;display:flex;align-items:center;justify-content:center;gap:8px;font-family:var(--num);font-weight:900;font-size:11px;letter-spacing:.1em}
-  .pyr span small{font-size:10px;letter-spacing:0;opacity:.8}
-  .pyr-sub{display:flex;justify-content:space-between;font-size:12px;font-weight:800;margin-top:8px;color:var(--sub)}
-  .lvl .btn{margin-top:20px}
-  @media(max-width:820px){.lvl{grid-template-columns:1fr}}
+  /* 2. 60 min */
+  .steps60{display:grid;gap:14px;counter-reset:s}
+  .s60{display:grid;grid-template-columns:38% 1fr;overflow:hidden}
+  .s60.noimg{grid-template-columns:1fr}
+  .s60 .ph{border:0;border-right:var(--bw) solid var(--ink);border-radius:0;aspect-ratio:1}
+  .s60 .tx{padding:14px 14px 14px 16px;display:flex;flex-direction:column;justify-content:center}
+  .s60 .no{font-family:var(--num);font-weight:900;font-size:13px;letter-spacing:.12em;color:var(--accent)}
+  .s60 h3{font-size:17px;font-weight:900;line-height:1.45;margin-top:2px}
+  .s60 p{font-size:14px;font-weight:700;line-height:1.7;margin-top:6px}
+  @media(min-width:900px){.steps60{grid-template-columns:repeat(3,1fr);gap:18px}.s60{grid-template-columns:1fr}.s60 .ph{border-right:0;border-bottom:var(--bw) solid var(--ink);aspect-ratio:4/3}.s60 .tx{padding:18px 20px 22px}}
 
-  /* use cases（仮想ユーザー・スライド） */
-  .uc-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
-  .uc-tabs{display:flex;gap:8px;flex-wrap:wrap}
-  .uc-tabs button{font:inherit;font-weight:900;font-size:13px;border:var(--bw) solid var(--ink);border-radius:99px;padding:6px 14px;background:var(--paper);cursor:pointer}
-  .uc-tabs button.on{background:var(--accent);box-shadow:var(--sh-s)}
-  .uc-nav{display:flex;gap:10px}
-  .uc-nav button{width:46px;height:46px;border-radius:50%;border:var(--bw) solid var(--ink);background:var(--accent);box-shadow:var(--sh-s);font-family:var(--num);font-weight:900;font-size:20px;cursor:pointer}
-  .uc-nav button:disabled{opacity:.35;cursor:default}
-  .uc-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 8px 14px 2px;margin:0 -8px 0 -2px;scrollbar-width:none}
+  /* 3. first time */
+  .ft{display:grid;gap:18px}
+  .ft-lead{padding:20px}
+  .ft-lead .tag{display:inline-block;font-family:var(--num);font-weight:900;font-size:12px;letter-spacing:.14em;background:var(--yellow);border:2px solid var(--ink);border-radius:99px;padding:2px 10px}
+  .ft-lead h3{font-family:var(--num);font-weight:900;font-size:clamp(26px,6.4vw,38px);letter-spacing:-.03em;line-height:1;margin-top:10px}
+  .ft-lead p{font-size:15px;font-weight:800;margin-top:8px}
+  .qa{display:grid;gap:10px}
+  .qa div{background:var(--paper);border:2px solid var(--ink);border-radius:12px;padding:12px 14px}
+  .qa b{display:block;font-size:15px;font-weight:900}
+  .qa b::before{content:"Q. ";font-family:var(--num);color:var(--accent)}
+  .qa span{display:block;font-size:14px;font-weight:700;margin-top:3px}
+  .flow3{display:grid;gap:10px;list-style:none}
+  .flow3 li{display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:center;background:var(--paper);border:var(--bw) solid var(--ink);border-radius:14px;padding:12px 14px}
+  .flow3 .n{width:48px;height:48px;border:var(--bw) solid var(--ink);border-radius:12px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-family:var(--num);font-weight:900;font-size:20px}
+  .flow3 b{display:block;font-size:16px;font-weight:900}
+  .flow3 span{display:block;font-size:13.5px;font-weight:700;color:var(--sub)}
+  .info{display:grid;gap:0;padding:6px 18px}
+  .info div{display:grid;grid-template-columns:5.5em 1fr;gap:10px;padding:11px 0;border-top:2px dashed rgba(17,17,17,.18);font-size:14.5px;font-weight:800}
+  .info div:first-child{border-top:0}
+  .info dt{font-weight:900;color:var(--sub);font-size:13px}
+  .info dd b{font-family:var(--num);font-weight:900;font-size:18px}
+  @media(min-width:900px){.ft{grid-template-columns:1fr 1fr;align-items:start}.ft-col{display:grid;gap:18px}}
+
+  /* 4. classes & price */
+  .classes{display:grid;gap:12px}
+  .cl{display:flex;flex-direction:column;gap:6px;padding:16px 16px 14px}
+  .cl .top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .cl h3{font-family:var(--num);font-weight:900;font-size:21px;letter-spacing:-.02em;line-height:1.1}
+  .cl .lv{font-size:11.5px;font-weight:900;border:2px solid var(--ink);border-radius:99px;padding:1px 9px;background:var(--paper);white-space:nowrap}
+  .cl p{font-size:14px;font-weight:800}
+  .cl .pts{list-style:none;margin:2px 0 0;padding:0;display:grid;gap:3px}
+  .cl .pts li{font-size:13px;font-weight:700;color:var(--sub);padding-left:14px;position:relative;line-height:1.5}
+  .cl .pts li::before{content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:2px;background:var(--ink)}
+  .cl .vid{font-size:13px;font-weight:900;text-decoration:underline;text-underline-offset:3px;align-self:flex-start}
+  .cl .vid[hidden]{display:none}
+  .route{margin-top:12px}
+  .route video{width:100%;max-width:300px;display:block;border:2px solid var(--ink);border-radius:14px;box-shadow:4px 4px 0 var(--ink);background:#000}
+  .route p{font-size:12px;font-weight:800;margin-top:6px}
+  .cl .when{font-size:13px;font-weight:800;color:var(--sub)}
+  .cl .go{align-self:flex-start;margin-top:4px}
+  .c-y{background:var(--yellow)} .c-acc{background:var(--accent)} .c-p{background:var(--pink)} .c-l{background:var(--lav)} .c-pe{background:var(--peach)} .c-b{background:var(--blue)}
+  @media(min-width:700px){.classes{grid-template-columns:1fr 1fr}}
+  @media(min-width:1000px){.classes{grid-template-columns:repeat(4,1fr)}}
+  .price-h{display:flex;align-items:baseline;gap:10px;margin:36px 0 12px;flex-wrap:wrap}
+  .price-h h3{font-family:var(--num);font-weight:900;font-size:clamp(26px,6vw,40px);letter-spacing:-.03em;line-height:1}
+  .price-h span{font-size:13px;font-weight:800;color:var(--sub)}
+  .prices{display:grid;gap:14px}
+  .pg{padding:6px 16px 10px}
+  .pg h4{font-size:13px;font-weight:900;letter-spacing:.06em;padding:10px 0 4px;color:var(--sub)}
+  .pr{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-top:2px dashed rgba(17,17,17,.18)}
+  .pr .nm{font-family:var(--num);font-weight:900;font-size:16px;line-height:1.2}
+  .pr .d{display:block;font-family:var(--sans);font-size:12.5px;font-weight:700;color:var(--sub);margin-top:2px}
+  .pr .y{font-family:var(--num);font-weight:900;font-size:22px;letter-spacing:-.02em;white-space:nowrap}
+  .pr .y small{font-family:var(--sans);font-size:12px;font-weight:800;margin-left:2px}
+  .pr.first{background:var(--yellow);margin:0 -16px;padding:12px 16px;border-top:var(--bw) solid var(--ink);border-bottom:var(--bw) solid var(--ink)}
+  .pg .cap{font-size:12.5px;font-weight:700;color:var(--sub);padding-top:8px;border-top:2px dashed rgba(17,17,17,.18)}
+  .common{font-size:13px;font-weight:800;color:var(--sub);margin-top:12px}
+  @media(min-width:900px){.prices{grid-template-columns:repeat(3,1fr);align-items:start}}
+
+  /* 5. keep going */
+  .road{display:grid;gap:8px;list-style:none}
+  .road li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;background:var(--paper);border:var(--bw) solid var(--ink);border-radius:14px;padding:12px 14px}
+  .road .k{font-family:var(--num);font-weight:900;font-size:13px;min-width:7.4em;padding:5px 10px;border:2px solid var(--ink);border-radius:9px;text-align:center}
+  .road b{display:block;font-size:15px;font-weight:900}
+  .road span{display:block;font-size:13px;font-weight:700;color:var(--sub)}
+  .road .arrow{display:flex;justify-content:flex-start;padding-left:34px;margin:-4px 0;background:none;border:0;padding-block:0}
+  .road .arrow svg{width:22px;height:22px}
+  .status{display:grid;gap:10px;margin-top:18px}
+  .st{display:flex;gap:12px;align-items:flex-start;padding:14px 16px}
+  .st .badge{flex:none;font-size:11.5px;font-weight:900;border:2px solid var(--ink);border-radius:99px;padding:2px 10px;white-space:nowrap}
+  .badge.on{background:var(--accent)} .badge.soon{background:transparent;border-style:dashed}
+  .st b{display:block;font-family:var(--num);font-weight:900;font-size:16px}
+  .st p{font-size:13.5px;font-weight:700}
+  .st a{font-size:13px}
+  .must{margin-top:14px;font-size:13.5px;font-weight:900;background:var(--yellow);border:2px solid var(--ink);border-radius:10px;padding:8px 12px}
+  @media(min-width:900px){.road{grid-template-columns:repeat(7,auto);align-items:stretch}.road li{grid-template-columns:1fr;text-align:left}.road .arrow{padding:0;margin:0;align-items:center}.road .arrow svg{transform:rotate(-90deg)}.status{grid-template-columns:repeat(3,1fr)}}
+
+  /* 6. use cases */
+  .uc-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 18px 12px;margin:0 -18px;scrollbar-width:none}
   .uc-track::-webkit-scrollbar{display:none}
-  .uc-wrap{display:grid;grid-template-columns:1fr calc((100% - 48px)/4);gap:16px;align-items:stretch}
-  .uc-wrap .uc-track{min-width:0}
-  .uc{background:var(--paper)}
-  .uc-cta{display:flex;flex-direction:column;justify-content:center;gap:10px;margin-bottom:14px}
-  .uc-cta h3{font-size:20px;font-weight:900}.uc-cta p{font-size:14px;font-weight:800}.uc-cta .btn{align-self:flex-start;font-size:13px;padding:10px 16px;white-space:nowrap}
-  .uc{flex:0 0 calc((100% - 32px)/3);scroll-snap-align:start;display:flex;flex-direction:column;gap:10px}
-  .uc[hidden]{display:none}
-  .uc .who{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-  .uc .who b{background:var(--ink);color:var(--paper);border-radius:99px;padding:3px 11px;font-size:12px;font-weight:900}
-  .uc .who span{border:2px solid var(--ink);border-radius:99px;padding:2px 9px;font-size:11px;font-weight:800;background:var(--paper)}
-  .uc .cat{font-family:var(--num);font-weight:900;font-size:11px;letter-spacing:.14em}
-  .uc h3{font-size:18px;font-weight:900;line-height:1.45;word-break:keep-all}
-  .uc p{font-size:13.5px;font-weight:700;line-height:1.8}
-  .uc-note{margin-top:8px;font-size:12px;color:var(--sub);font-weight:700}
-  @media(max-width:1000px){.uc{flex-basis:calc((100% - 16px)/2)}}
-  @media(max-width:760px){.uc-wrap{grid-template-columns:1fr}.uc{flex-basis:calc((100% - 16px)/2)}}
-  @media(max-width:520px){.uc{flex-basis:84%}}
+  .uc{flex:0 0 78%;scroll-snap-align:start;padding:16px}
+  .uc .k{font-size:12px;font-weight:900;color:var(--sub)}
+  .uc h3{font-size:17px;font-weight:900;line-height:1.45;margin-top:4px}
+  .uc p{font-size:13.5px;font-weight:700;margin-top:6px}
+  .uc .to{display:inline-block;margin-top:8px;font-size:12px;font-weight:900;border:2px solid var(--ink);border-radius:99px;padding:1px 9px}
+  .swipe{font-size:12px;font-weight:800;color:var(--sub);margin-top:2px}
+  @media(min-width:900px){.uc-track{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;margin:0;padding:0}.swipe{display:none}}
 
-  /* plans */
-  .tabs{display:inline-flex;border:var(--bw) solid var(--ink);border-radius:99px;background:var(--paper);padding:4px;box-shadow:var(--sh-s)}
-  .tabs button{border:0;background:none;font:inherit;font-weight:800;font-size:14px;padding:8px 18px;border-radius:99px;cursor:pointer}
-  .tabs button.on{background:var(--ink);color:var(--paper)}
-  .pane{display:none;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
-  .pane.on{display:grid}
-  .c-r{background:#E8352B;color:#fff}
-  .plan{position:relative;display:flex;flex-direction:column;gap:4px}
-  .plan .nm{font-family:var(--num);font-weight:900;font-size:22px}
-  .plan .d{font-size:13px;font-weight:800;opacity:.7}
-  .plan .y{font-family:var(--num);font-weight:900;font-size:52px;line-height:1;letter-spacing:-.04em;margin-top:18px}
-  .plan .y small{font-family:var(--sans);font-size:16px;font-weight:800;letter-spacing:0;margin-left:3px}
-  .plan .tag{position:absolute;top:-14px;right:18px;background:var(--ink);color:var(--paper);font-family:var(--num);font-weight:900;font-size:12px;letter-spacing:.14em;padding:5px 12px;border-radius:99px}
-  .foot-note{font-size:13px;font-weight:800;color:var(--sub);margin-top:24px}
+  /* 7. other */
+  .others{display:grid;gap:14px}
+  .ot{padding:18px}
+  .ot .tag{font-size:11.5px;font-weight:900;border:2px solid var(--ink);border-radius:99px;padding:1px 9px;background:var(--paper)}
+  .ot h3{font-family:var(--num);font-weight:900;font-size:22px;letter-spacing:-.02em;line-height:1.1;margin-top:10px}
+  .ot h3 small{display:block;font-family:var(--sans);font-size:13px;font-weight:800;letter-spacing:0;margin-top:4px}
+  .ot p{font-size:14px;font-weight:700;margin-top:8px}
+  .ot ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .ot li{font-size:12.5px;font-weight:800;background:var(--paper);border:2px solid var(--ink);border-radius:99px;padding:1px 10px}
+  .ot .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .ot .mail{display:block;font-size:12.5px;font-weight:800;margin-top:10px}
+  .ot .mail a{text-decoration:underline;text-underline-offset:3px}
+  @media(min-width:900px){.others{grid-template-columns:repeat(3,1fr)}}
 
-  /* groups */
-  .groups{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;padding:44px}
-  .groups .t{font-family:var(--num);font-weight:900;font-size:clamp(46px,7.5vw,88px);line-height:.88;letter-spacing:-.05em;text-transform:uppercase}
-  .groups .t span{color:var(--accent)}
-  .groups h2{font-size:22px;font-weight:900;margin:18px 0 6px}
-  .groups .copy{color:var(--sub);font-weight:700;font-size:15px;margin-bottom:24px}
-  .uses{list-style:none;display:grid;gap:12px;align-content:center}
-  .uses li{border:var(--bw) solid var(--ink);border-radius:14px;padding:16px 20px;font-weight:900;font-size:17px;color:var(--ink)}
-  .uses li small{display:block;font-size:12px;font-weight:800;opacity:.7;margin-top:2px}
-  .uses .note{border:0;padding:4px 2px 0;font-size:13px;font-weight:700;color:var(--sub)}
-  .private{display:grid;grid-template-columns:1.4fr 1fr;gap:24px;align-items:center;margin-top:22px;padding:34px 36px}
-  .private .en{font-family:var(--num);font-weight:900;font-size:12px;letter-spacing:.16em;opacity:.6}
-  .private h2{font-size:clamp(22px,3vw,30px);font-weight:900;margin:6px 0 6px}
-  .private p{font-weight:800;font-size:15px}
-  .private .price{display:grid;gap:10px}
-  .private .price div{display:flex;justify-content:space-between;align-items:baseline;background:var(--paper);border:var(--bw) solid var(--ink);border-radius:14px;padding:12px 18px}
-  .private .price small{font-weight:800;font-size:13px}
-  .private .price b{font-family:var(--num);font-weight:900;font-size:24px}
-  @media(max-width:820px){.private{grid-template-columns:1fr;padding:28px 22px}}
-  .teams-band{background:var(--peach);border-block:var(--bw) solid var(--ink)}
-  .groups .ask{grid-column:1/-1;border-top:2px dashed var(--ink);padding-top:26px}
-  .groups .ask .copy{color:var(--ink);font-size:16px;font-weight:800;margin-bottom:20px}
-  .groups .ask .sub{color:var(--sub);font-size:13px;font-weight:700;margin-top:12px}
-  @media(max-width:820px){.groups{grid-template-columns:1fr;padding:30px 22px}}
+  /* final cta */
+  .final{padding:26px 20px;text-align:center}
+  .final .t{font-family:var(--num);font-weight:900;font-size:clamp(34px,9vw,72px);line-height:.92;letter-spacing:-.04em;text-transform:uppercase}
+  .final p{font-size:15px;font-weight:800;margin:10px 0 16px}
 
-  /* join */
-  .join{text-align:center;padding:60px 24px}
-  .join .t{font-family:var(--num);font-weight:900;font-size:clamp(52px,10vw,120px);line-height:.86;letter-spacing:-.05em;text-transform:uppercase}
-  .join h2{font-size:clamp(22px,3.4vw,30px);font-weight:900;margin:16px 0 20px}
-  .chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:32px}
-  .chips span{background:var(--paper);border:var(--bw) solid var(--ink);border-radius:99px;padding:7px 16px;font-size:14px;font-weight:800}
+  /* 8. access & faq */
+  .acc{display:grid;gap:14px}
+  .acc-ph{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .acc-ph figure{margin:0}
+  .acc-ph .ph{aspect-ratio:4/5}
+  .acc-ph figure:first-child{grid-column:1/-1}
+  .acc-ph figure:first-child .ph{aspect-ratio:3/2}
+  .acc-ph figcaption{font-size:11.5px;font-weight:800;margin-top:4px;line-height:1.4}
+  .addr{padding:16px 18px}
+  .addr .v{font-size:17px;font-weight:900}
+  .addr .s{font-size:13.5px;font-weight:700;color:var(--sub)}
+  .addr ol{list-style:none;counter-reset:a;display:grid;gap:6px;margin-top:12px;padding-top:12px;border-top:2px dashed rgba(17,17,17,.18)}
+  .addr ol li{counter-increment:a;display:grid;grid-template-columns:24px 1fr;gap:8px;font-size:14px;font-weight:800}
+  .addr ol li::before{content:counter(a);width:22px;height:22px;border:2px solid var(--ink);border-radius:6px;background:var(--accent);font-family:var(--num);font-weight:900;font-size:12px;display:flex;align-items:center;justify-content:center}
+  .stations{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .stations span{font-size:12.5px;font-weight:800;border:2px solid var(--ink);border-radius:99px;padding:1px 10px;background:var(--paper)}
+  .faq{display:grid;gap:8px;margin-top:30px}
+  .faq details{background:var(--paper);border:var(--bw) solid var(--ink);border-radius:12px}
+  .faq summary{list-style:none;cursor:pointer;padding:13px 44px 13px 14px;font-size:15px;font-weight:900;position:relative}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";position:absolute;right:14px;top:50%;transform:translateY(-50%);font-family:var(--num);font-weight:900;font-size:22px}
+  .faq details[open] summary::after{content:"−"}
+  .faq details p{padding:0 14px 14px;font-size:14px;font-weight:700}
+  @media(min-width:900px){.acc{grid-template-columns:1.2fr 1fr;align-items:start}}
 
-  /* access */
-  .access{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-  .access .k{font-family:var(--num);font-weight:900;font-size:12px;letter-spacing:.16em;opacity:.6}
-  .access .v{font-weight:900;font-size:19px;margin-top:6px}
-  .access .s{font-size:13px;font-weight:800;opacity:.7}
-  .access a.s{text-decoration:underline;text-underline-offset:3px}
-  .access .more{list-style:none;margin:12px 0 0;padding:10px 0 0;border-top:2px dashed rgba(17,17,17,.25);display:grid;gap:4px;font-size:14px;font-weight:800}
-  .access .more b{display:inline-block;min-width:7.5em;font-weight:900}
+  footer{background:var(--peach);border-top:var(--bw) solid var(--ink);padding:30px 0 34px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
+  footer .m{font-family:var(--num);font-weight:900;font-size:13px;letter-spacing:.06em}
+  footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;font-weight:800}
 
-  footer{background:var(--peach);border-top:var(--bw) solid var(--ink);padding:44px 0 60px}
-  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-  footer .m{font-family:var(--num);font-weight:900;font-size:13px;letter-spacing:.14em}
+  /* スマホ固定の予約バー */
+  .bookbar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--bg);border-top:var(--bw) solid var(--ink);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center}
+  .bookbar .btn{flex:1;min-height:52px;font-size:16px}
+  @media(min-width:900px){.bookbar{display:none}}
 
-  .rise{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s cubic-bezier(.2,1,.3,1)}
-  .rise.in{opacity:1;transform:none}
-  @media(prefers-reduced-motion:reduce){.rise{opacity:1;transform:none}.ticker div{animation:none}}
+  /* 編集用：?check を付けて開くと、掲載許可が未確認の写真に印が出る */
+  .review [data-consent="pending"]::after{content:"人物の掲載許可：未確認";position:absolute;top:6px;right:6px;background:#E8352B;color:#fff;font-size:11px;font-weight:900;padding:2px 8px;border-radius:6px;z-index:2}
+  @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
 
-<svg width="0" height="0" style="position:absolute">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="mark" viewBox="70 70 372 372"><g transform="rotate(-7 256 256)" stroke-linejoin="round"><path d="M96 96H416V424H176V240H96Z" fill="#111" stroke="#111" stroke-width="22" transform="translate(24 24)"/><path d="M96 96H416V424H176V240H96Z" fill="#fff" stroke="#111" stroke-width="22"/><path d="M128 124H388V396H204V212H128Z" fill="#FF7A1A"/><path d="M340 164V320H266" fill="none" stroke="#111" stroke-width="36" stroke-linecap="square" stroke-linejoin="miter"/><path d="M222 320L278 276V364Z" fill="#111"/></g></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v15m0 0-6-6m6 6 6-6" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
 
 <nav>
   <div class="wrap">
-    <a href="#" class="logo"><svg><use href="#mark"/></svg>ANIM</a>
+    <a href="#" class="logo" aria-label="ANIM トップへ"><svg><use href="#mark"/></svg>ANIM</a>
     <ul>
-      <li><a href="#plan">PLAN</a></li>
-      <li><a href="#class">CLASS</a></li>
-      <li><a href="#road">ROADMAP</a></li>
-      <li><a href="#teams">FOR TEAMS</a></li>
-      <li><a href="#access">ACCESS</a></li>
+      <li><a href="#first">初めての方へ</a></li>
+      <li><a href="#classes">クラス・料金</a></li>
+      <li><a href="#other">貸切・法人</a></li>
+      <li><a href="#access">アクセス</a></li>
     </ul>
-    <div class="nav-r"><a class="lang" href="en/">EN</a><a class="btn sm" data-book="top" href="#" target="_blank" rel="noopener">予約する</a></div>
+    <a class="btn sm" data-book="top" href="#" target="_blank" rel="noopener">予約</a>
   </div>
 </nav>
 
+<!-- 1. ファーストビュー -->
 <header class="hero">
-  <div class="wrap">
-    <span class="eyebrow"><b>IKENOUE</b>HYROX TRAINING CLUB</span>
-    <h1>Hit the<br><span class="hl">key.</span><svg class="key" aria-hidden="true"><use href="#mark"/></svg></h1>
-    <p class="lead">1人じゃないから、続けられる。</p>
-    <div class="ctas">
-      <a class="btn" href="#join">会員募集中 →</a>
-      <a class="btn w" href="#plan">プランを見る</a>
+  <div class="wrap hero-grid">
+    <div class="ph hero-ph">
+      <img src="lp_img/studio_sled.jpg" alt="ANIMのスタジオ。人工芝のレーンに置かれたスレッドとウォールボール" fetchpriority="high">
+      <span class="key-chip"><svg aria-hidden="true"><use href="#mark"/></svg>HIT THE KEY.</span>
     </div>
-    <div class="stats">
-      <div class="card c-y stat rise"><div class="v">60<small>分</small></div><div class="k">1クラス</div></div>
-      <div class="card c-acc stat rise"><div class="v">30<small>秒</small></div><div class="k">池ノ上駅から</div></div>
+    <div>
+      <h1>1人じゃないから、<br>続けられる。</h1>
+      <p class="desc">走る、漕ぐ、持ち上げる。<br>みんなで取り組む、<br class="sp">60分のグループトレーニング。</p>
+      <p class="note">池ノ上駅から徒歩30秒｜初心者向けクラスあり</p>
+      <div class="ctas">
+        <a class="btn" href="#first">初めての方・1回参加する →</a>
+        <a class="btn w" href="#classes">クラス・料金を見る</a>
+      </div>
+      <div class="facts"><span><b>60</b>分のクラス</span><span>駅から<b>30</b>秒</span></div>
     </div>
   </div>
 </header>
 
-<div class="ticker" aria-hidden="true"><div>
-  <span>HYROX CLASS</span><i>/</i><span>BEGINNER</span><i>/</i><span>WOMEN'S</span><i>/</i><span>HALF HYROX</span><i>/</i><span>PRIVATE</span><i>/</i><span>OPEN GYM</span><i>/</i>
-  <span>HYROX CLASS</span><i>/</i><span>BEGINNER</span><i>/</i><span>WOMEN'S</span><i>/</i><span>HALF HYROX</span><i>/</i><span>PRIVATE</span><i>/</i><span>OPEN GYM</span><i>/</i>
-</div></div>
-
-<section id="plan">
+<!-- 2. ANIMでの60分 -->
+<section id="sixty" class="band">
   <div class="wrap">
-    <div class="head rise">
-      <div><span class="en">PLAN</span><h2>プラン</h2></div>
-      <div class="tabs">
-        <button class="on" data-t="monthly">月額</button>
-        <button data-t="flex">回数券</button>
-        <button data-t="drop">1回</button>
-      </div>
+    <div class="head"><span class="en">60 min at ANIM</span><h2>ANIMでの60分</h2></div>
+    <div class="steps60">
+      <article class="card s60 noimg">
+        <div class="tx"><span class="no">01</span><h3>コーチが、種目のやり方を説明</h3><p>その日のメニューと動き方を、はじめにコーチが解説します。</p></div>
+      </article>
+      <article class="card s60 noimg">
+        <div class="tx"><span class="no">02</span><h3>重さやペースを調整して、みんなで動く</h3><p>強度は一人ひとりに合わせられます。同じ時間を、みんなで乗り切ります。</p></div>
+      </article>
+      <article class="card s60 noimg">
+        <div class="tx"><span class="no">03</span><h3>終わったら、おつかれさま</h3><p>やりきった達成感を、一緒に動いた仲間と分かち合います。</p></div>
+      </article>
     </div>
-    <div class="pane on" id="monthly">
-      <div class="card c-pe plan rise"><div class="nm">Monthly 4</div><div class="d">月4回・週1ペース</div><div class="y">¥14,500<small>/月</small></div></div>
-      <div class="card c-acc plan rise"><span class="tag">POPULAR</span><div class="nm">Monthly 8</div><div class="d">月8回・週2ペース</div><div class="y">¥25,000<small>/月</small></div></div>
-      <div class="card c-r plan rise"><div class="nm">Unlimited</div><div class="d">回数無制限</div><div class="y">¥33,000<small>/月</small></div></div>
-    </div>
-    <div class="pane" id="flex">
-      <div class="card c-pe plan"><div class="nm">10 Flex Pass</div><div class="d">1回 ¥3,980・3ヶ月有効</div><div class="y">¥39,800</div></div>
-      <div class="card c-y plan"><div class="nm">20 Flex Pass</div><div class="d">1回 ¥3,800</div><div class="y">¥76,000</div></div>
-    </div>
-    <div class="pane" id="drop">
-      <div class="card c-acc plan"><span class="tag">FIRST TIME</span><div class="nm">Class</div><div class="d">はじめての方はBEGINNERへ</div><div class="y">¥4,500<small>/回</small></div></div>
-      <div class="card plan"><div class="nm">Open Gym</div><div class="d">コーチなし・90分</div><div class="y">¥4,000<small>/回</small></div></div>
-    </div>
-    <div class="card private rise">
-      <div>
-        <span class="en">PRIVATE</span>
-        <h2>貸切プランもあります。</h2>
-      </div>
-      <div class="price">
-        <a class="btn" style="justify-content:center" href="https://docs.google.com/forms/d/e/1FAIpQLSe4JtEIQL5ZMN2RcVuDofuwtzs4ZSbDgZiuh3NLsJUvmky59g/viewform" target="_blank" rel="noopener">貸切について相談する →</a>
-      </div>
-    </div>
-    <p class="foot-note">入会金なし・税込。</p>
   </div>
 </section>
 
-<section id="class">
+<!-- 3. 初めての方へ -->
+<section id="first">
   <div class="wrap">
-    <div class="head rise"><div><span class="en">CLASS</span><h2>クラス</h2></div><p>全クラス60分。強度は自分に合わせて。</p></div>
-
-    <div class="grp rise">WITH COACH<span>コーチがつくクラス</span></div>
-    <div class="cls">
-      <div class="card c-acc main rise">
-        <span class="no">01 — MAIN</span>
-        <div>
-          <h3>HYROX<br>Class</h3>
-          <p>コーチが種目のやり方を解説して、<br>みんなでサーキット。</p>
-          <div class="flow"><span>60 MIN</span><span>強度調整OK</span><span>最大24名</span></div>
+    <div class="head"><span class="en">First time?</span><h2>初めての方へ</h2></div>
+    <div class="ft">
+      <div class="ft-col">
+        <div class="card c-y ft-lead">
+          <span class="tag">はじめはここから</span>
+          <h3>HYROX BEGINNER</h3>
+          <p>HYROXの種目を、ひとつずつ覚えるクラスです。初めての方は、まずBEGINNERに1回参加してください。</p>
+        </div>
+        <div class="qa">
+          <div><b>運動経験がなくても大丈夫？</b><span>BEGINNERでは、種目のやり方からコーチが説明します。</span></div>
+          <div><b>体力についていけるか不安…</b><span>重さ・回数・ペースは、その日の体力に合わせて調整できます。</span></div>
+          <div><b>ひとりで行っても大丈夫？</b><span>おひとりでの参加もOK。クラスはみんなで一緒に動きます。</span></div>
+          <div><b>HYROXを知らなくても？</b><span>知らなくて大丈夫です。HYROXは、ランと8つの種目を組み合わせたフィットネスレース。その種目をクラスで練習します。</span></div>
         </div>
       </div>
-      <div class="side">
-        <div class="card c-y tile rise"><div><h3>BEGINNER</h3><p>HYROXの種目をひとつずつ覚える。はじめての人はここから</p></div><span class="no">02</span></div>
-        <div class="card c-p tile rise"><div><h3>WOMEN'S</h3><p>女性だけのHYROXクラス</p></div><span class="no">03</span></div>
-        <div class="card c-l tile rise"><div><h3>HALF HYROX</h3><p>計測会。タイムを計って、今の自分を知る</p></div><span class="no">04</span></div>
-      </div>
-    </div>
-
-    <div class="grp rise">NO COACH<span>自主トレ</span></div>
-    <div class="card c-b gym rise">
-      <div><h3>OPEN GYM</h3><p>HYROXの全種目の器具を、自分のペースで。</p></div>
-      <div class="flow"><span>コーチなし</span><span>90分</span></div>
-      <div class="og-btns"><a class="btn w" href="anim_opengym.html">利用ガイド</a><a class="btn" data-book="opengym" href="#" target="_blank" rel="noopener">Open Gymを予約 →</a></div>
-    </div>
-
-    <div class="soon rise"><b>COMING SOON</b><span>みんトレ</span><span>SEMI-PERSONAL</span></div>
-  </div>
-</section>
-
-<section id="road" class="road">
-  <div class="wrap">
-    <div class="head rise"><div><span class="en">ROADMAP</span><h2>成長のみちすじ</h2></div></div>
-    <div class="steps">
-      <div class="card c-y step rise">
-        <div class="big-no">01</div>
-        <div class="tx"><span class="no"><b>01</b>LEARN</span><h3>BEGINNERで<br>やり方を覚える</h3></div>
-      </div>
-      <div class="arr" aria-hidden="true"><svg viewBox="0 0 90 86"><path d="M0 23H46V0L86 40L46 80V57H0Z" fill="#111" transform="translate(4 6)"/><path d="M0 23H46V0L86 40L46 80V57H0Z" fill="#FF7A1A" stroke="#111" stroke-width="5" stroke-linejoin="round"/></svg></div>
-      <div class="card c-pe step rise">
-        <div class="big-no">02</div>
-        <div class="tx"><span class="no"><b>02</b>GROW</span><h3>HYROX Classで<br>伸ばす</h3></div>
-      </div>
-      <div class="arr" aria-hidden="true"><svg viewBox="0 0 90 86"><path d="M0 23H46V0L86 40L46 80V57H0Z" fill="#111" transform="translate(4 6)"/><path d="M0 23H46V0L86 40L46 80V57H0Z" fill="#FF7A1A" stroke="#111" stroke-width="5" stroke-linejoin="round"/></svg></div>
-      <div class="card c-o step rise">
-        <div class="big-no">03</div>
-        <div class="tx"><span class="no"><b>03</b>MEASURE</span><h3>HALF HYROXで計測<br>先月との差が見える</h3></div>
-      </div>
-      <div class="arr" aria-hidden="true"><svg viewBox="0 0 90 86"><path d="M0 23H46V0L86 40L46 80V57H0Z" fill="#111" transform="translate(4 6)"/><path d="M0 23H46V0L86 40L46 80V57H0Z" fill="#FF7A1A" stroke="#111" stroke-width="5" stroke-linejoin="round"/></svg></div>
-      <div class="card c-acc step rise"><em class="cs">COMING SOON</em>
-        <div class="big-no">04</div>
-        <div class="tx"><span class="no"><b>04</b>LEVEL UP</span><h3>同じレベルの仲間と<br>みんトレ</h3></div>
+      <div class="ft-col">
+        <ol class="flow3">
+          <li><span class="n">1</span><div><b>予約する</b><span>STORES予約で、BEGINNERの日時を選びます</span></div></li>
+          <li><span class="n">2</span><div><b>来店する</b><span>池ノ上駅から徒歩30秒。1階がカフェの建物の、地下1階です</span></div></li>
+          <li><span class="n">3</span><div><b>クラスに参加</b><span>コーチの説明から始まる、60分のクラス</span></div></li>
+        </ol>
+        <dl class="card info">
+          <div><dt>初回の料金</dt><dd><b>¥4,500</b>（クラス1回・税込）<br><small>入会金はかかりません</small></dd></div>
+          <div><dt>持ち物</dt><dd>トレーニングウェア・タオル・飲み物</dd></div>
+          <div><dt>着替え</dt><dd>更衣スペースあり／シャワーはありません</dd></div>
+          <div><dt>室内シューズ</dt><dd>不要です</dd></div>
+          <div><dt>キャンセル</dt><dd>開始の24時間前までにお願いします</dd></div>
+        </dl>
+        <a class="btn full" data-book="beginner" href="#" target="_blank" rel="noopener">BEGINNERの開催日・予約を見る →</a>
       </div>
     </div>
   </div>
 </section>
 
-<section id="level">
+<!-- 4. クラスと料金 -->
+<section id="classes" class="band">
   <div class="wrap">
-    <div class="head rise"><div><span class="en">LEVEL &amp; LOG</span><h2>記録して、レベルが上がる</h2></div></div>
-    <div class="lvl">
-      <div class="card rise">
-        <h3>ANIM LEVEL</h3>
-        <p>HALF HYROXのタイムで、今のレベルが決まる。<br>6色 × ライン3本 ＝ 18段階。</p>
-        <div class="pyr" aria-label="ANIM LEVEL：上からBLACK・RED・ORANGE・YELLOW・BLUE・WHITE"><span style="width:34%;background:#111;color:#fff">BLACK</span><span style="width:47%;background:#E8352B;color:#fff">RED</span><span style="width:60%;background:#FF7A1A;color:#111">ORANGE</span><span style="width:74%;background:#FFE14D;color:#111">YELLOW</span><span style="width:87%;background:#4F7BFF;color:#fff">BLUE</span><span style="width:100%;background:#fff;color:#111">WHITE</span></div>
-        <p class="pyr-sub" style="justify-content:center">↑ 上がるほど速い</p>
+    <div class="head"><span class="en">Class &amp; Price</span><h2>クラスと料金</h2><p>コーチ付きのクラスは、すべて60分です。</p></div>
+    <div class="classes">
+      <article class="card c-y cl">
+        <div class="top"><h3>HYROX BEGINNER</h3><span class="lv">初めての方</span></div>
+        <p>種目のやり方を、ひとつずつ覚える。</p>
+        <ul class="pts"><li>HYROXの種目を、コーチがひとつずつ説明</li><li>重さやペースは、その場で調整できます</li><li>初めての方は、まずこのクラスから</li></ul>
+        <a class="vid" data-video="beginner" href="#" target="_blank" rel="noopener" hidden>▶ クラスの動画を見る</a>
+        <a class="btn sm w go" data-book="beginner" href="#" target="_blank" rel="noopener">日程・予約 →</a>
+      </article>
+      <article class="card c-acc cl">
+        <div class="top"><h3>HYROX</h3><span class="lv">メインクラス</span></div>
+        <p>みんなで取り組む、サーキットトレーニング。</p>
+        <ul class="pts"><li>コーチがその日のメニューを解説</li><li>ランと種目を組み合わせたサーキットを、みんなで</li><li>種目に慣れてきたら、このクラスへ</li></ul>
+        <a class="vid" data-video="hyrox" href="#" target="_blank" rel="noopener" hidden>▶ トレーニングの様子（YouTube）</a>
+        <a class="btn sm w go" data-book="hyrox" href="#" target="_blank" rel="noopener">日程・予約 →</a>
+      </article>
+      <article class="card c-p cl">
+        <div class="top"><h3>WOMEN'S HYROX</h3><span class="lv">女性限定</span></div>
+        <p>女性だけで取り組む、HYROXクラス。</p>
+        <ul class="pts"><li>参加者は女性のみ</li><li>コーチの解説から始まり、サーキットに取り組みます</li></ul>
+        <a class="vid" data-video="womens" href="#" target="_blank" rel="noopener" hidden>▶ クラスの動画を見る</a>
+        <a class="btn sm w go" data-book="womens" href="#" target="_blank" rel="noopener">日程・予約 →</a>
+      </article>
+      <article class="card c-l cl">
+        <div class="top"><h3>HALF HYROX</h3><span class="lv">計測会</span></div>
+        <p>タイムを計って、今の自分を知る。重さを軽くしての参加もOK。</p>
+        <ul class="pts"><li>ラン500m×6本と、6種目を交互に。タイムを計測</li><li>前回のタイムと比べて、変化が分かります</li><li>タイムでANIM LEVELが決まります（任意）</li></ul>
+        <a class="vid" data-video="half" href="#" target="_blank" rel="noopener" hidden>▶ 計測会の動画を見る</a>
+        <span class="when" data-schedule="half">毎週土曜 13:30〜</span>
+        <a class="btn sm w go" data-book="half" href="#" target="_blank" rel="noopener">日程・予約 →</a>
+      </article>
+    </div>
+
+    <div class="price-h"><h3>PRICE</h3><span>料金（税込・入会金なし）</span></div>
+    <div class="prices">
+      <div class="card pg">
+        <h4>1回だけ</h4>
+        <div class="pr first"><div class="nm">Class<span class="d">コーチ付きクラス1回。初回はこちら</span></div><div class="y">¥4,500<small>/回</small></div></div>
+        <div class="pr"><div class="nm">Open Gym<span class="d">コーチなしの自主トレ・90分単位</span></div><div class="y">¥4,000<small>/回</small></div></div>
       </div>
-      <div class="card c-acc rise">
-        <h3>ANIM LOG</h3>
-        <p>来館・タイム・レベルを、アプリで記録。<br>先月の自分と比べられる。</p>
-        <div class="og-btns" style="margin-top:20px"><a class="btn k" style="margin-top:0" href="https://anim-points.anim-points.workers.dev" target="_blank" rel="noopener">ANIM LOGを開く →</a><a class="btn k" style="margin-top:0" href="anim_level.html">レベルの基準を見る</a></div>
+      <div class="card pg">
+        <h4>月額</h4>
+        <div class="pr"><div class="nm">Monthly 4<span class="d">月4回・週1ペース</span></div><div class="y">¥14,500<small>/月</small></div></div>
+        <div class="pr"><div class="nm">Monthly 8<span class="d">月8回・週2ペース</span></div><div class="y">¥25,000<small>/月</small></div></div>
+        <div class="pr"><div class="nm">Unlimited<span class="d">回数無制限</span></div><div class="y">¥33,000<small>/月</small></div></div>
+        <p class="cap">クラス・Open Gymどちらにも使えます</p>
+      </div>
+      <div class="card pg">
+        <h4>回数券</h4>
+        <div class="pr"><div class="nm">10 Flex Pass<span class="d">1回 ¥3,980・購入から3ヶ月有効</span></div><div class="y">¥39,800</div></div>
+        <div class="pr"><div class="nm">20 Flex Pass<span class="d">1回 ¥3,800・2027年1月末まで有効</span></div><div class="y">¥76,000</div></div>
+        <p class="cap">クラス・Open Gymどちらにも使えます</p>
       </div>
     </div>
+    <p class="common">開催日時と空き状況は、STORES予約でご確認ください。</p>
   </div>
 </section>
 
-<section id="voice">
+<!-- 5. 続ける楽しさ -->
+<section id="keep">
   <div class="wrap">
-    <div class="head rise"><div><span class="en">USE CASE</span><h2>こんな人が通っています</h2></div><p>目的も年齢もバラバラ。</p></div>
-    <div class="uc-bar">
-      <div class="uc-tabs" role="tablist">
-        <button class="on" data-f="all">すべて</button><button data-f="CLASS">クラス</button><button data-f="OPEN GYM">Open Gym</button><button data-f="貸切">貸切</button><button data-f="法人">法人</button>
-      </div>
-      <div class="uc-nav"><button class="prev" aria-label="前へ">←</button><button class="next" aria-label="次へ">→</button></div>
+    <div class="head"><span class="en">Keep going</span><h2>続けるほど、変化が見える</h2></div>
+    <ol class="road">
+      <li><span class="k c-y">BEGINNER</span><div><b>覚える</b><span>種目のやり方を身につける</span></div></li>
+      <li class="arrow" aria-hidden="true"><svg><use href="#down"/></svg></li>
+      <li><span class="k c-acc">HYROX</span><div><b>体力を伸ばす</b><span>みんなでトレーニング</span></div></li>
+      <li class="arrow" aria-hidden="true"><svg><use href="#down"/></svg></li>
+      <li><span class="k c-l">HALF HYROX</span><div><b>測る</b><span>タイムで今の自分を知る</span></div></li>
+      <li class="arrow" aria-hidden="true"><svg><use href="#down"/></svg></li>
+      <li><span class="k c-pe">ANIM LOG</span><div><b>振り返る</b><span>記録を見て、変化を確かめる</span></div></li>
+    </ol>
+    <div class="status">
+      <div class="card st"><span class="badge on">提供中</span><div><b>ANIM LOG</b><p>来館やタイムを記録できるアプリ。どなたでも使えます。</p><a class="link" href="https://anim-points.anim-points.workers.dev" target="_blank" rel="noopener">ANIM LOGを開く →</a></div></div>
+      <div class="card st"><span class="badge on">提供中</span><div><b>ANIM LEVEL</b><p>HALF HYROXのタイムで決まるレベル。ANIM LOGの中で確認できます。</p><a class="link" href="anim_level.html">レベルの基準 →</a></div></div>
+      <div class="card st"><span class="badge on">提供中</span><div><b style="font-family:var(--sans)">ゴートレ（GO-TRAIN）</b><p>コーチなしで、HYROXのサーキットにみんなで取り組む合同トレーニング。</p><a class="link" data-book="goatre" href="#" target="_blank" rel="noopener">日程・予約 →</a></div></div>
     </div>
-    <div class="uc-wrap">
+    <p class="must">アプリの登録やレベルの取得は、クラスへの参加に必要ありません。</p>
+  </div>
+</section>
+
+<!-- 6. 利用シーン（架空の口コミ・成果は載せない） -->
+<section id="uses" class="band">
+  <div class="wrap">
+    <div class="head"><span class="en">How to use</span><h2>こんな使い方ができます</h2></div>
     <div class="uc-track">
-      <article class="card uc" data-cat="CLASS">
-        <span class="cat">CLASS</span>
-        <div class="who"><b>30歳・女性</b><span>HYROX Class</span></div>
-        <h3>24時間ジムでは<br>続かなかった。</h3>
-        <p>大会に出る予定はなし。メニューが決まっていて、みんなと一緒に60分で終わるから、自分で考えなくていい。だから習慣になりました。</p>
-      </article>
-      <article class="card uc" data-cat="CLASS">
-        <span class="cat">CLASS</span>
-        <div class="who"><b>35歳・男性</b><span>HALF HYROX</span></div>
-        <h3>月1回の計測が、<br>自分のベンチマーク。</h3>
-        <p>普段は別のジムでトレーニング。毎月HALF HYROXでタイムを測って、ANIMのアプリに記録。次に何を伸ばせばいいかがわかるので、前より楽しく続いています。</p>
-      </article>
-      <article class="card uc" data-cat="CLASS">
-        <span class="cat">CLASS</span>
-        <div class="who"><b>40歳・主婦</b><span>平日の昼</span></div>
-        <h3>同年代が、<br>意外と多かった。</h3>
-        <p>平日の昼に、短時間でしっかり汗をかけるトレーニングを探していました。若い人ばかりのイメージでしたが、同年代も多くて楽しく続けられています。</p>
-      </article>
-      <article class="card uc" data-cat="CLASS">
-        <span class="cat">CLASS</span>
-        <div class="who"><b>32歳・女性</b><span>友達と</span></div>
-        <h3>終わったら、<br>上のカフェでおしゃべり。</h3>
-        <p>友達に誘われて始めました。一緒に動いて、終わったら1階のカフェで話してから帰る。それがいいルーティンになっています。</p>
-      </article>
-      <article class="card uc" data-cat="CLASS">
-        <span class="cat">CLASS</span>
-        <div class="who"><b>21歳・大学生</b><span>HYROX Class</span></div>
-        <h3>社会人の先輩から、<br>刺激をもらえる。</h3>
-        <p>大学生には少し高いけど、社会人の先輩からいろいろ学べて、同年代からは得られない刺激があります。若い人もいて、みんな将来活躍しそうな人ばかり。趣味も近いので、いい刺激になっています。</p>
-      </article>
-      <article class="card uc" data-cat="CLASS">
-        <span class="cat">CLASS</span>
-        <div class="who"><b>28歳・女性</b><span>大会前</span></div>
-        <h3>大会前の、<br>フォームとルール確認に。</h3>
-        <p>本番と同じ器具がそろっていて、ルールに沿ったフォームを教えてもらい、チェックしてもらえます。これで本番は無事に走りきれそうです。</p>
-      </article>
-      <article class="card uc" data-cat="CLASS">
-        <span class="cat">CLASS</span>
-        <div class="who"><b>30歳・ペア</b><span>週1で参加</span></div>
-        <h3>コーチに従えば、<br>追い込める。</h3>
-        <p>ダブルスの仲間と週1回、クラスで練習しています。やることも時間の管理もコーチが決めてくれるので、トレーニングだけに集中して追い込めます。</p>
-      </article>
-      <article class="card uc" data-cat="CLASS">
-        <span class="cat">CLASS</span>
-        <div class="who"><b>25歳・男性</b><span>サッカー</span></div>
-        <h3>サッカーのための、<br>フィジカル強化。</h3>
-        <p>オフシーズンに始めました。下半身中心のトレーニングなので、プレーのキレと持久力が上がりました。</p>
-      </article>
-      <article class="card uc" data-cat="CLASS">
-        <span class="cat">CLASS</span>
-        <div class="who"><b>50歳・男性</b><span>トライアスロン</span></div>
-        <h3>オフシーズンの<br>練習にちょうどいい。</h3>
-        <p>心拍数が上がった状態で動き続けるので、本番に近い練習になります。</p>
-      </article>
-      <article class="card uc" data-cat="OPEN GYM">
-        <span class="cat">OPEN GYM</span>
-        <div class="who"><b>29歳・男性</b><span>ダブルス</span></div>
-        <h3>ペア練習は、<br>空いている時間に。</h3>
-        <p>平日の昼は空いていて、土日もOpen Gymの時間がある。ダブルスのペアで、本番と同じ流れを練習しています。</p>
-      </article>
-      <article class="card uc" data-cat="OPEN GYM">
-        <span class="cat">OPEN GYM</span>
-        <div class="who"><b>38歳・女性</b><span>自分のペースで</span></div>
-        <h3>自分のペースで、<br>黙々と。</h3>
-        <p>メニューは自分で決めたい派。HYROXの器具が全部そろっているので、主にOpen Gymで使っています。</p>
-      </article>
-      <article class="card uc" data-cat="貸切">
-        <span class="cat">貸切</span>
-        <div class="who"><b>コミュニティ運営</b><span>グループ利用</span></div>
-        <h3>コミュニティの<br>HYROXイベントに。</h3>
-        <p>仲間うちでHYROXのイベントをやるときに、スタジオを貸切で使っています。</p>
-      </article>
-      <article class="card uc" data-cat="貸切">
-        <span class="cat">貸切</span>
-        <div class="who"><b>28歳・男性</b><span>友達と</span></div>
-        <h3>友達と集まって、<br>みんなで。</h3>
-        <p>予定を合わせて、仲間だけでトレーニングしたいときに貸切にしています。</p>
-      </article>
-      <article class="card uc" data-cat="貸切">
-        <span class="cat">貸切</span>
-        <div class="who"><b>パーソナルトレーナー</b><span>セッション開催</span></div>
-        <h3>お客様向けに<br>HYROXセッションを。</h3>
-        <p>HYROXをやってみたいというお客様が多かったので、ここでトレーニングセッションを開催しました。</p>
-      </article>
-      <article class="card uc" data-cat="法人">
-        <span class="cat">法人</span>
-        <div class="who"><b>人事担当</b><span>チームビルディング</span></div>
-        <h3>飲み会じゃない、<br>オフサイトに。</h3>
-        <p>みんなで同じトレーニングをしながら、重さや回数はそれぞれのレベルに合わせられるので、置いていかれる人がいない。ペアで動くと部活のような一体感が生まれます。福利厚生・健康経営として、定期的にグループセッションを開催しています。</p>
-      </article>
+      <article class="card uc"><span class="k">ひとりだと続かない</span><h3>決まった時間に、クラスへ行くだけ。</h3><p>メニューはコーチが用意します。週1回のペースからでも始められます。</p><span class="to">HYROX / Monthly 4</span></article>
+      <article class="card uc"><span class="k">友達と</span><h3>一緒に予約して、同じクラスへ。</h3><p>同じ時間に、同じメニューに取り組めます。終わったら1階のカフェに寄るのも。</p><span class="to">HYROX</span></article>
+      <article class="card uc"><span class="k">大会に出る</span><h3>種目の練習と、タイムの確認に。</h3><p>クラスで種目を練習し、HALF HYROXで今のタイムを確かめられます。</p><span class="to">HYROX / HALF HYROX</span></article>
+      <article class="card uc"><span class="k">ダブルス・ペアで</span><h3>本番の流れを、ペアで練習。</h3><p>器具を自由に使えるOpen Gymで、ペアの練習ができます。</p><span class="to">Open Gym</span></article>
+      <article class="card uc"><span class="k">女性だけで</span><h3>女性限定のクラスで、気軽に。</h3><p>WOMEN'S HYROXは、女性だけで取り組むクラスです。</p><span class="to">WOMEN'S HYROX</span></article>
     </div>
-    <div class="card c-acc uc-cta">
-      <h3>あなたの通い方は？</h3>
-      <p>まずはBEGINNERから、1回だけでも。</p>
-      <a class="btn w" data-book="class" href="#" target="_blank" rel="noopener">まずは1回参加してみる →</a>
-    </div>
-    </div>
-    <p class="uc-note">※ 利用シーンのイメージです。</p>
+    <p class="swipe">← 横にスワイプ →</p>
   </div>
 </section>
 
-
-
-<section id="join" style="padding-top:0">
+<!-- 7. その他の利用方法 -->
+<section id="other">
   <div class="wrap">
-    <div class="card c-acc join rise">
-      <div class="t">Members<br>wanted</div>
-      <h2>会員募集中</h2>
-      <div class="chips">
-        <span>運動習慣をつけたい</span>
-        <span>ひとりだと続かない</span>
-        <span>体力をとり戻したい</span>
-        <span>HYROXに出たい</span>
-      </div>
-      <a class="btn k" data-book="class" href="#" target="_blank" rel="noopener">まずは1回参加する →</a>
+    <div class="head"><span class="en">More ways</span><h2>その他の利用方法</h2></div>
+    <div class="others">
+      <article class="card c-b ot">
+        <span class="tag">コーチなし・経験者向け</span>
+        <h3>OPEN GYM<small>HYROXの器具を、自分のペースで。</small></h3>
+        <ul><li>HYROX 8種目の器具がそろう</li><li>90分単位</li><li>完全予約制</li><li>料金はプラン表へ</li></ul>
+        <div class="acts"><a class="btn sm" data-book="opengym" href="#" target="_blank" rel="noopener">Open Gymを予約 →</a><a class="btn sm w" href="anim_opengym.html">利用ガイド</a></div>
+        <p style="margin-top:8px"><a class="link" href="https://www.youtube.com/shorts/qZLxwyTJyfY" target="_blank" rel="noopener">▶ スタジオ案内の動画（YouTube・英語字幕あり）</a></p>
+      </article>
+      <article class="card c-pe ot">
+        <span class="tag">チーム・仲間うちで</span>
+        <h3>PRIVATE<small>スタジオを貸切で利用</small></h3>
+        <p>日時・人数・内容をお知らせください。料金はご相談時にご案内します。</p>
+        <div class="acts"><a class="btn sm" data-book="rental" href="#" target="_blank" rel="noopener">空き日を見る・予約 →</a><a class="btn sm w" data-link="form" href="#" target="_blank" rel="noopener">貸切について相談する</a></div>
+      </article>
+      <article class="card c-y ot">
+        <span class="tag">法人・団体</span>
+        <h3>GROUP SESSION<small>コーチ付きのクラスを、仲間だけで</small></h3>
+        <ul><li>60分</li><li>内容はご相談に応じて調整</li></ul>
+        <p>体力差があっても、重さや回数をそれぞれに合わせて一緒に取り組めます。人数・料金はお問い合わせ時にご案内します。</p>
+        <div class="acts"><a class="btn sm w" data-link="form" href="#" target="_blank" rel="noopener">グループ利用について相談する →</a></div>
+        <span class="mail">メール：<a href="mailto:info@animmovement.com">info@animmovement.com</a></span>
+      </article>
     </div>
   </div>
 </section>
 
-<section id="teams" class="teams-band">
+<section style="padding-top:0">
   <div class="wrap">
-    <div class="head rise"><div><span class="en">FOR TEAMS</span><h2>法人・団体向け</h2></div></div>
-    <div class="card groups rise">
-      <div>
-        <div class="t">Together,<br><span>your pace.</span></div>
-      </div>
-      <ul class="uses">
-        <li class="c-acc">01　スタジオを貸切<small>会社・チーム・仲間うちで</small></li>
-        <li class="c-y">02　グループセッション<small>コーチ付きのクラスを、仲間だけで。</small></li>
-        <li class="note">内容・料金はご相談ください。</li>
-      </ul>
-      <div class="ask">
-        <p class="copy">体力差があっても大丈夫。<br>重さや回数をそれぞれに合わせて、一緒に取り組めます。</p>
-        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSe4JtEIQL5ZMN2RcVuDofuwtzs4ZSbDgZiuh3NLsJUvmky59g/viewform" target="_blank" rel="noopener">グループ利用について相談する →</a>
-        <p class="sub">人数や日程が決まっていなくても、お気軽に。<br>メールでも受け付けています：<a href="mailto:info@animmovement.com">info@animmovement.com</a></p>
-      </div>
+    <div class="card c-acc final">
+      <div class="t">Hit the key.</div>
+      <p>まずはBEGINNERに、1回だけ。</p>
+      <a class="btn w" data-book="beginner" href="#" target="_blank" rel="noopener">BEGINNERの開催日・予約を見る →</a>
     </div>
   </div>
 </section>
 
-<section id="access">
+<!-- 8. アクセス・よくある質問 -->
+<section id="access" class="band">
   <div class="wrap">
-    <div class="head rise"><div><span class="en">ACCESS</span><h2>アクセス</h2></div></div>
-    <div class="access">
-      <div class="card c-pe rise"><div class="k">STATION</div><div class="v">池ノ上駅 徒歩30秒</div><div class="s">京王井の頭線</div><ul class="more"><li><b>下北沢駅</b>徒歩8分</li><li><b>代々木上原駅</b>徒歩20分</li></ul></div>
-      <div class="card rise"><div class="k">ADDRESS</div><div class="v">世田谷区代沢2-42-10 B1</div><a class="s" href="https://www.google.com/maps/search/?api=1&query=東京都世田谷区代沢2-42-10" target="_blank" rel="noopener">Google Map</a></div>
-      <div class="card c-y rise"><div class="k">CONTACT</div><div class="v">Instagram DM</div><a class="s" href="https://www.instagram.com/anim_movement" target="_blank" rel="noopener">@anim_movement</a></div>
+    <div class="head"><span class="en">Access &amp; FAQ</span><h2>アクセス・よくある質問</h2></div>
+    <div class="acc">
+      <div class="acc-ph">
+        <figure><div class="ph"><img src="lp_img/ext.jpg" alt="1階にカフェが入る建物の入口と、「B1F HYROX GYM ANIM」の看板" loading="lazy" style="object-position:70% 50%"></div><figcaption>1階がカフェの建物。看板が目印</figcaption></figure>
+        <figure><div class="ph"><img src="lp_img/door.jpg" alt="「ANIM」とリターンキーの旗が掛かった、地下1階のガラスのドア" loading="lazy"></div><figcaption>B1Fのドア。ANIMの旗が目印</figcaption></figure>
+        <figure><div class="ph"><img src="lp_img/studio_kb.jpg" alt="スタジオの中。懸垂バー、ケトルベル、サンドバッグ" loading="lazy"></div><figcaption>スタジオの中</figcaption></figure>
+      </div>
+      <div class="card addr">
+        <div class="v">東京都世田谷区代沢2-42-10 B1</div>
+        <div class="s">京王井の頭線 池ノ上駅から徒歩30秒</div>
+        <ol>
+          <li>池ノ上駅から徒歩30秒。1階にカフェが入っている建物です</li>
+          <li>「B1F HYROX GYM ANIM」の看板を目印に、階段で地下へ</li>
+          <li>ANIMの旗が掛かった、地下1階のドアがANIMです</li>
+        </ol>
+        <div class="route"><video src="lp_img/route.mp4" poster="lp_img/route.jpg" controls muted playsinline preload="none"></video><p>池ノ上駅からスタジオまで（13秒）</p></div>
+        <div class="stations"><span>下北沢駅 徒歩8分</span><span>代々木上原駅 徒歩20分</span><span>駐車場なし</span></div>
+        <p style="margin-top:12px"><a class="link" href="https://www.google.com/maps/search/?api=1&query=東京都世田谷区代沢2-42-10" target="_blank" rel="noopener">Googleマップで開く →</a></p>
+      </div>
+    </div>
+
+    <div class="faq">
+      <details><summary>初心者でも参加できますか？</summary><p>はい。初めての方はBEGINNERクラスからどうぞ。種目のやり方からコーチが説明し、重さやペースは一人ひとりに合わせて調整できます。</p></details>
+      <details><summary>ひとりで参加しても大丈夫ですか？</summary><p>おひとりでの参加もOKです。クラスはみんなで一緒に動きます。</p></details>
+      <details><summary>持ち物は？</summary><p>トレーニングウェア・タオル・飲み物をお持ちください。室内シューズは不要です。更衣スペースはありますが、シャワーはありません。</p></details>
+      <details><summary>キャンセルはできますか？</summary><p>開始の24時間前までにキャンセルしてください。</p></details>
+      <details><summary>予約はどうすればいいですか？</summary><p>STORES予約から、クラスと日時を選んで予約してください。開催日時と空き状況もSTORES予約で確認できます。</p></details>
+      <details><summary>初回はいくらですか？</summary><p>クラス1回 ¥4,500（税込）です。入会金はかかりません。続ける場合は、月額プランや回数券もあります。</p></details>
+      <details><summary>駐車場はありますか？</summary><p>駐車場はありません。池ノ上駅から徒歩30秒です。</p></details>
+      <details><summary>そのほかの質問</summary><p>Instagram DM（<a class="link" href="https://www.instagram.com/anim_movement" target="_blank" rel="noopener">@anim_movement</a>）か、メール（<a class="link" href="mailto:info@animmovement.com">info@animmovement.com</a>）でお問い合わせください。</p></details>
     </div>
   </div>
 </section>
@@ -580,42 +531,38 @@
 <footer>
   <div class="wrap">
     <a href="#" class="logo"><svg><use href="#mark"/></svg>ANIM MOVEMENT CLUB</a>
-    <a class="m" href="mailto:info@animmovement.com" style="letter-spacing:.04em;text-transform:none">info@animmovement.com</a>
+    <div class="links"><a href="https://www.instagram.com/anim_movement" target="_blank" rel="noopener">Instagram</a><a href="mailto:info@animmovement.com">info@animmovement.com</a><a href="en/" hreflang="en">English</a></div>
     <span class="m">HIT THE KEY.</span>
   </div>
 </footer>
 
-<script>
-  document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
-    document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));
-    document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id===b.dataset.t));
-  });
+<div class="bookbar">
+  <a class="btn" data-book="top" href="#" target="_blank" rel="noopener">クラスを予約する</a>
+</div>
 
-  // USE CASE スライド：矢印で1画面ぶん送る・カテゴリで絞り込み
-  (()=>{
-    const tr=document.querySelector('.uc-track'); if(!tr) return;
-    const prev=document.querySelector('.uc-nav .prev'), next=document.querySelector('.uc-nav .next');
-    const upd=()=>{prev.disabled=tr.scrollLeft<4; next.disabled=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-4};
-    prev.onclick=()=>tr.scrollBy({left:-tr.clientWidth,behavior:'smooth'});
-    next.onclick=()=>tr.scrollBy({left:tr.clientWidth,behavior:'smooth'});
-    tr.addEventListener('scroll',upd,{passive:true}); addEventListener('resize',upd); upd();
-    document.querySelectorAll('.uc-tabs button').forEach(b=>b.onclick=()=>{
-      document.querySelectorAll('.uc-tabs button').forEach(x=>x.classList.toggle('on',x===b));
-      const f=b.dataset.f;
-      tr.querySelectorAll('.uc').forEach(c=>c.hidden=!(f==='all'||c.dataset.cat===f));
-      tr.scrollLeft=0; upd();
-    });
-  })();
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-  document.querySelectorAll('.rise').forEach(el=>io.observe(el));
-</script>
 <script>
-/* 予約リンク：STORESのURLをここに入れるだけで全ボタンに反映 */
-const BOOK = { top:"https://anim.stores.jp/reserve/animmovement_ikenoue/booking_pages", opengym:"", class:"" }; // opengym / class はSTORESの個別メニューURLが分かったら入れる（空ならtopへ）
-document.querySelectorAll('[data-book]').forEach(a=>{
-  const u = BOOK[a.dataset.book] || BOOK.top;
-  if(u) a.href = u; else { a.removeAttribute('target'); a.href = '#access'; }
-});
+/* =========================================================
+   予約先（ここだけ編集）
+   ・クラスごとのSTORESメニューURLが分かったら入れる。空欄なら top（予約一覧）へ
+   ・架空のURLは入れない
+   ========================================================= */
+const BOOK = {
+  top:      "https://anim.stores.jp/reserve/animmovement_ikenoue/booking_pages",
+  beginner: "https://anim.stores.jp/reserve/animmovement_ikenoue/3493282",
+  hyrox:    "https://anim.stores.jp/reserve/animmovement_ikenoue/1074610",
+  womens:   "https://anim.stores.jp/reserve/animmovement_ikenoue/1279381",
+  half:     "",
+  opengym:  "https://anim.stores.jp/reserve/animmovement_ikenoue/1268349",
+  goatre:   "https://anim.stores.jp/reserve/animmovement_ikenoue/1673844",
+  rental:   "https://anim.stores.jp/reserve/animmovement_ikenoue/3486703"
+};
+/* クラス動画（Instagramリール等のURL）。空欄の間はボタンを出さない */
+const VIDEO = { beginner:"", hyrox:"https://www.youtube.com/shorts/L11lmn9T1fI", womens:"", half:"lp_img/half_hyrox.mp4" };
+document.querySelectorAll('[data-video]').forEach(a => { const u = VIDEO[a.dataset.video]; if (u) { a.href = u; a.hidden = false; } });
+const LINKS = { form: "https://docs.google.com/forms/d/e/1FAIpQLSe4JtEIQL5ZMN2RcVuDofuwtzs4ZSbDgZiuh3NLsJUvmky59g/viewform" };
+document.querySelectorAll('[data-book]').forEach(a => { a.href = BOOK[a.dataset.book] || BOOK.top; });
+document.querySelectorAll('[data-link]').forEach(a => { a.href = LINKS[a.dataset.link]; });
+if (/[?&]check\b/.test(location.search)) document.body.classList.add('review');
 </script>
 </body>
 </html>
